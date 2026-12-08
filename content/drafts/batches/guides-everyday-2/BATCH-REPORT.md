@@ -32,3 +32,33 @@ Across 267 first-pass sentences the second pass found 80 unsupported and 1 wrong
 * **England/Scotland.** NHS inform is Scottish; sentences drawing on it say so where it matters (eye tests, dental recall). Free sight test and dental eligibility are England only.
 * **Existing site pages.** No contradictions found with existing pages. The blood pressure guide overlaps `high-blood-pressure-what-happens-next` by design (lifestyle only).
 * No interactions-record or alias issues. No files outside this directory were changed.
+
+---
+
+# Round 2 (8 more guides, same batch id, written 2026-12-08)
+
+The ten guides above were merged into `content/blog/`; this fragment holds eight new slugs only. Same protocol: first pass from retrieved text with ledgers, then independent second-pass subagents that re-retrieved and classified every sentence (`reports/`). `check_batch.py` ends with `ok`.
+
+| Guide | Sentences | Supported | Textbook | Unsupported (edited or removed) | Wrong |
+| --- | --- | --- | --- | --- | --- |
+| nhs-health-check-who-is-invited-and-what-it-covers | 25 | 14 | 0 | 11 | 0 |
+| preventing-type-2-diabetes-prediabetes-and-nhs-support | 23 | 11 | 0 | 11 | 1 |
+| adult-vaccinations-on-the-nhs-who-is-offered-which | 22 | 15 | 1 | 6 | 0 |
+| constipation-what-helps-and-when-to-see-a-gp | 22 | 13 | 1 | 8 | 0 |
+| drinking-enough-hydration-and-dehydration | 24 | 17 | 0 | 7 | 0 |
+| staying-warm-and-well-in-cold-weather | 21 | 12 | 0 | 9 | 0 |
+| losing-weight-what-the-nhs-suggests | 19 | 11 | 0 | 8 | 0 |
+| sugar-free-sugars-labels-and-tooth-decay | 21 | 17 | 0 | 4 | 0 |
+
+Of 177 first-pass sentences, 64 were unsupported and 1 wrong (about 37%); all were edited to what the re-checked sources support, or removed.
+
+## Reviewer notes
+
+* **Length.** Bodies are about 250 to 380 words, short of the 700 to 1,000 target; unsupported detail was cut rather than padded. The compiler accepts them.
+* **Self-referral claim corrected.** The first draft said people could self-refer to the NHS Diabetes Prevention Programme after a Diabetes UK risk assessment. The checker found NHS England allows self-referral only for people with a history of gestational diabetes; the text now says so. The programme length is stated as about nine months.
+* **Vaccination eligibility changes.** Shingles and RSV rules changed in 2025 to 2026 and the national nhs.uk vaccine pages were seen only through search summaries; the guide points readers to the NHS pages for current eligibility. Worth a human re-check against nhs.uk before publishing.
+* **Cold weather.** The 18°C advice is attributed to NHS Inform with "ideally"; NHS 111 Wales says healthy adults under 65 can keep homes cooler. Hypothermia is described by NHS Inform as a medical emergency; the guide gives NHS 111 for worry about hypothermia and 999 for life-threatening emergencies. I hand-edited the summary sentence to say "NHS Inform" and "ideally" to match the corrected key point (a manual change after the second pass, narrower than the checked claim).
+* **Weight loss.** NICE tier and medicine statements rest on NICE quality standard and guideline summaries, not the full NG246 text; the checker cut local-ICB detail it could not retrieve.
+* **Structure edit.** In the diabetes prevention guide the first two sections were merged because removals left the first too short.
+* **Searches.** About 170 of 200 used in total across both rounds (round 2: 16 first pass, about 50 second pass; counts self-reported by the checkers).
+* **Dropped topics.** Handwashing and a rewrite of healthy ageing were not attempted (the latter overlaps existing falls, bone-health and activity guides).
