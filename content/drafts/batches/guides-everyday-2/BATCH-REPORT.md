@@ -77,3 +77,10 @@ Added to the same fragment (it now holds 10 new slugs: the 8 above plus these tw
 * Hand washing: NHS wording on why washing removes germs was not visible in retrieved text, so it is stated as a general fact; the gel-does-not-work-on-norovirus point is confirmed by GOV.UK and the UKHSA blog.
 * Dementia risk: the "4 in 10" figure is attributed to the NHS prevention page and flagged as an estimate; the checker removed a "see a GP" sentence for lack of an NHS source. I hand-softened two sentences by dropping "good evidence", which the checker could not find verbatim (a manual change after the second pass, narrower than the checked claim). Sensitive topic: wording is non-blaming and says nothing guarantees prevention.
 * Searches: about 187 of 200 used in total (round 3: 4 first pass, 13 second pass). The rest is left unspent on purpose.
+
+---
+
+# Round 4 (1 more guide, written 2026-12-09)
+
+* **5-a-day-what-counts-as-a-portion** (21 sentences: 18 supported, 3 unsupported, of which 2 edited and 1 removed; 0 wrong). Added to the same fragment (now 11 new slugs). The checker flagged that the British Heart Foundation link between the 400g target and lower disease risk rests on a search summary, not verbatim text.
+* Searches: about 196 of 200 used in total. The budget is now spent; no further guides were started.
