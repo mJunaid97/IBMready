@@ -62,3 +62,18 @@ Of 177 first-pass sentences, 64 were unsupported and 1 wrong (about 37%); all we
 * **Structure edit.** In the diabetes prevention guide the first two sections were merged because removals left the first too short.
 * **Searches.** About 170 of 200 used in total across both rounds (round 2: 16 first pass, about 50 second pass; counts self-reported by the checkers).
 * **Dropped topics.** Handwashing and a rewrite of healthy ageing were not attempted (the latter overlaps existing falls, bone-health and activity guides).
+
+---
+
+# Round 3 (2 more guides, written 2026-12-09)
+
+Added to the same fragment (it now holds 10 new slugs: the 8 above plus these two). Same two-pass protocol; `check_batch.py` ends with `ok`.
+
+| Guide | Sentences | Supported | Textbook | Unsupported (edited or removed) | Wrong |
+| --- | --- | --- | --- | --- | --- |
+| how-to-wash-your-hands-and-when-it-matters | 20 | 13 | 0 | 7 | 0 |
+| reducing-the-risk-of-dementia-what-the-nhs-says | 20 | 17 | 0 | 3 | 0 |
+
+* Hand washing: NHS wording on why washing removes germs was not visible in retrieved text, so it is stated as a general fact; the gel-does-not-work-on-norovirus point is confirmed by GOV.UK and the UKHSA blog.
+* Dementia risk: the "4 in 10" figure is attributed to the NHS prevention page and flagged as an estimate; the checker removed a "see a GP" sentence for lack of an NHS source. I hand-softened two sentences by dropping "good evidence", which the checker could not find verbatim (a manual change after the second pass, narrower than the checked claim). Sensitive topic: wording is non-blaming and says nothing guarantees prevention.
+* Searches: about 187 of 200 used in total (round 3: 4 first pass, 13 second pass). The rest is left unspent on purpose.
