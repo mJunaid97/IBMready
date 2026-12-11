@@ -214,6 +214,60 @@
   "note": "NHS: in severe cases seizure or unconsciousness."
  },
  {
+  "where": "body[3]",
+  "sentence": "Some people also feel anxious or weak during a hypo.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/hypoglycaemia-low-blood-sugar/"
+  ],
+  "note": "NHS symptom list includes feeling anxious or irritable and feeling tired or weak.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[3]",
+  "sentence": "The NHS lists taking too much insulin as a cause, and says some diabetes tablets, such as gliclazide and glimepiride, can also make blood sugar go too low.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/hypoglycaemia-low-blood-sugar/"
+  ],
+  "note": "Search summary quoted: diabetes medicines can sometimes make blood sugar go too low; common with insulin; also some other medicines such as gliclazide and glimepiride. Exact page (nhs.uk vs NHS inform) not named.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[3]",
+  "sentence": "Eating less carbohydrate than planned can also raise the risk.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/hypoglycaemia-low-blood-sugar/",
+   "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+  ],
+  "note": "Quoted: missing meals or snacks or eating less carbohydrate than planned can increase your risk. Page attribution uncertain (likely NHS inform).",
+  "pass": "extension"
+ },
+ {
+  "where": "body[3]",
+  "sentence": "Doing a lot of exercise without eating more carbohydrate or changing the insulin dose is another listed cause, and alcohol can cause a hypo many hours after drinking.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/hypoglycaemia-low-blood-sugar/"
+  ],
+  "note": "Quoted: a lot of exercise without eating more carbohydrate or reducing insulin dose; alcohol can cause hypoglycaemia sometimes many hours after drinking (hour figures from a local leaflet omitted).",
+  "pass": "extension"
+ },
+ {
+  "where": "body[3]",
+  "sentence": "The NHS adds that sometimes it is not clear why a hypo happens.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+  ],
+  "note": "Summary: the NHS notes sometimes it's not clear why it happens.",
+  "pass": "extension"
+ },
+ {
   "where": "body[4]",
   "sentence": "The NHS describes treating a hypo with a fast-acting sugar, such as fruit juice or glucose tablets, then checking the level again and eating something longer-lasting once it has come back up.",
   "basis": "excerpt",
@@ -253,6 +307,40 @@
   "note": "nhs.uk: glucagon given and not recovered within a short time (number omitted); person has been drinking alcohol."
  },
  {
+  "where": "body[4]",
+  "sentence": "NHS guidance says people who have repeated hypos should contact their diabetes care team, who can look for the underlying cause.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/hypoglycaemia-low-blood-sugar/",
+   "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/complications/hypos"
+  ],
+  "note": "Quoted: if you have repeated hypos contact the diabetes team; contact your diabetes care team to find out the underlying cause. Blended summary; page attribution uncertain.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[4]",
+  "sentence": "Guidance also says to tell the team if hypos start happening more often or the warning signs become harder to recognise.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/hypoglycaemia-low-blood-sugar/",
+   "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/complications/hypos"
+  ],
+  "note": "Quoted: inform the team if you start having problems recognising hypoglycaemia or start to have more regular episodes. Page attribution uncertain.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[4]",
+  "sentence": "If checks show hypos during the night, the NHS says the insulin dose may need to change.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/hypoglycaemia-low-blood-sugar/",
+   "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+  ],
+  "note": "Quoted: monitor sugar levels before sleep and during the night; if tests show hypos you may need to change your insulin dose. Page attribution uncertain.",
+  "pass": "extension"
+ },
+ {
   "where": "body[5]",
   "sentence": "The NHS says that injecting repeatedly into the same small area can cause lumps under the skin.",
   "basis": "excerpt",
@@ -277,5 +365,119 @@
   "basis": "textbook",
   "urls": [],
   "note": "General NHS signposting; not retrieved."
+ },
+ {
+  "where": "body[6]",
+  "sentence": "The NHS suggests changing the injection site each time, using areas such as the tummy, the sides of the thighs or the buttocks.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/short-acting-insulin/side-effects-of-short-acting-insulin/",
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/side-effects-of-long-acting-insulin/"
+  ],
+  "note": "Quoted: rotate injection sites by choosing a different place each time; tummy, sides of thighs or buttocks (distance figure omitted). Summary called it NHS guidance; exact page likely the side-effect pages.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "Fatty lumps under the skin can change how insulin is absorbed, and injecting into them can lead to unexpected high or low blood glucose.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/insulin/injecting",
+   "https://www.nhs.uk/medicines/insulin/short-acting-insulin/side-effects-of-short-acting-insulin/"
+  ],
+  "note": "Summary: lumps change how insulin is absorbed; injecting into them can produce unexpected high or low blood glucose. Page attribution uncertain (likely Diabetes UK).",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "Reusing the same disposable needle is also named as a risk factor for these lumps.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/co-designing-strategies-to-reduce-insulin-related-fatty-lumps/"
+  ],
+  "note": "Quoted: main risk factors are reusing the same disposable needle for several injections or taking doses in the same body area regularly. Source is an NHS research summary (HRA).",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "Diabetes UK describes checking injection areas by looking in a mirror and feeling the skin with the fingertips, and talking to the diabetes team about any changes.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/insulin/injecting"
+  ],
+  "note": "Quoted: stand in front of a mirror and look at injection sites; press and sweep fingers across the skin; speak to your diabetes team if you find changes. Attribution to Diabetes UK uncertain.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "The NHS says unused insulin pens and cartridges are kept in the fridge, away from the freezer section, because insulin that freezes has to be thrown away.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/",
+   "https://www.nhs.uk/medicines/insulin/intermediate-acting-insulin/storing-and-travelling-with-intermediate-acting-insulin/"
+  ],
+  "note": "Storing and travelling with long-acting insulin: keep pens/cartridges in the fridge until use, away from freezer section or cooler element; frozen insulin must be thrown away.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "Once a pen or cartridge is in use it can be kept at room temperature, for a length of time that depends on the brand.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/"
+  ],
+  "note": "NHS: once started can be kept at room temperature; how long depends on which brand (durations omitted).",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "Insulin is kept out of direct sunlight and away from radiators, as the NHS warns that insulin that gets too warm may not work properly.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/"
+  ],
+  "note": "Quoted: keep pen out of direct sunlight and away from radiators; if it gets too warm the insulin may not work properly.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "Cold insulin can sting, so the NHS says it is best to let it warm to room temperature before use.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/"
+  ],
+  "note": "Quoted: it's best to let it warm up to room temperature before you use it; cold insulin can sting. Page attribution uncertain.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "When travelling, a cool bag can be used, as long as the insulin is not put next to an ice block where it could freeze.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/"
+  ],
+  "note": "Quoted: keep it in a cool bag while travelling, but not next to an ice block so it does not freeze.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "The NHS also suggests taking a letter from a GP or diabetes team when going on holiday.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/"
+  ],
+  "note": "Summary: NHS advises taking a letter from your GP or diabetes team when going on holiday.",
+  "pass": "extension"
+ },
+ {
+  "where": "body[6]",
+  "sentence": "The medicine leaflet or a pharmacist can give storage details for a particular brand.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/",
+   "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/insulin/what-is-insulin"
+  ],
+  "note": "Summary: some brands differ, so check the leaflet; per-brand room-temperature limits via leaflet or pharmacist.",
+  "pass": "extension"
  }
 ]
