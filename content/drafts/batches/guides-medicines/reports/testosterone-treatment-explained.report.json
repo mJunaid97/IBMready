@@ -1,0 +1,483 @@
+{
+ "id": "testosterone-treatment-explained",
+ "searchesUsed": 7,
+ "counts": {
+  "supported": 24,
+  "textbook": 2,
+  "unsupported": 23,
+  "wrong": 1,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "where": "summary",
+   "sentence": "Testosterone treatment replaces low testosterone or is used in gender-affirming care, and it needs regular blood tests to check its effects.",
+   "classification": "supported",
+   "evidence": "NHS male menopause: specialist may recommend TRT; NHS gender dysphoria: masculinisation usually with testosterone; trust leaflets list blood tests during treatment",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c02",
+   "where": "keyPoints[0]",
+   "sentence": "The NHS says a low testosterone result can lead to referral to an endocrinologist, a hormone specialist, who may recommend testosterone replacement.",
+   "classification": "supported",
+   "evidence": "NHS male menopause: low result can lead to referral to an endocrinologist, who may recommend testosterone replacement therapy",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c03",
+   "where": "keyPoints[1]",
+   "sentence": "In NHS gender services, people seeking masculinisation usually take testosterone, after discussion with the clinic team.",
+   "classification": "unsupported",
+   "evidence": "NHS gender dysphoria treatment: people wanting masculinisation usually take testosterone; \"discussion with the clinic team\" not in retrieved text",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "edited",
+   "newSentence": "In NHS gender services, people who want masculinisation usually take testosterone, which also suppresses hormones from the ovaries."
+  },
+  {
+   "id": "c04",
+   "where": "keyPoints[2]",
+   "sentence": "NHS leaflets describe gels rubbed onto the skin and injections given at a clinic or GP practice as the main forms.",
+   "classification": "unsupported",
+   "evidence": "Trust leaflets: gels are the usual starting point; injections given by a nurse or GP; \"at a clinic or GP practice\" not stated",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "NHS trust leaflets describe gels applied to the skin and injections given by a nurse or GP as the main forms."
+  },
+  {
+   "id": "c05",
+   "where": "keyPoints[3]",
+   "sentence": "Blood tests before and during treatment check the blood count, liver, prostate marker (PSA) and hormone levels.",
+   "classification": "supported",
+   "evidence": "Trust leaflets: blood tests usually include full blood count, liver function tests, testosterone level and PSA",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "NHS trust leaflets say blood tests during treatment usually check the blood count, liver, testosterone level and PSA, a prostate marker."
+  },
+  {
+   "id": "c06",
+   "where": "keyPoints[4]",
+   "sentence": "The MHRA warns that gel can pass to children and partners through skin contact and has asked for warnings on these products.",
+   "classification": "unsupported",
+   "evidence": "MHRA DSU: harm to children in close contact; manufacturers asked to add a warning. Transfer to \"partners\" not in the MHRA text retrieved",
+   "url": "https://www.gov.uk/drug-safety-update/topical-testosterone-testogel-risk-of-harm-to-children-following-accidental-exposure",
+   "action": "edited",
+   "newSentence": "The MHRA warns that testosterone gel can pass to children through close skin contact and has asked for a warning to be added to these products."
+  },
+  {
+   "id": "c07",
+   "where": "body[0]",
+   "sentence": "Testosterone is a hormone made mainly by the testicles, and in smaller amounts by the ovaries.",
+   "classification": "textbook",
+   "evidence": "Plain textbook fact",
+   "url": "",
+   "action": "kept"
+  },
+  {
+   "id": "c08",
+   "where": "body[0]",
+   "sentence": "As a medicine, it is prescribed to raise testosterone in the body.",
+   "classification": "supported",
+   "evidence": "NHS male menopause: TRT may be recommended to restore hormone levels",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c09",
+   "where": "body[0]",
+   "sentence": "NHS leaflets describe two main forms: a clear gel rubbed onto the skin of the shoulders, chest or back, and injections.",
+   "classification": "wrong",
+   "evidence": "Trust leaflets: gel applied to the skin avoiding the genital and chest wall area; injections the other main option",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "NHS trust leaflets describe two main forms: a gel applied to the skin, and injections."
+  },
+  {
+   "id": "c10",
+   "where": "body[0]",
+   "sentence": "Injections are usually given in a clinic, often by the GP or practice nurse.",
+   "classification": "unsupported",
+   "evidence": "Trust leaflets: injections given by a nurse or GP (clinic setting not stated)",
+   "url": "https://www.ncic.nhs.uk/patients-visitors/patient-information-leaflets/Testosterone-replacement-therapy",
+   "action": "edited",
+   "newSentence": "The leaflets say injections are given by a nurse or GP."
+  },
+  {
+   "id": "c11",
+   "where": "body[0]",
+   "sentence": "The NHS describes two main uses: replacing testosterone when the body does not make enough, and gender-affirming hormone treatment through NHS gender services.",
+   "classification": "supported",
+   "evidence": "NHS male menopause (deficiency, TRT) and gender dysphoria treatment (masculinisation with testosterone)",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "kept"
+  },
+  {
+   "id": "c12",
+   "where": "body[1]",
+   "sentence": "The NHS says testosterone falls gradually with age, and that this slow fall alone is unlikely to cause problems.",
+   "classification": "unsupported",
+   "evidence": "South Tees NHS: decline is gradual, not a sudden midlife drop; 'unlikely to cause problems' not in retrieved text",
+   "url": "https://www.southtees.nhs.uk/staff/staff-wellbeing/mens-health/",
+   "action": "edited",
+   "newSentence": "NHS sources say testosterone falls gradually with age, rather than dropping suddenly in midlife."
+  },
+  {
+   "id": "c13",
+   "where": "body[1]",
+   "sentence": "A deficiency that develops later in life, called late-onset hypogonadism, can sometimes explain symptoms.",
+   "classification": "supported",
+   "evidence": "NHS male menopause: later-life drop, late-onset hypogonadism, can explain some symptoms",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c14",
+   "where": "body[1]",
+   "sentence": "The NHS adds that in many cases the symptoms have nothing to do with hormones.",
+   "classification": "supported",
+   "evidence": "NHS male menopause: many cases have nothing to do with hormones",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c15",
+   "where": "body[1]",
+   "sentence": "A GP may arrange a blood test to measure testosterone.",
+   "classification": "supported",
+   "evidence": "NHS (mirrored by NHS 111 Wales/GP pages): GP might request a blood test to check testosterone",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c16",
+   "where": "body[1]",
+   "sentence": "If the result suggests a deficiency, the NHS says the person may be referred to an endocrinologist, a doctor who specialises in hormones.",
+   "classification": "supported",
+   "evidence": "NHS: could be referred to an endocrinologist, a doctor who specialises in hormone-related conditions",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c17",
+   "where": "body[1]",
+   "sentence": "If the specialist confirms the deficiency, they may recommend testosterone replacement therapy.",
+   "classification": "supported",
+   "evidence": "NHS: if the specialist confirms deficiency, may recommend TRT",
+   "url": "https://www.nhs.uk/conditions/male-menopause/",
+   "action": "kept"
+  },
+  {
+   "id": "c18",
+   "where": "body[1]",
+   "sentence": "NHS trust guidance says the test is usually done in the morning and repeated before treatment is considered.",
+   "classification": "unsupported",
+   "evidence": "Morning-test wording came from blended ICB/formulary summaries, not tied to one cited page",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "removed"
+  },
+  {
+   "id": "c19",
+   "where": "body[1]",
+   "sentence": "A Leeds NHS menopause clinic notes that a low level does not always mean it needs replacing.",
+   "classification": "unsupported",
+   "evidence": "Not retrieved; Leeds page concerns menopause care",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c20",
+   "where": "body[1]",
+   "sentence": "NHS leaflets also discourage testosterone-boosting products bought without a doctor's care, because there is no safety monitoring.",
+   "classification": "unsupported",
+   "evidence": "Trust leaflets: avoid testosterone boosting supplements; unregulated preparations can suppress the body's own production (reason differs)",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "NHS trust leaflets advise against testosterone-boosting supplements, saying unregulated products can suppress the body's own testosterone production."
+  },
+  {
+   "id": "c21",
+   "where": "body[2]",
+   "sentence": "The NHS says the decision to start hormones in gender-affirming care is made after discussion with the gender clinic team.",
+   "classification": "unsupported",
+   "evidence": "Not in retrieved text",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "removed"
+  },
+  {
+   "id": "c22",
+   "where": "body[2]",
+   "sentence": "People who want masculinisation, the development of more masculine body features, usually take testosterone.",
+   "classification": "supported",
+   "evidence": "NHS: people wanting masculinisation usually take testosterone",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "kept"
+  },
+  {
+   "id": "c23",
+   "where": "body[2]",
+   "sentence": "Hormones are one part of care, alongside support such as voice therapy and psychological support.",
+   "classification": "unsupported",
+   "evidence": "Not retrieved",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "removed"
+  },
+  {
+   "id": "c24",
+   "where": "body[2]",
+   "sentence": "The NHS lists a deepening of the voice among the effects and says this change can be permanent.",
+   "classification": "unsupported",
+   "evidence": "Not retrieved this pass",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "removed"
+  },
+  {
+   "id": "c25",
+   "where": "body[2]",
+   "sentence": "NHS shared-care guidance describes GPs prescribing and arranging blood tests with advice from the gender service.",
+   "classification": "unsupported",
+   "evidence": "Local ICB shared-care documents; no national NHS page retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c26",
+   "where": "body[2]",
+   "sentence": "NHS sources note that waiting times for a first appointment at an NHS gender identity clinic can be long.",
+   "classification": "unsupported",
+   "evidence": "No national NHS page retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c27",
+   "where": "body[3]",
+   "sentence": "NHS leaflets describe blood tests before treatment starts and at regular reviews afterwards.",
+   "classification": "supported",
+   "evidence": "Trust leaflets: blood tests usually FBC, LFT, testosterone, PSA; monitoring continues once established",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "NHS trust leaflets describe blood tests as part of treatment, with regular checks continuing once treatment is established."
+  },
+  {
+   "id": "c28",
+   "where": "body[3]",
+   "sentence": "Baseline checks usually include a full blood count, liver function, testosterone level, cholesterol and PSA, a blood marker of prostate health.",
+   "classification": "unsupported",
+   "evidence": "Leaflets: FBC, LFT, testosterone, PSA; cholesterol not in retrieved text",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "These usually include a full blood count, liver function tests, the testosterone level and PSA, a blood marker of prostate health."
+  },
+  {
+   "id": "c29",
+   "where": "body[3]",
+   "sentence": "NHS Highland guidance says checks of the red blood cell level and PSA are needed during treatment.",
+   "classification": "unsupported",
+   "evidence": "NHS Highland page not retrieved this pass; one leaflet says PSA monitoring is still recommended",
+   "url": "https://www.ncic.nhs.uk/patients-visitors/patient-information-leaflets/Testosterone-replacement-therapy",
+   "action": "edited",
+   "newSentence": "One leaflet says PSA monitoring is recommended during treatment."
+  },
+  {
+   "id": "c30",
+   "where": "body[3]",
+   "sentence": "The blood count matters because testosterone can make the body produce too many red blood cells, which thickens the blood.",
+   "classification": "supported",
+   "evidence": "Leaflets: rise in red blood cell count; MedlinePlus: blood becomes too thick (polycythemia)",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000722.htm",
+   "action": "kept"
+  },
+  {
+   "id": "c31",
+   "where": "body[3]",
+   "sentence": "One NHS leaflet explains that untreated thick blood can lead to strokes.",
+   "classification": "supported",
+   "evidence": "Leaflet: rise in red blood cell count can cause strokes if untreated",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "One NHS trust leaflet explains that a raised red blood cell count can lead to strokes if it is not treated."
+  },
+  {
+   "id": "c32",
+   "where": "body[3]",
+   "sentence": "The timing of a hormone blood test can depend on whether gel or injections are used, so the care team explains when to have it.",
+   "classification": "unsupported",
+   "evidence": "Not retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c33",
+   "where": "body[3]",
+   "sentence": "NHS shared-care guidance for gender-affirming testosterone also sets out regular blood tests, more often at first and then yearly.",
+   "classification": "unsupported",
+   "evidence": "Local shared-care document; not retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c34",
+   "where": "body[4]",
+   "sentence": "One NHS leaflet says most people have no side effects from testosterone replacement.",
+   "classification": "unsupported",
+   "evidence": "Not retrieved",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "removed"
+  },
+  {
+   "id": "c35",
+   "where": "body[4]",
+   "sentence": "Reported effects include spots on the back or chest, thicker blood, changes in liver function, aggression, and a prolonged painful erection.",
+   "classification": "unsupported",
+   "evidence": "Leaflets list acne, raised red cell count, disturbed liver function, mood changes; aggression and priapism not retrieved",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "Effects listed in NHS trust leaflets include acne, a rise in the red blood cell count, changes in liver function and mood changes."
+  },
+  {
+   "id": "c36",
+   "where": "body[4]",
+   "sentence": "Local guidance also notes a raised risk of blood clots in veins, especially in people who are overweight.",
+   "classification": "supported",
+   "evidence": "Leaflets: increased risk of venous thrombosis, especially in overweight or obese people",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "The leaflets also note a raised risk of blood clots in veins, especially in people who are overweight."
+  },
+  {
+   "id": "c37",
+   "where": "body[4]",
+   "sentence": "NHS leaflets say testosterone does not cause prostate cancer but can make an undiagnosed prostate cancer grow more quickly.",
+   "classification": "supported",
+   "evidence": "Leaflet: TRT does not cause prostate cancer but can make undiagnosed prostate cancer grow faster and worsen benign enlargement; advises reporting new urinary symptoms",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "One NHS trust leaflet says testosterone does not cause prostate cancer but can make an undiagnosed prostate cancer grow faster, and the leaflets advise telling a doctor about new urinary symptoms."
+  },
+  {
+   "id": "c38",
+   "where": "body[4]",
+   "sentence": "NHS Highland guidance adds that the long-term effects on the heart and blood vessels are not known.",
+   "classification": "unsupported",
+   "evidence": "Not retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c39",
+   "where": "body[4]",
+   "sentence": "MedlinePlus, a US source, lists leg pain or swelling, sudden shortness of breath and chest pain among symptoms that need a doctor right away.",
+   "classification": "supported",
+   "evidence": "MedlinePlus Testosterone Topical: lower leg pain, swelling, warmth or redness; sudden shortness of breath, chest pain, dizziness or faintness: call doctor right away",
+   "url": "https://medlineplus.gov/druginfo/meds/a605020.html",
+   "action": "edited",
+   "newSentence": "MedlinePlus, a US source, lists lower leg pain, swelling, warmth or redness, and sudden shortness of breath, chest pain, dizziness or faintness among symptoms to report to a doctor right away."
+  },
+  {
+   "id": "c40",
+   "where": "body[4]",
+   "sentence": "NHS leaflets say long-term treatment, especially injections, can shrink the testicles and affect fertility, so anyone wanting children is advised to discuss this first.",
+   "classification": "supported",
+   "evidence": "Leaflets: long-term treatment, especially injections, can shrink testes; men wanting a baby now or later should discuss with their doctor before starting",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/DIA021_Testosterone_replacement_for_men.pdf",
+   "action": "edited",
+   "newSentence": "NHS trust leaflets say long-term treatment, especially injections, can shrink the testicles and may reduce fertility, so men who want children are advised to discuss this with their doctor before starting."
+  },
+  {
+   "id": "c41",
+   "where": "body[4]",
+   "sentence": "For gender-affirming care, the NHS says long-term hormone treatment may cause temporary or permanent infertility.",
+   "classification": "supported",
+   "evidence": "NHS gender dysphoria: long-term gender-affirming hormone treatment may cause temporary or even permanent infertility",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "kept"
+  },
+  {
+   "id": "c42",
+   "where": "body[4]",
+   "sentence": "The NHS says people can be referred to a fertility service to store eggs or sperm for the future.",
+   "classification": "supported",
+   "evidence": "NHS gender dysphoria treatment page itself: can be referred to a fertility service to preserve eggs or sperm",
+   "url": "https://www.nhs.uk/conditions/gender-dysphoria/treatment/",
+   "action": "kept"
+  },
+  {
+   "id": "c43",
+   "where": "body[4]",
+   "sentence": "It also says these hormones should not be relied on as contraception.",
+   "classification": "supported",
+   "evidence": "NHS: gender-affirming hormones should not be considered a reliable form of contraception; may be possible to get pregnant while taking testosterone",
+   "url": "https://www.nhs.uk/pregnancy/having-a-baby-if-you-are-lgbt-plus/testosterone-and-pregnancy/",
+   "action": "kept"
+  },
+  {
+   "id": "c44",
+   "where": "body[5]",
+   "sentence": "The MHRA, the UK medicines regulator, has warned that testosterone gel can pass to other people through close skin contact.",
+   "classification": "supported",
+   "evidence": "MHRA DSU: children in close physical contact with an adult using topical testosterone",
+   "url": "https://www.gov.uk/drug-safety-update/topical-testosterone-testogel-risk-of-harm-to-children-following-accidental-exposure",
+   "action": "edited",
+   "newSentence": "The MHRA, the UK medicines regulator, has warned that testosterone gel can pass to children who have close physical contact with an adult using it."
+  },
+  {
+   "id": "c45",
+   "where": "body[5]",
+   "sentence": "It has received reports of early puberty and genital growth in children repeatedly exposed in this way.",
+   "classification": "supported",
+   "evidence": "MHRA DSU: premature puberty and genital enlargement in repeatedly exposed children",
+   "url": "https://www.gov.uk/drug-safety-update/topical-testosterone-testogel-risk-of-harm-to-children-following-accidental-exposure",
+   "action": "kept"
+  },
+  {
+   "id": "c46",
+   "where": "body[5]",
+   "sentence": "Women exposed again and again may develop facial or body hair, a deeper voice or changes to their periods.",
+   "classification": "unsupported",
+   "evidence": "Effects in adult women not in retrieved MHRA text",
+   "url": "https://www.gov.uk/drug-safety-update/topical-testosterone-testogel-risk-of-harm-to-children-following-accidental-exposure",
+   "action": "removed"
+  },
+  {
+   "id": "c47",
+   "where": "body[5]",
+   "sentence": "The MHRA advice is to wash the hands after applying gel, cover the area with clothing once dry, and wash the area before skin contact with another adult or child.",
+   "classification": "supported",
+   "evidence": "MHRA DSU: wash hands, cover site with clothing once dry, wash site before skin contact with another adult or child",
+   "url": "https://www.gov.uk/drug-safety-update/topical-testosterone-testogel-risk-of-harm-to-children-following-accidental-exposure",
+   "action": "kept"
+  },
+  {
+   "id": "c48",
+   "where": "body[6]",
+   "sentence": "Questions about testosterone treatment, blood tests or side effects can go to the GP, the specialist or gender service team, or a pharmacist.",
+   "classification": "textbook",
+   "evidence": "Plain route-to-advice statement",
+   "url": "",
+   "action": "kept"
+  },
+  {
+   "id": "c49",
+   "where": "body[6]",
+   "sentence": "NHS 111 can give urgent advice when a GP is not available.",
+   "classification": "unsupported",
+   "evidence": "Not retrieved for this topic; textbook quota used",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c50",
+   "where": "body[6]",
+   "sentence": "Suspected side effects can be reported to the MHRA Yellow Card scheme.",
+   "classification": "unsupported",
+   "evidence": "Yellow Card not in retrieved text",
+   "url": "",
+   "action": "removed"
+  }
+ ],
+ "notes": "7 searches (budget exhausted; one CKS/NICE search returned nothing usable). Removed: shared-care and waiting-time sentences (local ICB only), Leeds clinic, morning-test sentence (blended ICB summaries), NHS Highland heart-risk and checks, voice-permanence and clinic-discussion lines (not re-retrieved), adult-women gel effects, NHS 111 and Yellow Card lines (no retrieval; textbook quota). Gel 'shoulders, chest or back' was wrong: leaflets say avoid chest wall; now just 'applied to the skin'. Trust-leaflet sentences kept only with RUH/NCIC cited and wording matching the blended leaflet summary (RUH vs NCIC attribution not separable). Fertility referral is on the gender dysphoria treatment page itself. MedlinePlus symptoms kept, labelled US. Added supported sentences from NHS gender dysphoria, testosterone-and-pregnancy, MHRA and MedlinePlus pages. Gradual decline rests on a South Tees NHS staff page rather than nhs.uk."
+}
