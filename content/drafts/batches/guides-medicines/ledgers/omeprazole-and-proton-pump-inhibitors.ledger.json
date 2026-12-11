@@ -6,17 +6,16 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS omeprazole page: a PPI that reduces stomach acid; used for heartburn, GORD, stomach ulcers."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "keyPoints[0]",
-  "sentence": "Omeprazole is a proton pump inhibitor (PPI): the NHS says it stops the acid-making enzymes in the stomach lining from working properly.",
+  "sentence": "Omeprazole is a proton pump inhibitor (PPI), a type of medicine the NHS says lowers the amount of acid the stomach makes.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/",
-   "https://www.nhs.uk/medicines/omeprazole/about-omeprazole/"
+   "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS: proton pumps are enzymes in the stomach lining that help make acid; omeprazole prevents them working properly."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "keyPoints[1]",
@@ -25,91 +24,84 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS uses list."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "keyPoints[2]",
-  "sentence": "The NHS says some types can be bought from pharmacies and shops, but most types are available only on prescription.",
+  "sentence": "The NHS says omeprazole bought from a pharmacy is for adults only; children and babies take it only if a doctor prescribes it.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/"
+   "https://www.nhs.uk/medicines/omeprazole/who-can-and-cannot-take-omeprazole/"
   ],
-  "note": "NHS: you can buy some types from pharmacies and shops, most only on prescription."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "keyPoints[3]",
-  "sentence": "The NHS says use for more than a year may raise the chance of bone fractures, gut infections and low vitamin B12, so a doctor reviews long-term use regularly.",
+  "sentence": "The NHS says long-term use may raise the chance of bone fractures, gut infections and low vitamin B12, so a doctor regularly checks whether to carry on.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/",
-   "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
+   "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "NHS common questions/side effects: more than a year may increase fractures, gut infections, B12 deficiency; doctor regularly checks whether to carry on."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "keyPoints[4]",
-  "sentence": "For vomiting blood, black sticky poo or severe tummy pain, the NHS stomach ulcer page says to call 999 or go to A&E.",
+  "sentence": "For vomiting blood, vomit that looks like ground coffee or sudden severe tummy pain, the NHS stomach ulcer page says to call 999 or go to A&E.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/conditions/stomach-ulcer/"
   ],
-  "note": "NHS stomach ulcer page 999/A&E tier: vomiting blood or coffee-ground vomit, black sticky very smelly poo, severe tummy pain, sudden chest pain."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[0]",
   "sentence": "The stomach makes acid to help digest food.",
   "basis": "textbook",
-  "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/about-omeprazole/"
-  ],
-  "note": "NHS about omeprazole: proton pumps help the stomach make acid to digest food."
+  "urls": [],
+  "note": "Plain undisputed fact"
  },
  {
   "where": "body[0]",
-  "sentence": "The NHS explains that proton pumps are enzymes in the stomach lining that help produce this acid.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/about-omeprazole/",
-   "https://www.nhs.uk/medicines/omeprazole/"
-  ],
-  "note": "NHS: proton pumps are enzymes in the lining of the stomach that help it make acid to digest food."
+  "sentence": "Proton pumps are enzymes in the stomach lining that help produce this acid.",
+  "basis": "textbook",
+  "urls": [],
+  "note": "Plain undisputed fact"
  },
  {
   "where": "body[0]",
-  "sentence": "Omeprazole belongs to a group of medicines called proton pump inhibitors, or PPIs, and the NHS says it stops these pumps from working properly.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/",
-   "https://www.nhs.uk/medicines/omeprazole/about-omeprazole/"
-  ],
-  "note": "NHS: omeprazole is a PPI; prevents proton pumps working properly."
- },
- {
-  "where": "body[0]",
-  "sentence": "As a result, the stomach makes less acid.",
+  "sentence": "Omeprazole belongs to a group of medicines called proton pump inhibitors, or PPIs.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS: it lowers the amount of acid the stomach makes."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[0]",
-  "sentence": "Other medicines in the same family include esomeprazole, pantoprazole and rabeprazole, which the NHS mentions as alternatives when omeprazole does not help.",
+  "sentence": "The NHS says it lowers the amount of acid the stomach makes.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/omeprazole/"
+  ],
+  "note": "Second-pass re-retrieved text (verifier)"
+ },
+ {
+  "where": "body[0]",
+  "sentence": "If omeprazole does not help or causes side effects, the NHS says a doctor may suggest another PPI, such as pantoprazole or rabeprazole, or a different type of medicine called an H2 blocker.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "Search summary of NHS common questions page mentioned other PPIs such as pantoprazole or rabeprazole as options if omeprazole isn't helping; esomeprazole has its own NHS page (returned) described as a medicine to lower stomach acid. Attribution blended: check."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[0]",
-  "sentence": "The NHS says omeprazole starts to work within 2 to 3 days, but can take up to 4 weeks to work fully.",
+  "sentence": "The NHS says people should start to feel better within 2 to 3 days, but omeprazole can take up to 4 weeks to work fully.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/"
+   "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "NHS: starts to work within 2 to 3 days, may take up to 4 weeks to work fully (onset, not a dosing schedule)."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[1]",
@@ -118,7 +110,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS uses list."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[1]",
@@ -127,7 +119,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS uses: heartburn, GORD, stomach ulcers. Definition of GORD paraphrased; NHS heartburn page describes reflux as acid coming back up."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[1]",
@@ -136,7 +128,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS: H. pylori infection, along with antibiotics."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[1]",
@@ -145,88 +137,79 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS: discomfort from severe reflux in children."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[1]",
-  "sentence": "In England, NICE guidance on reflux and indigestion in adults recommends a PPI as an early treatment for people whose symptoms have not yet been investigated.",
+  "sentence": "In England, NICE guidance on indigestion and reflux in adults describes PPI treatment as one option for people with indigestion, alongside testing and treating for Helicobacter pylori.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nice.org.uk/guidance/cg184"
+   "https://www.nice.org.uk/guidance/cg184/chapter/Recommendations"
   ],
-  "note": "NICE CG184: adults with uninvestigated dyspepsia or reflux symptoms try a full-dose PPI first; H2RA if inadequate response."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[1]",
-  "sentence": "NICE says that once symptoms are under control, the lowest amount that keeps them controlled is used.",
+  "sentence": "NICE says that if symptoms come back after the first course, the lowest amount that controls them is used.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nice.org.uk/guidance/cg184"
+   "https://www.nice.org.uk/guidance/cg184/chapter/Recommendations"
   ],
-  "note": "NICE CG184: if symptoms continue or recur, PPI or H2RA at the lowest dose possible to control symptoms."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[1]",
   "sentence": "NICE also notes that a PPI can make Helicobacter pylori breath and stool tests less accurate, so there is a gap without it before testing.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nice.org.uk/guidance/cg184"
+   "https://www.nice.org.uk/guidance/cg184/chapter/Recommendations"
   ],
-  "note": "NICE CG184: washout period after using a PPI before H. pylori testing to improve accuracy (number omitted)."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[2]",
-  "sentence": "The NHS says omeprazole can be obtained on prescription or bought from a pharmacy or supermarket.",
+  "sentence": "The NHS says omeprazole bought from a pharmacy is for adults only.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/"
+   "https://www.nhs.uk/medicines/omeprazole/who-can-and-cannot-take-omeprazole/"
   ],
-  "note": "NHS page: medicine you can get on prescription, or buy from a pharmacy or supermarket."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[2]",
-  "sentence": "It also says that only some types can be bought, and most types are available only with a prescription.",
+  "sentence": "Children and babies can take it only if a doctor has prescribed it.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/"
+   "https://www.nhs.uk/medicines/omeprazole/who-can-and-cannot-take-omeprazole/"
   ],
-  "note": "NHS: you can buy some types from pharmacies and shops, but most types are only available with a prescription."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[2]",
-  "sentence": "For heartburn, NHS guidance says a pharmacist can suggest treatments and say when a doctor needs to see the symptoms.",
+  "sentence": "The NHS says that if symptoms do not improve on omeprazole bought from a pharmacy, a doctor may arrange tests or switch to a different medicine.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+   "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "Search summary of NHS heartburn results: pharmacist can recommend medicines and advise when to see a doctor. Text came partly from local NHS pages; attribution to nhs.uk page uncertain."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[2]",
-  "sentence": "The NHS heartburn guidance says to see a GP if pharmacy medicines and lifestyle changes are not helping, or if heartburn happens most days for 3 weeks or more.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
-  ],
-  "note": "Blended summary: see GP if lifestyle changes and pharmacy medicines aren't helping, or heartburn most days for 3 weeks or more. Main nhs.uk page excerpt not shown; uncertain attribution."
- },
- {
-  "where": "body[2]",
-  "sentence": "The NHS also says omeprazole can make some symptoms of serious conditions, such as stomach cancer, harder to notice.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/"
-  ],
-  "note": "NHS: omeprazole can hide symptoms of serious conditions such as stomach cancer."
- },
- {
-  "where": "body[3]",
-  "sentence": "The NHS says most side effects of omeprazole are mild and serious ones are rare.",
+  "sentence": "The NHS also says omeprazole can hide symptoms of serious conditions, such as stomach cancer.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
   ],
-  "note": "NHS side effects page."
+  "note": "Second-pass re-retrieved text (verifier)"
+ },
+ {
+  "where": "body[3]",
+  "sentence": "The NHS says serious side effects of omeprazole are rare.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
+  ],
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[3]",
@@ -235,7 +218,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
   ],
-  "note": "NHS common side effects list."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[3]",
@@ -244,25 +227,25 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
   ],
-  "note": "NHS: can make you feel dizzy, sleepy or get blurred vision; don't drive."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[3]",
-  "sentence": "Less often, the NHS lists signs of liver problems such as yellowing skin and dark urine, a lupus-like rash mainly on skin exposed to the sun, and severe or long-lasting diarrhoea.",
+  "sentence": "Among rare serious side effects, the NHS lists signs of liver problems and a lupus-type condition that can cause a rash and joint pain.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
   ],
-  "note": "NHS serious side effects: yellow skin, darker urine; lupus-type rash on sun-exposed skin; severe or persistent diarrhoea."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[3]",
-  "sentence": "The NHS says to call 999 if the lips, mouth, throat or tongue suddenly swell, which can be a sign of a serious allergic reaction.",
+  "sentence": "The NHS says to call 999 if the lips, mouth, throat or tongue suddenly swell or there is trouble breathing, which can be a sign of a serious allergic reaction.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
   ],
-  "note": "NHS: call 999 if lips, mouth, throat or tongue suddenly become swollen (severe allergic reaction)."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[3]",
@@ -271,62 +254,70 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/"
   ],
-  "note": "NHS: interacts with medicines to prevent blood clots such as warfarin and clopidogrel, and digoxin."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[3]",
-  "sentence": "A pharmacist or GP can answer questions about side effects and other medicines.",
-  "basis": "textbook",
-  "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/"
-  ],
-  "note": "Signposting statement per site rule; NHS pages direct questions to a pharmacist or doctor."
- },
- {
-  "where": "body[4]",
-  "sentence": "The NHS says taking omeprazole for more than a year may increase the chance of bone fractures, gut infections and vitamin B12 deficiency.",
+  "sentence": "It advises checking with a pharmacist or doctor before taking omeprazole in pregnancy or while breastfeeding.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/",
-   "https://www.nhs.uk/medicines/omeprazole/side-effects-of-omeprazole/"
+   "https://www.nhs.uk/medicines/omeprazole/who-can-and-cannot-take-omeprazole/"
   ],
-  "note": "NHS: more than a year may increase chances of bone fractures, gut infections, B12 deficiency."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[4]",
-  "sentence": "It says that after more than 3 months, blood magnesium levels may fall, which can cause tiredness, confusion, dizziness, muscle twitches, shakiness and an irregular heartbeat.",
+  "sentence": "The NHS says PPIs are used for the shortest time possible because they have side effects.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "NHS common questions: more than 3 months magnesium may fall; tired, confused, dizzy, muscle twitches, shakiness, irregular heartbeat."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[4]",
-  "sentence": "For people taking it for more than a year, the NHS says a doctor regularly checks whether it should be continued.",
+  "sentence": "It says long-term use of omeprazole may increase the chance of bone fractures, gut infections and vitamin B12 deficiency.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "NHS: doctor will regularly check your health to see if you should carry on."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[4]",
-  "sentence": "NICE's 2019 review of the evidence found a higher risk of pneumonia caught in the community and of Clostridioides difficile, a gut infection, with PPIs.",
+  "sentence": "It also says longer-term use can lower the level of magnesium in the blood.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
+  ],
+  "note": "Second-pass re-retrieved text (verifier)"
+ },
+ {
+  "where": "body[4]",
+  "sentence": "For people taking it long term, the NHS says a doctor regularly checks whether they should carry on.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
+  ],
+  "note": "Second-pass re-retrieved text (verifier)"
+ },
+ {
+  "where": "body[4]",
+  "sentence": "NICE's 2019 review of its guideline found the evidence was not enough to change its advice on using PPIs.",
   "basis": "excerpt",
   "urls": [
    "https://www.nice.org.uk/guidance/cg184/resources/2019-surveillance-of-gastrooesophageal-reflux-disease-and-dyspepsia-in-adults-investigation-and-management-nice-guideline-cg184-6666535840/chapter/Overview-of-2019-surveillance-methods?tab=evidence"
   ],
-  "note": "NICE 2019 surveillance: increased risk of community-acquired pneumonia and C. difficile infection."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[4]",
-  "sentence": "It judged that this evidence did not change its advice to use PPIs where stomach acid needs to be reduced.",
+  "sentence": "It suggested regular review for people on long-term treatment, including trying a lower dose or stopping.",
   "basis": "excerpt",
   "urls": [
    "https://www.nice.org.uk/guidance/cg184/resources/2019-surveillance-of-gastrooesophageal-reflux-disease-and-dyspepsia-in-adults-investigation-and-management-nice-guideline-cg184-6666535840/chapter/Overview-of-2019-surveillance-methods?tab=evidence"
   ],
-  "note": "NICE: evidence insufficient to affect recommendations to use PPIs where acid suppression is needed."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[4]",
@@ -335,7 +326,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "NHS: usually you can stop without reducing your dose first."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[4]",
@@ -344,7 +335,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/omeprazole/common-questions-about-omeprazole/"
   ],
-  "note": "NHS: if taking a long time, speak to doctor before stopping; stopping suddenly could make stomach produce more acid; reducing gradually prevents this."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[5]",
@@ -353,42 +344,51 @@
   "urls": [
    "https://www.nhs.uk/conditions/stomach-ulcer/"
   ],
-  "note": "NHS stomach ulcer page: three tiers."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[5]",
-  "sentence": "It says to ask for an urgent GP appointment or get help from NHS 111 for tummy pain that keeps coming back or gets worse, loss of appetite, feeling full after very little food, weight loss without trying, difficulty swallowing, being sick repeatedly or constant tiredness.",
+  "sentence": "It says to see a GP for indigestion that does not go away with treatment, or tummy pain that keeps coming back.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/conditions/stomach-ulcer/"
   ],
-  "note": "NHS stomach ulcer urgent GP/111 tier list."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[5]",
-  "sentence": "It says to call 999 or go to A&E for vomiting blood or vomit that looks like ground coffee, blood in poo or black, sticky, very smelly poo, severe tummy pain, or sudden chest pain.",
+  "sentence": "It says to ask for an urgent GP appointment or get help from NHS 111 if tummy pain is getting worse or does not go away, for weight loss without trying, for being sick again and again, or for difficulty or pain when swallowing.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/conditions/stomach-ulcer/"
   ],
-  "note": "NHS stomach ulcer 999/A&E tier."
+  "note": "Second-pass re-retrieved text (verifier)"
  },
  {
   "where": "body[5]",
-  "sentence": "The NHS vomiting blood page also lists black poo with feeling faint or unwell among the reasons to call 999 or go to A&E.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/symptoms/vomiting-blood/"
-  ],
-  "note": "NHS vomiting blood page: black poo alongside feeling faint, confused or unwell -> 999/A&E (via search summary)."
- },
- {
-  "where": "body[5]",
-  "sentence": "For symptoms that persist without these signs, the NHS says to see a GP.",
+  "sentence": "It says to call 999 or go to A&E for vomiting bright red blood, vomit that looks like ground coffee, or sudden severe tummy pain.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/conditions/stomach-ulcer/"
   ],
-  "note": "NHS: see a GP if persistent symptoms of a stomach ulcer."
+  "note": "Second-pass re-retrieved text (verifier)"
+ },
+ {
+  "where": "body[5]",
+  "sentence": "The NHS says not to drive to A&E but to ask someone else to drive or call 999 for an ambulance.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/conditions/stomach-ulcer/"
+  ],
+  "note": "Second-pass re-retrieved text (verifier)"
+ },
+ {
+  "where": "body[5]",
+  "sentence": "The NHS stomach ache page also lists black, sticky poo among signs that need emergency help.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/symptoms/stomach-ache/"
+  ],
+  "note": "Second-pass re-retrieved text (verifier)"
  }
 ]
