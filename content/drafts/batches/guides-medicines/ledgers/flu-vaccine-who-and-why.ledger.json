@@ -4,61 +4,55 @@
   "sentence": "The NHS offers a yearly flu vaccine to listed groups, such as pregnant women, children and people with some long-term conditions.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "Search summary of NHS flu vaccine page listed adults over a set age, long-term conditions, pregnant women, care homes; children covered separately. Age group not restated."
+  "note": "Second pass: NHS flu page lists eligible groups incl. pregnant women and people with long-term conditions; child page covers children."
  },
  {
   "where": "summary",
   "sentence": "Side effects are usually mild.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://111.wales.nhs.uk/livewell/vaccinations/flujabsideeffects/"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page: most common side effects mild, better within 1 to 2 days."
+  "note": "Second pass: NHS: most common side effects are mild and get better in 1 to 2 days."
  },
  {
   "where": "keyPoints[0]",
   "sentence": "The NHS lists the groups eligible for a free flu vaccine each year, including people above a set age, pregnant women, care home residents, children and people with certain long-term conditions.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://www.nhs.uk/vaccinations/child-flu-vaccine/",
-   "https://www.gov.uk/government/publications/flu-vaccination-who-should-have-it-this-winter-and-why"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "Eligible groups as returned for NHS flu page, child flu page and UKHSA leaflet page."
+  "note": "Second pass: NHS flu page lists over-set-age adults, long-term conditions, pregnant, care home residents; child page for children."
  },
  {
   "where": "keyPoints[1]",
-  "sentence": "UKHSA's Green Book says flu viruses change gradually from season to season, which is why the vaccine is offered every year.",
+  "sentence": "The NHS says the types of flu virus the vaccine protects against are updated each year, and that protection from the vaccine goes down over time.",
   "basis": "excerpt",
   "urls": [
-   "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
-   "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "Green Book excerpt: antigenic drift occurs progressively from season to season. Link to yearly offer is partly textbook; site page says strains reselected annually."
+  "note": "Second pass: Gradual season-to-season change not retrieved as Green Book wording; NHS says the flu types the vaccine protects against are updated each year and protection goes down with time."
  },
  {
   "where": "keyPoints[2]",
-  "sentence": "The Green Book says inactivated flu vaccines cannot cause flu; the children's nasal spray holds weakened live viruses that only grow in the nose.",
+  "sentence": "The Green Book says inactivated flu vaccines cannot cause flu; the children's nasal spray holds weakened live viruses that grow mainly in the nose.",
   "basis": "excerpt",
   "urls": [
    "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
    "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "Green Book excerpt: all but one UK vaccines inactivated and cannot cause clinical influenza; LAIV attenuated, cold-adapted, replicates only in nasal passage."
+  "note": "Second pass: Green Book: inactivated vaccines cannot cause flu; LAIV viruses cold-adapted and replicate MAINLY in the nose (not 'only')."
  },
  {
   "where": "keyPoints[3]",
   "sentence": "Common side effects listed by NHS sources include a sore arm, a slightly raised temperature and aching muscles, which usually ease within a day or two.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page/child page: sore arm, slight temperature, aching muscles, better within 1 to 2 days."
+  "note": "Second pass: NHS/111 Wales: sore arm, slightly raised temperature, aching body/muscle aches, usually 1 to 2 days."
  },
  {
   "where": "keyPoints[4]",
@@ -67,7 +61,7 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page: book via GP surgery, pharmacy, NHS App; vaccinator trained to deal with allergic reactions and treat them immediately."
+  "note": "Second pass: NHS booking routes: GP surgery, pharmacy; person vaccinating is trained to deal with allergic reactions and treat them immediately."
  },
  {
   "where": "body[0]",
@@ -76,46 +70,35 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "General framing; NHS flu page and local NHS pages say flu can be serious for at-risk groups."
+  "note": "Second pass: Plain definition of flu; kept as one of two textbook sentences."
  },
  {
   "where": "body[0]",
-  "sentence": "UKHSA's Green Book, the UK guide to vaccines, explains that the proteins on the surface of flu viruses keep changing.",
+  "sentence": "The NHS says the types of flu virus the vaccine protects against are updated each year.",
   "basis": "excerpt",
   "urls": [
-   "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
+  ],
+  "note": "Second pass: Season-to-season 'small changes' description of antigenic drift not retrieved; NHS says the flu types the vaccine protects against are updated each year."
+ },
+ {
+  "where": "body[0]",
+  "sentence": "The NHS adds that protection from the flu vaccine goes down over time.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
+  ],
+  "note": "Second pass: NHS: protection from the flu vaccine goes down with time (not specified as adults only)."
+ },
+ {
+  "where": "body[0]",
+  "sentence": "UKHSA publishes information for healthcare practitioners on each year's flu vaccination programme.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.gov.uk/government/publications/flu-vaccination-programme-information-for-healthcare-practitioners/flu-vaccination-programme-2023-to-2024-information-for-healthcare-practitioners",
    "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "Green Book excerpt: changes in principal surface antigens (haemagglutinin, neuraminidase) make viruses antigenically labile."
- },
- {
-  "where": "body[0]",
-  "sentence": "It describes small changes building up from one season to the next, a process called antigenic drift.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
-   "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
-  ],
-  "note": "Green Book excerpt: minor changes, described as antigenic drift, occur progressively from season to season."
- },
- {
-  "where": "body[0]",
-  "sentence": "UKHSA publishes yearly programme letters setting out which vaccines suit each eligible group that season.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
-   "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
-  ],
-  "note": "Green Book excerpt: which vaccines are suitable for use in eligible groups each season is published in the annual programme letters."
- },
- {
-  "where": "body[0]",
-  "sentence": "UKHSA programme information also says protection from the vaccine fades over time in adults, which affects when adults are offered it.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.gov.uk/government/publications/vaccine-update-issue-375-flu-special-2026/vaccine-update-issue-375-flu-special-2026"
-  ],
-  "note": "Vaccine update 375: adults offered later because protection decreases over time in adults."
+  "note": "Second pass: 'Programme letters' not retrieved; GOV.UK publishes 'Flu vaccination programme 2026 to 2027: information for healthcare practitioners'."
  },
  {
   "where": "body[1]",
@@ -124,7 +107,7 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page lists eligible groups."
+  "note": "Second pass: NHS lists eligible groups."
  },
  {
   "where": "body[1]",
@@ -133,7 +116,7 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page: adults 65+, pregnant women, care home residents, people living with someone with weakened immune system. Age threshold omitted."
+  "note": "Second pass: NHS: 65 and over, pregnant, care home residents, people living with someone with weakened immune system."
  },
  {
   "where": "body[1]",
@@ -142,63 +125,52 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page: adults 18 to 64 with certain long-term conditions (ages omitted)."
+  "note": "Second pass: NHS: adults 18 to 64 with certain long-term conditions."
  },
  {
   "where": "body[1]",
-  "sentence": "The NHS names conditions that affect breathing, such as asthma, COPD and cystic fibrosis, as well as heart conditions, chronic kidney disease, liver disease, diabetes, Addison's disease, a learning disability and a very high body mass index.",
+  "sentence": "A UK government guide to this winter's flu vaccination lists conditions such as diabetes, some breathing conditions including asthma and COPD, heart disease, chronic kidney or liver disease, a learning disability, a weakened immune system, problems with the spleen and a very high body mass index.",
+  "basis": "excerpt",
+  "urls": [
+   "https://healthmedia.blog.gov.uk/2026/10/29/your-guide-to-flu-vaccination-this-winter/"
+  ],
+  "note": "Second pass: Current sources list diabetes, breathing conditions incl. asthma and COPD, heart disease, chronic kidney or liver disease, learning disability, weakened immunity, spleen problems, very high BMI; cystic fibrosis and Addison's not found in current sources; list came from a government blog, not the NHS page excerpt."
+ },
+ {
+  "where": "body[1]",
+  "sentence": "It adds that not every long-term condition qualifies.",
+  "basis": "excerpt",
+  "urls": [
+   "https://healthmedia.blog.gov.uk/2026/10/29/your-guide-to-flu-vaccination-this-winter/"
+  ],
+  "note": "Second pass: Government guide lists weakened immunity and spleen problems; also says not every long-term condition qualifies."
+ },
+ {
+  "where": "body[1]",
+  "sentence": "Frontline health and social care workers can get the vaccine through their employer, and the NHS also includes main carers of an older or disabled person.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page per search summary. BMI number omitted."
- },
- {
-  "where": "body[1]",
-  "sentence": "UKHSA programme information adds a weakened immune system and problems with the spleen.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.gov.uk/government/publications/vaccine-update-issue-375-flu-special-2026/vaccine-update-issue-375-flu-special-2026"
-  ],
-  "note": "Vaccine update 375 lists splenic dysfunction or asplenia among groups; search summary attributed weakened immunity and spleen problems to 'other NHS pages', so attribution is partly uncertain."
- },
- {
-  "where": "body[1]",
-  "sentence": "Frontline health and social care workers can get the vaccine through their employer, and UKHSA's leaflet also includes main carers of an older or disabled person.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://www.gov.uk/government/publications/flu-vaccination-who-should-have-it-this-winter-and-why"
-  ],
-  "note": "NHS flu page: frontline workers via employer; UKHSA leaflet page: carers allowance / main carer."
+  "note": "Second pass: NHS: frontline health and social care workers via employer; main carers for an older or disabled person eligible."
  },
  {
   "where": "body[1]",
   "sentence": "For children, the NHS offers the vaccine to young children in an eligible age band, to school-aged children and to children with certain health conditions.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
    "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
   ],
-  "note": "Search summary of NHS pages: children aged 2-3, Reception to Year 11, 6 months to under 18 with health conditions (ages omitted)."
+  "note": "Second pass: NHS child flu page: children in eligible age groups, school-aged children and those with health conditions offered the vaccine."
  },
  {
   "where": "body[1]",
-  "sentence": "An earlier UKHSA leaflet explains that pregnancy changes how the body handles infections like flu, and that vaccination in pregnancy passes some protection to the baby.",
+  "sentence": "The NHS says having the vaccine in pregnancy helps protect both the mother and the baby, including in the baby's first months.",
   "basis": "excerpt",
   "urls": [
-   "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1176378/UKHSA_12699_Flu_Vaccination_main_leaflet___Winter_2023-2024_04_WEB.pdf"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "2023-24 UKHSA leaflet edition; flagged as older edition by the search."
- },
- {
-  "where": "body[2]",
-  "sentence": "A vaccine trains the immune system, the body's defence against infection, to recognise a germ so it can respond faster if it meets the real thing.",
-  "basis": "textbook",
-  "urls": [
-   "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19"
-  ],
-  "note": "General definition of vaccination; plain fact."
+  "note": "Second pass: Drawn from a 2023-24 UKHSA leaflet; current NHS flu page says the vaccine helps protect both mother and baby, including in the baby's early months."
  },
  {
   "where": "body[2]",
@@ -208,7 +180,7 @@
    "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
    "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "Green Book excerpt: all but one influenza vaccines available in the UK are inactivated."
+  "note": "Second pass: Green Book: all but one UK flu vaccine inactivated."
  },
  {
   "where": "body[2]",
@@ -218,66 +190,62 @@
    "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
    "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "Green Book excerpt: cannot cause clinical influenza in those vaccinated."
+  "note": "Second pass: Green Book: inactivated vaccines cannot cause clinical influenza."
  },
  {
   "where": "body[2]",
-  "sentence": "NHS pages make the same point, describing the jab as containing only broken-down parts of the virus.",
+  "sentence": "The NHS says the injected flu vaccines used in the UK do not contain live flu viruses and cannot give someone flu.",
   "basis": "excerpt",
   "urls": [
-   "https://londonwinterwellness.nhs.uk/facts-about-the-flu-vaccine/",
-   "https://bwc.nhs.uk/flu-vaccinations/"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "Local NHS pages (nhs.uk domain): injected vaccine cannot give you flu; contains copies of broken-down parts. Exact page uncertain."
+  "note": "Second pass: 'Broken-down parts' not retrieved; NHS says injected flu vaccines used in UK do not contain live flu viruses and cannot give you flu."
  },
  {
   "where": "body[2]",
-  "sentence": "NHS sources add that protection takes some days to build, so a person can still catch flu or another bug soon after the jab.",
+  "sentence": "The NHS also says the vaccine takes time to start working.",
   "basis": "excerpt",
   "urls": [
-   "https://londonwinterwellness.nhs.uk/facts-about-the-flu-vaccine/",
-   "https://bwc.nhs.uk/flu-vaccinations/"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "Local NHS pages: protection starts 10-14 days after vaccination; feeling ill afterwards likely another illness or earlier infection. Exact page uncertain."
+  "note": "Second pass: NHS says vaccine usually takes up to 14 days to work; 'catch another bug soon after' not retrieved."
  },
  {
   "where": "body[2]",
-  "sentence": "They also say the vaccine does not cover every strain, but flu after vaccination is likely to be milder and shorter.",
+  "sentence": "It says no vaccine gives complete protection, but flu caught after vaccination is likely to be milder and shorter.",
   "basis": "excerpt",
   "urls": [
-   "https://londonwinterwellness.nhs.uk/facts-about-the-flu-vaccine/",
-   "https://bwc.nhs.uk/flu-vaccinations/"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "Local NHS page per search summary. Exact page uncertain."
+  "note": "Second pass: NHS: no vaccine gives complete protection; flu after vaccination likely milder and not last as long."
  },
  {
   "where": "body[3]",
   "sentence": "The NHS says most children are offered the flu vaccine as a nasal spray, and most school-aged children have it at school.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/child-flu-vaccine/",
-   "https://www.nhs.uk/vaccinations/flu-vaccine/"
+   "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
   ],
-  "note": "NHS child flu page and NHS flu page per search summaries."
+  "note": "Second pass: NHS child page: nasal spray for children; school-aged children vaccinated at school."
  },
  {
   "where": "body[3]",
   "sentence": "Children who cannot have the spray are offered an injection instead.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/conditions/vaccinations/child-flu-vaccine/?utm_sq=fnhq37gcdr"
+   "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
   ],
-  "note": "Child flu vaccine NHS page: those unable to have the spray (e.g. severe egg anaphylaxis needing intensive care) offered injection."
+  "note": "Second pass: NHS child page: children who cannot have the spray offered an injected vaccine."
  },
  {
   "where": "body[3]",
-  "sentence": "The Green Book explains that the nasal spray contains live viruses that have been weakened and adapted to cold, so they can only grow in the cooler lining of the nose.",
+  "sentence": "The Green Book explains that the nasal spray contains live viruses that have been weakened and adapted to cold, so they grow mainly in the cooler lining of the nose.",
   "basis": "excerpt",
   "urls": [
    "https://www.gov.uk/government/publications/influenza-the-green-book-chapter-19",
    "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "Green Book excerpt: LAIV attenuated and cold-adapted, replicates only at lower temperatures in nasal passage."
+  "note": "Second pass: Green Book: cold-adapted viruses replicate mainly (not only) in the cooler nasal passage."
  },
  {
   "where": "body[3]",
@@ -286,16 +254,16 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page refers to the jab for adults; search summary: injected vaccine most adults receive."
+  "note": "Second pass: NHS refers to injected flu vaccines for adults."
  },
  {
   "where": "body[3]",
-  "sentence": "NHS information notes that the nasal spray contains pork gelatine, which matters to some families.",
+  "sentence": "The NHS says the nasal spray contains pork gelatine, while the injected vaccine offered instead does not.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/conditions/vaccinations/child-flu-vaccine/?utm_sq=fnhq37gcdr"
+   "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
   ],
-  "note": "Search summary: 'another NHS page' notes pork gelatine; likely child flu page, attribution uncertain."
+  "note": "Second pass: NHS child page: spray contains porcine gelatine; injected alternative does not contain pork gelatine. 'Matters to some families' not retrieved."
  },
  {
   "where": "body[4]",
@@ -304,35 +272,34 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page: mild, better within 1 to 2 days."
+  "note": "Second pass: NHS: most common side effects mild, better in 1 to 2 days."
  },
  {
   "where": "body[4]",
   "sentence": "After the injection these include a sore arm where the needle went in, a slightly raised temperature and aching muscles.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://www.nhs.uk/conditions/vaccinations/child-flu-vaccine/?utm_sq=fnhq37gcdr"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page and child page: sore arm, slight temperature, aching muscles."
+  "note": "Second pass: NHS / 111 Wales: sore arm, slightly raised temperature, aching body/muscles."
  },
  {
   "where": "body[4]",
   "sentence": "The NHS lists a runny or blocked nose, headache, tiredness and loss of appetite after the nasal spray.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/conditions/vaccinations/child-flu-vaccine/?utm_sq=fnhq37gcdr"
+   "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
   ],
-  "note": "NHS child flu page: nasal spray side effects."
+  "note": "Second pass: NHS child page: blocked or runny nose, loss of appetite, tiredness, headache."
  },
  {
   "where": "body[4]",
-  "sentence": "NHS 111 Wales says that, as with all vaccines, there is a very small chance of a severe allergic reaction called anaphylaxis, which usually happens within minutes.",
+  "sentence": "NHS 111 Wales says a severe allergic reaction, called anaphylaxis, is very rare and usually happens within a few minutes of vaccination.",
   "basis": "excerpt",
   "urls": [
    "https://111.wales.nhs.uk/livewell/vaccinations/flujabsideeffects/"
   ],
-  "note": "NHS 111 Wales flu vaccine side effects page."
+  "note": "Second pass: 111 Wales: anaphylaxis very rare, usually within a few minutes; 'as with all vaccines' not retrieved."
  },
  {
   "where": "body[4]",
@@ -341,72 +308,64 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page per search summary."
+  "note": "Second pass: NHS: person vaccinating trained to deal with allergic reactions and treat them immediately."
  },
  {
   "where": "body[4]",
-  "sentence": "For questions about side effects afterwards, a pharmacist or GP can advise, and NHS 111 gives urgent advice.",
-  "basis": "excerpt",
+  "sentence": "A pharmacist or GP can answer questions about side effects afterwards, and NHS 111 can give urgent advice.",
+  "basis": "textbook",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://111.wales.nhs.uk/livewell/vaccinations/flujabsideeffects/"
+   "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "Route to advice per brief; NHS 111 Wales page gives self-care and advice routes. Not a direct quote."
+  "note": "Second pass: Generic route-to-advice signposting (site rule); not retrieved as NHS wording. 999 wording for a severe reaction was searched for and not retrieved, so not added."
  },
  {
   "where": "body[4]",
-  "sentence": "Suspected side effects can be reported through the MHRA Yellow Card scheme.",
+  "sentence": "UKHSA guidance says suspected side effects of flu vaccines can be reported to the MHRA through the Yellow Card scheme.",
   "basis": "excerpt",
   "urls": [
-   "https://111.wales.nhs.uk/livewell/vaccinations/flujabsideeffects/"
+   "https://www.gov.uk/government/publications/flu-vaccination-programme-information-for-healthcare-practitioners/flu-vaccination-programme-2023-to-2024-information-for-healthcare-practitioners",
+   "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "Search summary: side effects can be reported via Yellow Card; page attribution likely NHS 111 Wales, uncertain."
+  "note": "Second pass: GOV.UK practitioner guidance: suspected reactions to flu vaccines reported to MHRA via Yellow Card; anyone can report. Not confirmed on 111 Wales page itself."
  },
  {
   "where": "body[5]",
-  "sentence": "The NHS says almost everyone who is eligible can have the vaccine.",
+  "sentence": "The NHS says the people who cannot have the flu vaccine are those who have had a serious allergic reaction to a previous dose or to an ingredient in it.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page: almost everyone eligible can have it."
+  "note": "Second pass: NHS: cannot have it after a serious allergic reaction to a previous dose or an ingredient."
  },
  {
   "where": "body[5]",
-  "sentence": "The exception is anyone who has had a serious allergic reaction to a previous dose or to an ingredient in the vaccine.",
+  "sentence": "NHS 111 Wales says it is wise for someone unwell with a high temperature to delay the vaccine until they feel better.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/"
+   "https://111.wales.nhs.uk/livewell/vaccinations/flujabwhoshouldnt/"
   ],
-  "note": "NHS flu page: cannot have it after anaphylaxis to previous dose or ingredient."
+  "note": "Second pass: NHS 111 Wales: if unwell with a high temperature, wise to delay vaccination until you feel better."
  },
  {
   "where": "body[5]",
-  "sentence": "Local NHS pages say that someone with a high temperature should wait until they feel better before having it.",
+  "sentence": "UKHSA guidance for healthcare practitioners says egg allergy is no longer a reason not to give any flu vaccine used in the UK.",
   "basis": "excerpt",
   "urls": [
-   "https://notts.icb.nhs.uk/your-health/vaccinations/flu/",
-   "https://www.westandnorthlondon.icb.nhs.uk/your-health/health-services/vaccinations/seasonal-vaccinations/flu"
+   "https://www.gov.uk/government/publications/flu-vaccination-programme-information-for-healthcare-practitioners/flu-vaccination-programme-2023-to-2024-information-for-healthcare-practitioners",
+   "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "ICB page per search summary; exact page uncertain."
+  "note": "Second pass: Outdated: current GOV.UK practitioner guidance and Green Book say egg allergy is no longer a contraindication to any UK flu vaccine and there is no need to ask about it; the 'tell the person' wording survives only on older local pages."
  },
  {
   "where": "body[5]",
-  "sentence": "NHS information says some flu vaccines contain egg protein, so people with an egg allergy are advised to tell the person giving it.",
+  "sentence": "It also says there is no need to ask about egg allergy before a flu vaccine is given.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/"
+   "https://www.gov.uk/government/publications/flu-vaccination-programme-information-for-healthcare-practitioners/flu-vaccination-programme-2023-to-2024-information-for-healthcare-practitioners",
+   "https://assets.publishing.service.gov.uk/media/6838317b5150d70c85aafab9/Green-book-chapter-19-influenza-28May2025.pdf"
   ],
-  "note": "Search summary attributed egg-protein note alongside NHS flu page text; attribution uncertain (may be a GP practice page)."
- },
- {
-  "where": "body[5]",
-  "sentence": "For children, the NHS says most with an egg allergy can have the nasal spray, but those who once needed intensive care for an egg reaction are offered an injection.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/conditions/vaccinations/child-flu-vaccine/?utm_sq=fnhq37gcdr"
-  ],
-  "note": "NHS child flu vaccine page."
+  "note": "Second pass: Outdated intensive-care rule; JCVI/UKHSA now say no need to ask about egg allergy before flu vaccination."
  },
  {
   "where": "body[6]",
@@ -415,7 +374,7 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page lists booking options."
+  "note": "Second pass: NHS flu page lists booking routes."
  },
  {
   "where": "body[6]",
@@ -424,34 +383,24 @@
   "urls": [
    "https://www.nhs.uk/vaccinations/flu-vaccine/"
   ],
-  "note": "NHS flu page: book online/NHS App, pharmacy, GP surgery."
+  "note": "Second pass: NHS: book online or in NHS App, find a pharmacy offering free flu vaccination, or contact GP surgery."
  },
  {
   "where": "body[6]",
   "sentence": "Some pharmacies offer walk-in appointments without booking.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/"
+   "https://www.nhs.uk/nhs-services/vaccination-and-booking-services/find-a-pharmacy-that-offers-free-flu-vaccination/"
   ],
-  "note": "NHS flu page per search summary."
+  "note": "Second pass: NHS: check whether pharmacy offers booked or walk-in appointments; pharmacy finder says no need to book."
  },
  {
   "where": "body[6]",
-  "sentence": "Some people are vaccinated through a maternity service, their care home or their employer, and many children have it at school.",
+  "sentence": "A UK government guide says the NHS online booking service checks whether a person needs the vaccine.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/",
-   "https://www.nhs.uk/vaccinations/child-flu-vaccine/"
+   "https://healthmedia.blog.gov.uk/2026/10/29/your-guide-to-flu-vaccination-this-winter/"
   ],
-  "note": "NHS flu page and child page."
- },
- {
-  "where": "body[6]",
-  "sentence": "A pharmacist or the GP surgery can explain whether a person is in an eligible group this year.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/vaccinations/flu-vaccine/"
-  ],
-  "note": "Route-to-advice sentence based on NHS flu page suggesting GP/pharmacist."
+  "note": "Second pass: Pharmacist/GP explaining eligibility not retrieved; government guide says the online booking service checks whether a person needs the vaccine."
  }
 ]
