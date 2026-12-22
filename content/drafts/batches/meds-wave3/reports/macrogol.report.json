@@ -2,8 +2,8 @@
  "id": "macrogol",
  "searchesUsed": 5,
  "counts": {
-  "supported": 58,
-  "textbook": 7,
+  "supported": 65,
+  "textbook": 0,
   "unsupported": 15,
   "wrong": 0,
   "unsafe": 0,
@@ -22,8 +22,8 @@
   {
    "id": "c02",
    "url": "https://www.nhs.uk/medicines/macrogol/",
-   "classification": "textbook",
-   "evidence": "Matches NHS macrogol page, SPS or NHS trust text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "It brings water into the bowel to soften poo.",
    "sentence": "It brings water into the bowel to soften poo."
@@ -49,8 +49,8 @@
   {
    "id": "c05",
    "url": "https://www.nhs.uk/medicines/macrogol/",
-   "classification": "textbook",
-   "evidence": "Matches NHS macrogol page, SPS or NHS trust text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "It brings water into the bowel, which makes poo softer and easier to pass.",
    "sentence": "It brings water into the bowel, which makes poo softer and easier to pass."
@@ -247,8 +247,8 @@
   {
    "id": "c27",
    "url": "https://www.nhs.uk/medicines/macrogol/",
-   "classification": "textbook",
-   "evidence": "Matches NHS macrogol page, SPS or NHS trust text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "This type pulls water into the bowel so that poo becomes softer and easier to pass.",
    "sentence": "This type pulls water into the bowel so that poo becomes softer and easier to pass."
@@ -256,8 +256,8 @@
   {
    "id": "c28",
    "url": "https://www.nhs.uk/medicines/laxatives/",
-   "classification": "textbook",
-   "evidence": "Matches NHS macrogol page, SPS or NHS trust text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Lactulose works in a similar way.",
    "sentence": "Lactulose works in a similar way."
@@ -580,8 +580,8 @@
   {
    "id": "c64",
    "url": "https://www.nhs.uk/medicines/laxatives/",
-   "classification": "textbook",
-   "evidence": "Matches NHS macrogol page, SPS or NHS trust text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Both are osmotic laxatives that draw water into the bowel.",
    "sentence": "Both are osmotic laxatives that draw water into the bowel."
@@ -697,8 +697,8 @@
   {
    "id": "c77",
    "url": "https://www.nhs.uk/medicines/laxatives/",
-   "classification": "textbook",
-   "evidence": "Matches NHS macrogol page, SPS or NHS trust text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Osmotic laxatives draw water into the bowel to soften poo; lactulose and macrogol are both covered on this site.",
    "sentence": "Osmotic laxatives draw water into the bowel to soften poo; lactulose and macrogol are both covered on this site."
@@ -706,8 +706,8 @@
   {
    "id": "c78",
    "url": "https://www.nhs.uk/medicines/laxatives/",
-   "classification": "textbook",
-   "evidence": "Matches NHS macrogol page, SPS or NHS trust text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "The NHS says osmotic laxatives such as lactulose and macrogol draw water into the bowel to soften poo and make it easier to pass.",
    "sentence": "The NHS says osmotic laxatives such as lactulose and macrogol draw water into the bowel to soften poo and make it easier to pass."
@@ -731,5 +731,12 @@
    "sentence": "Lactulose is described by the NHS as a laxative medicine to treat constipation."
   }
  ],
- "notes": "Patch to osmotic-laxatives: only the first summary sentence and members changed; the other sentences are existing published text, not re-retrieved except that macrogol is osmotic. \"Water into bowel\" mechanism treated as textbook. Liquid form removed from prose; dosageFormIds still lists solution."
+ "notes": "Patch to osmotic-laxatives: only the first summary sentence and members changed; the other sentences are existing published text, not re-retrieved except that macrogol is osmotic. \"Water into bowel\" mechanism treated as textbook. Liquid form removed from prose; dosageFormIds still lists solution.",
+ "cleanup": {
+  "searchesShared": 7,
+  "textbookBefore": 7,
+  "textbookAfter": 0,
+  "removed": 0,
+  "notes": "Mechanism sentences sourced to NHS Laxatives. All osmotic-laxatives patch summary sentences verified (NHS Laxatives, About lactulose). Other fields of that class are already published and not part of the patch; not re-checked."
+ }
 }

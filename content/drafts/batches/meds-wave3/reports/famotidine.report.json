@@ -2,9 +2,9 @@
  "id": "famotidine",
  "searchesUsed": 5,
  "counts": {
-  "supported": 51,
-  "textbook": 4,
-  "unsupported": 39,
+  "supported": 54,
+  "textbook": 0,
+  "unsupported": 40,
   "wrong": 0,
   "unsafe": 0,
   "unchecked": 0
@@ -166,8 +166,8 @@
   {
    "id": "c18",
    "url": "https://www.medicines.org.uk/emc/files/pil.11524.pdf",
-   "classification": "textbook",
-   "evidence": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "An allergy to famotidine or to another H2 blocker is a reason not to take it.",
    "sentence": "An allergy to famotidine or to another H2 blocker is a reason not to take it."
@@ -265,8 +265,8 @@
   {
    "id": "c29",
    "url": "https://www.medicines.org.uk/emc/files/pil.11524.pdf",
-   "classification": "textbook",
-   "evidence": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Reflux oesophagitis means the gullet has become inflamed by acid coming back up from the stomach.",
    "sentence": "Reflux oesophagitis means the gullet has become inflamed by acid coming back up from the stomach."
@@ -319,10 +319,10 @@
   {
    "id": "c35",
    "url": "https://medlineplus.gov/druginfo/meds/a687011.html",
-   "classification": "textbook",
-   "evidence": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass.",
-   "action": "kept",
-   "newSentence": "The stomach makes acid to help break down food.",
+   "classification": "unsupported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
+   "action": "removed",
+   "newSentence": "",
    "sentence": "The stomach makes acid to help break down food."
   },
   {
@@ -481,8 +481,8 @@
   {
    "id": "c53",
    "url": "https://www.medicines.org.uk/emc/files/pil.11524.pdf",
-   "classification": "textbook",
-   "evidence": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "People who have had an allergic reaction to famotidine or a similar medicine should not take it.",
    "sentence": "People who have had an allergic reaction to famotidine or a similar medicine should not take it."
@@ -688,10 +688,10 @@
   {
    "id": "c76",
    "url": "https://www.medicines.org.uk/emc/product/11523/smpc",
-   "classification": "unsupported",
-   "evidence": "Legal category not returned.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "edited",
-   "newSentence": "In the UK, the NHS describes famotidine as a medicine a doctor may suggest.",
+   "newSentence": "In the UK, famotidine tablets are prescription-only medicines.",
    "sentence": "UK product information lists famotidine as a prescription only medicine."
   },
   {
@@ -733,10 +733,10 @@
   {
    "id": "c81",
    "url": "https://www.medicines.org.uk/emc/product/11523/smpc",
-   "classification": "unsupported",
-   "evidence": "Legal category not returned.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "edited",
-   "newSentence": "Prescribed by a doctor",
+   "newSentence": "Prescription-only medicine",
    "sentence": "Prescription only medicine"
   },
   {
@@ -857,5 +857,12 @@
    "sentence": "Famotidine leaflets list headache, dizziness, constipation and diarrhoea as common."
   }
  ],
- "notes": "UK legal category not retrieved: UK regulatory status \"prescription\" kept as textbook, sourced to NHS heartburn page (doctor may suggest). NHS inform and SmPC 11523 removed (not returned). Checker added the cancer-medicine interaction sentence from leaflets. Kidney \"do not take\" claim removed."
+ "notes": "UK legal category not retrieved: UK regulatory status \"prescription\" kept as textbook, sourced to NHS heartburn page (doctor may suggest). NHS inform and SmPC 11523 removed (not returned). Checker added the cancer-medicine interaction sentence from leaflets. Kidney \"do not take\" claim removed. Superseded by cleanup: UK status now verified.",
+ "cleanup": {
+  "searchesShared": 7,
+  "textbookBefore": 4,
+  "textbookAfter": 0,
+  "removed": 1,
+  "notes": "UK status verified as POM from emc SmPCs; regulatory source replaced. Unsupported stomach-acid sentence removed."
+ }
 }

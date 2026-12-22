@@ -2,8 +2,8 @@
  "id": "senna",
  "searchesUsed": 5,
  "counts": {
-  "supported": 66,
-  "textbook": 10,
+  "supported": 76,
+  "textbook": 0,
   "unsupported": 15,
   "wrong": 0,
   "unsafe": 0,
@@ -13,8 +13,8 @@
   {
    "id": "c01",
    "url": "https://www.nhs.uk/medicines/senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Senna is a stimulant laxative, made from the leaves and fruit of the senna plant, used for constipation.",
    "sentence": "Senna is a stimulant laxative, made from the leaves and fruit of the senna plant, used for constipation."
@@ -49,10 +49,10 @@
   {
    "id": "c05",
    "url": "https://www.nhs.uk/medicines/senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
-   "action": "kept",
-   "newSentence": "It stimulates the muscles that line the gut, helping them move poo along the bowel.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
+   "action": "edited",
+   "newSentence": "It stimulates the muscles in the gut, helping them move poo along the bowel.",
    "sentence": "It stimulates the muscles that line the gut, helping them move poo along the bowel."
   },
   {
@@ -220,8 +220,8 @@
   {
    "id": "c24",
    "url": "https://www.nhs.uk/medicines/senna/about-senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "It comes from the leaves and fruit of the senna plant.",
    "sentence": "It comes from the leaves and fruit of the senna plant."
@@ -229,8 +229,8 @@
   {
    "id": "c25",
    "url": "https://www.nhs.uk/medicines/senna/about-senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "It comes as tablets and as a syrup.",
    "sentence": "It comes as tablets and as a syrup."
@@ -238,8 +238,8 @@
   {
    "id": "c26",
    "url": "https://www.nhs.uk/medicines/senna/about-senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Senokot is a common brand name.",
    "sentence": "Senokot is a common brand name."
@@ -292,10 +292,10 @@
   {
    "id": "c32",
    "url": "https://www.nhs.uk/medicines/senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
-   "action": "kept",
-   "newSentence": "It stimulates the muscles lining the gut so they push poo along.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
+   "action": "edited",
+   "newSentence": "It stimulates the muscles in the gut so they push poo along.",
    "sentence": "It stimulates the muscles lining the gut so they push poo along."
   },
   {
@@ -400,8 +400,8 @@
   {
    "id": "c44",
    "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Signs include a swollen throat or tongue, a raised itchy rash and difficulty breathing, and they need 999.",
    "sentence": "Signs include a swollen throat or tongue, a raised itchy rash and difficulty breathing, and they need 999."
@@ -724,8 +724,8 @@
   {
    "id": "c80",
    "url": "https://www.nhs.uk/medicines/senna/about-senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Senokot",
    "sentence": "Senokot"
@@ -751,8 +751,8 @@
   {
    "id": "c83",
    "url": "https://www.nhs.uk/medicines/senna/",
-   "classification": "textbook",
-   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "kept",
    "newSentence": "Stimulant laxatives, such as senna, stimulate the muscles of the gut to move poo along.",
    "sentence": "Stimulant laxatives, such as senna, stimulate the muscles of the gut to move poo along."
@@ -787,10 +787,10 @@
   {
    "id": "c87",
    "url": "https://www.nhs.uk/medicines/senna/",
-   "classification": "textbook",
-   "evidence": "Basic pharmacology; NHS attribution not returned.",
+   "classification": "supported",
+   "evidence": "Cleanup re-retrieval; see ledger.",
    "action": "edited",
-   "newSentence": "Senna stimulates the muscles lining the gut, helping them move poo along the bowel.",
+   "newSentence": "Senna stimulates the muscles in the gut, helping them move poo along the bowel.",
    "sentence": "The NHS says senna stimulates the muscles lining the gut, helping them move poo along the bowel."
   },
   {
@@ -830,5 +830,12 @@
    "sentence": "Stomach cramps and diarrhoea are the usual side effects of senna."
   }
  ],
- "notes": "Budget used. Textbook items (plant origin, gut-muscle action, syrup, Senokot) may slightly exceed 1 in 20. NHS pages conflict on pregnancy/breastfeeding (who-can lists them as check first); page wording already cautious. No age numbers in prose."
+ "notes": "Budget used. Textbook items (plant origin, gut-muscle action, syrup, Senokot) may slightly exceed 1 in 20. NHS pages conflict on pregnancy/breastfeeding (who-can lists them as check first); page wording already cautious. No age numbers in prose.",
+ "cleanup": {
+  "searchesShared": 7,
+  "textbookBefore": 10,
+  "textbookAfter": 0,
+  "removed": 0,
+  "notes": "Textbook sentences now sourced to NHS About senna; \"lining the gut\" reworded to \"in the gut\". NHS pages give onset as 8 or 8 to 12 hours; \"about 8 hours\" kept."
+ }
 }

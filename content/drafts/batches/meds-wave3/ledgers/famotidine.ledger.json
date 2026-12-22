@@ -151,11 +151,11 @@
  {
   "where": "medications.famotidine.cautions[0]",
   "sentence": "An allergy to famotidine or to another H2 blocker is a reason not to take it.",
-  "basis": "textbook",
+  "basis": "excerpt",
   "urls": [
-   "https://www.medicines.org.uk/emc/files/pil.11524.pdf"
+   "https://www.medicines.org.uk/emc/files/pil.11523.pdf"
   ],
-  "note": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass."
+  "note": "emc famotidine leaflets (re-retrieved): do not take if allergic to famotidine or other H2 blockers; reflux oesophagitis is gullet inflammation from stomach acid rising. Summary blends several leaflets."
  },
  {
   "where": "medications.famotidine.cautions[1]",
@@ -281,11 +281,11 @@
  {
   "where": "medications.famotidine.article.sections[0].body",
   "sentence": "Reflux oesophagitis means the gullet has become inflamed by acid coming back up from the stomach.",
-  "basis": "textbook",
+  "basis": "excerpt",
   "urls": [
-   "https://www.medicines.org.uk/emc/files/pil.11524.pdf"
+   "https://www.medicines.org.uk/emc/files/pil.11523.pdf"
   ],
-  "note": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass."
+  "note": "emc famotidine leaflets (re-retrieved): do not take if allergic to famotidine or other H2 blockers; reflux oesophagitis is gullet inflammation from stomach acid rising. Summary blends several leaflets."
  },
  {
   "where": "medications.famotidine.article.sections[0].body",
@@ -304,15 +304,6 @@
    "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
   ],
   "note": "NHS inform not returned; NHS heartburn page gives this."
- },
- {
-  "where": "medications.famotidine.article.sections[1].body",
-  "sentence": "The stomach makes acid to help break down food.",
-  "basis": "textbook",
-  "urls": [
-   "https://medlineplus.gov/druginfo/meds/a687011.html"
-  ],
-  "note": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass."
  },
  {
   "where": "medications.famotidine.article.sections[1].body",
@@ -453,11 +444,11 @@
  {
   "where": "medications.famotidine.article.sections[3].body",
   "sentence": "People who have had an allergic reaction to famotidine or a similar medicine should not take it.",
-  "basis": "textbook",
+  "basis": "excerpt",
   "urls": [
-   "https://www.medicines.org.uk/emc/files/pil.11524.pdf"
+   "https://www.medicines.org.uk/emc/files/pil.11523.pdf"
   ],
-  "note": "Matches famotidine leaflet, MedlinePlus or NHS heartburn text retrieved in this pass."
+  "note": "emc famotidine leaflets (re-retrieved): do not take if allergic to famotidine or other H2 blockers; reflux oesophagitis is gullet inflammation from stomach acid rising. Summary blends several leaflets."
  },
  {
   "where": "medications.famotidine.article.sections[3].body",
@@ -636,12 +627,12 @@
  },
  {
   "where": "medications.famotidine.article.faqs[3].a",
-  "sentence": "In the UK, the NHS describes famotidine as a medicine a doctor may suggest.",
+  "sentence": "In the UK, famotidine tablets are prescription-only medicines.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+   "https://www.medicines.org.uk/emc/product/100584/smpc"
   ],
-  "note": "Legal category not returned."
+  "note": "emc SmPCs for famotidine tablets: prescription only medicine (POM)."
  },
  {
   "where": "medications.famotidine.article.faqs[3].a",
@@ -682,12 +673,12 @@
  },
  {
   "where": "medications.famotidine.article.keyFacts[2].value",
-  "sentence": "Prescribed by a doctor",
+  "sentence": "Prescription-only medicine",
   "basis": "excerpt",
   "urls": [
-   "https://medlineplus.gov/druginfo/meds/a687011.html"
+   "https://www.medicines.org.uk/emc/product/100584/smpc"
   ],
-  "note": "Legal category not returned."
+  "note": "emc SmPCs: POM."
  },
  {
   "where": "medications.famotidine.article.keyFacts[3].value",
