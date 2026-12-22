@@ -1,0 +1,2 @@
+- methotrexate day spacing rests on Specialist Pharmacy Service / NHS trust text in a blended summary; recheck URL.
+- Class id 'folates' is new; check no parallel task adds another.
