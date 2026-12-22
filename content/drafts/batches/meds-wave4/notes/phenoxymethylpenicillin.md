@@ -1,0 +1,3 @@
+- No brand names retrieved; brands.UK empty.
+- drug-classes#penicillins (existing) lists only amoxicillin under `medications`; maintainer may add this id.
+- NHS pages differ on the after-food gap before a dose, so no interval is given. Warfarin caution comes from an NHS England PGD.

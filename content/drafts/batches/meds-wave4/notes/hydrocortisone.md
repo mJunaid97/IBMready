@@ -1,0 +1,4 @@
+- The 999 adrenal crisis sentence: search summaries blended NHS pages and trust leaflets; second pass must confirm which NHS page carries it.
+- NHS "who can and cannot take" lists pregnancy/breastfeeding as check-first, while the NHS pregnancy page says it can be taken.
+- NHS section on interactions with other medicines was not retrieved, so only alcohol and live vaccines are covered.
+- No brand names retrieved. No steroid-card or other thresholds given.
