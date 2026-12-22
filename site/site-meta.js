@@ -39,8 +39,8 @@ export const SITE = {
     "organs": 48,
     "anatomyArticles": 48,
     "terms": 156,
-    "topics": 688,
-    "links": 7734,
+    "topics": 701,
+    "links": 7836,
     "testCategories": 36,
     "testConcepts": 837,
     "classConcepts": 537,
@@ -57,6 +57,6 @@ export const SITE = {
     "targets": 24,
     "first-aid": 16,
     "health": 9,
-    "blog": 221
+    "blog": 234
   }
 };
