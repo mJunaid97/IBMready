@@ -58,7 +58,7 @@ const inspect = () => page.evaluate(() => {
 
 // 1. every page type renders with complete metadata
 const pages = ['', 'anatomy/', 'organs/', 'systems/', 'medical-terms/', 'study/', 'tools/', 'tools/drug-interaction-checker/', 'editorial/drug-interaction-methodology/', 'about/', 'editorial-policy/', 'medical-review-policy/', 'references-policy/', 'corrections-policy/', 'disclaimer/', 'contact/', 'roadmap/', 'search/?q=knee',
-  ...['physiology', 'symptoms', 'conditions', 'tests', 'biomarkers', 'imaging', 'procedures', 'medications', 'drug-classes', 'targets', 'first-aid', 'health', 'compare', 'tests/categories', 'medications/classes'].map(t => `${t}/`)].map(p => PRETTY || !p.endsWith('/') ? p : p + 'index.html');
+  ...['physiology', 'symptoms', 'conditions', 'tests', 'biomarkers', 'imaging', 'procedures', 'medications', 'drug-classes', 'targets', 'first-aid', 'health', 'blog', 'compare', 'tests/categories', 'medications/classes'].map(t => `${t}/`)].map(p => PRETTY || !p.endsWith('/') ? p : p + 'index.html');
 const hrefs = new Set(); const titles = new Map();
 for (const p of pages) {
   await page.goto(base + p, { waitUntil: 'load' });
@@ -98,7 +98,7 @@ for (const [kind, id, u, needsRefs] of entityPages) {
   if (r.h1s !== 1 || !r.h1 || r.h1 === 'Not found') probs.push(`h1 "${r.h1}" ×${r.h1s}`);
   if (!r.canonical.endsWith(PRETTY ? `/${id}/` : `?id=${id}`)) probs.push(`canonical ${r.canonical}`);
   if (!r.robots || !r.desc || !r.og) probs.push('metadata incomplete');
-  if (r.ldErr || !r.ld.includes('BreadcrumbList') || !r.ld.includes('MedicalWebPage')) probs.push(`json-ld ${r.ldErr || r.ld.join(',')}`);
+  if (r.ldErr || !r.ld.includes('BreadcrumbList') || !r.ld.includes(kind === 'blog' ? 'WebPage' : 'MedicalWebPage')) probs.push(`json-ld ${r.ldErr || r.ld.join(',')}`);
   if (r.crumbs < 3) probs.push(`breadcrumbs ${r.crumbs}`);
   if (!r.rel) probs.push('no related links'); if (needsRefs && !r.refs) probs.push('no sources'); if (!r.editorial) probs.push('no editorial block');
   if (!r.brand) probs.push('brand assets missing'); if (r.emoji) probs.push('emoji used as an icon');
@@ -106,6 +106,12 @@ for (const [kind, id, u, needsRefs] of entityPages) {
   if (kind === 'anatomy' && !r.locator) probs.push('no "where in the body" figure');
   if (kind === 'anatomy' && r.facade && !r.primaryImg) probs.push('no primaryImageOfPage in the schema');
   if (kind === 'symptoms' && r.urgentNo999) probs.push('red-flag list does not name 999');
+  if (kind === 'blog') {   // an article or news brief: Article/NewsArticle schema, key points, a dated byline and (news) a source box
+    const b = await page.evaluate(() => ({ kp: !!document.querySelector('.key-points'), byline: !!document.querySelector('.byline time'), src: !!document.querySelector('.source-box'), news: /Health news/.test(document.querySelector('.byline')?.textContent || '') }));
+    if (!r.ld.some(t => t === 'Article' || t === 'NewsArticle')) probs.push(`no Article/NewsArticle in the schema (${r.ld.join(',')})`);
+    if (!b.kp) probs.push('no key points'); if (!b.byline) probs.push('no dated byline'); if (b.news && !b.src) probs.push('news brief without its source box');
+    if (b.news && !r.ld.includes('NewsArticle')) probs.push('news brief is not a NewsArticle');
+  }
   if (/^[a-z0-9]/.test(r.desc)) probs.push(`description starts mid-sentence: ${r.desc.slice(0, 40)}`);
   if (titles.has(r.title)) probs.push(`duplicate title of ${titles.get(r.title)}`); titles.set(r.title, `${kind}/${id}`);
   if (descs.has(r.desc)) probs.push(`duplicate description of ${descs.get(r.desc)}`); descs.set(r.desc, `${kind}/${id}`);
@@ -131,7 +137,7 @@ if (ta < 2) fail(`typeahead returned ${ta} results for "knee"`); else ok(`typeah
 // 4b. hub filters work after hydration
 await page.goto(dirUrl('conditions'), { waitUntil: 'load' }); await rendered();
 const before = await page.evaluate(() => document.querySelectorAll('#cards .card').length);
-await page.fill('#q', 'gout'); await page.waitForTimeout(600);
+await page.fill('#q', 'gout'); await page.waitForFunction((n) => document.querySelectorAll('#cards .card').length < n, before, { timeout: 30000 }).catch(() => {});
 const after = await page.evaluate(() => document.querySelectorAll('#cards .card').length);
 if (!(before > 10 && after >= 1 && after < before)) fail(`hub filter: ${before} cards → ${after} after filtering`); else ok(`hub filter: ${before} cards → ${after} for "gout"`);
 // 4c. hub filters: live count, URL state, body-system facet, A–Z bar hidden while filtered, clear button, deep-link restore
@@ -145,7 +151,7 @@ const hr = await page.evaluate(() => ({ cards: document.querySelectorAll('#cards
 if (!(hr.cards >= 1 && hr.cards < before && hr.pressed === 'cardiovascular' && hr.sys === 'heart')) fail(`hub deep link: ${JSON.stringify(hr)}`); else ok(`hub deep link: ?cat=cardiovascular&system=heart restores ${hr.cards} cards`);
 // search page: type and body-system filters with a live count, state in the URL
 await page.goto(dirUrl('search') + '?q=pain&type=symptoms', { waitUntil: 'load' }); await page.waitForFunction(() => /result/.test(document.getElementById('result-count')?.textContent || ''), null, { timeout: 30000 });
-await page.selectOption('#system-facet', 'heart'); await page.waitForTimeout(400);
+await page.selectOption('#system-facet', 'heart'); await page.waitForFunction(() => /Heart/.test(document.getElementById('result-count')?.textContent || ''), null, { timeout: 30000 }).catch(() => {});
 const ss = await page.evaluate(() => ({ count: document.getElementById('result-count').textContent, n: document.querySelectorAll('#results li').length, groups: [...document.querySelectorAll('.result-group h2 .r-type')].map(x => x.textContent), url: location.search, pressed: document.querySelector('#filters [aria-pressed="true"]')?.dataset.t }));
 if (!(ss.n >= 1 && ss.groups.every(g => g === 'Symptom') && ss.url.includes('type=symptoms') && ss.url.includes('system=heart') && /Heart/.test(ss.count) && ss.pressed === 'symptoms')) fail(`search filters: ${JSON.stringify(ss)}`); else ok(`search filters: "${ss.count}", URL ${ss.url}`);
 // anatomy hub: system chips and text filter hide cards and blocks in place
@@ -214,12 +220,26 @@ if (!(filtered >= 1 && filtered < cls.classes)) fail(`class hub filter: ${filter
 await page.goto(detailUrl('tests', 'test.html', 'creatinine-egfr'), { waitUntil: 'load' }); await rendered();
 const term = await page.evaluate(() => ({ loinc: /LOINC/.test(document.querySelector('.facts')?.textContent || ''), cat: [...document.querySelectorAll('.breadcrumb a')].some(a => /tests\/categories\//.test(a.href)), kind: /Laboratory test/.test(document.querySelector('.facts')?.textContent || ''), monitors: !!document.getElementById('monitors'), ld: (document.getElementById('jsonld')?.textContent || '').includes('MedicalCode') }));
 if (!(term.loinc && term.cat && term.kind && term.monitors && term.ld)) fail(`test page terminology/taxonomy: ${JSON.stringify(term)}`); else ok('test page: LOINC codes, kind, category breadcrumb, monitored medicines, MedicalCode schema');
+// threshold bands: a scale of sourced thresholds is shown as one strip in the order the scale lists them, above the table that holds the sources
+await page.goto(detailUrl('tests', 'test.html', 'bnp'), { waitUntil: 'load' }); await rendered();
+const bands = await page.evaluate(() => ({ items: [...document.querySelectorAll('ol.band-strip .band-name')].map(n => n.textContent.trim()), tableRows: document.querySelectorAll('#results table tbody tr, section table tbody tr').length, caption: !!document.querySelector('figure.bands figcaption') }));
+if (!(bands.items.length === 3 && bands.items[0] === 'Heart failure unlikely' && bands.caption)) fail(`threshold bands on the NT-proBNP page: ${JSON.stringify(bands)}`); else ok('threshold bands: the NT-proBNP page shows its three sourced thresholds as an ordered strip');
+// the older layout of the test page shows its sourced thresholds too (blood glucose, urine protein, spirometry and four more were sourced in v1.10.4)
+for (const [id, minRows, bandItems] of [['spirometry', 5, 0], ['urine-protein', 6, 3], ['blood-glucose', 7, 0]]) {
+  await page.goto(detailUrl('tests', 'test.html', id), { waitUntil: 'load' }); await rendered();
+  const th = await page.evaluate(() => { const t = [...document.querySelectorAll('table')].find(x => /Threshold/.test(x.querySelector('thead')?.textContent || '')); return { heading: [...document.querySelectorAll('h2, h3')].some(h => /^Guideline thresholds/.test(h.textContent)), rows: t ? t.querySelectorAll('tbody tr').length : 0, bands: document.querySelectorAll('ol.band-strip .band').length }; });
+  if (!(th.heading && th.rows >= minRows && th.bands === bandItems)) fail(`thresholds on the ${id} page: ${JSON.stringify(th)} (expected a table of at least ${minRows} rows and ${bandItems} bands)`); else ok(`${id} page: ${th.rows} sourced thresholds in a table${th.bands ? ` and ${th.bands} bands` : ''}`);
+}
+// organ pages offer the 3D preview for reuse: HTML with an absolute link back to the page and the licence credit the 3D data requires
+await page.goto(detailUrl('anatomy', 'organ.html', 'heart'), { waitUntil: 'load' }); await rendered();
+const share = await page.evaluate(() => { const ta = document.querySelector('.share textarea.share-code'); return { v: ta ? ta.value : '', btn: !!document.querySelector('.share [data-copy]') }; });
+if (!(/^<a href="https?:\/\//.test(share.v) && share.v.includes('/anatomy/heart/') && /src="https?:\/\/[^"]+\/site\/previews\/[^"]+\.jpg"/.test(share.v) && share.v.includes('creativecommons.org/licenses/by/4.0') && share.btn)) fail(`organ page share box: ${JSON.stringify(share)}`); else ok('organ page: HTML for reusing the 3D preview, with a link back and the CC BY 4.0 credit');
 await page.goto(detailUrl('medications', 'medication.html', 'omeprazole'), { waitUntil: 'load' }); await rendered();
 const avail = await page.evaluate(() => ({ avail: document.querySelectorAll('#availability ~ .table-wrap tbody tr').length, same: !!document.getElementById('same-class'), rx: /RxNorm/.test(document.querySelector('.facts')?.textContent || ''), routes: /Oral/.test(document.querySelector('.facts')?.textContent || ''), ld: (document.getElementById('jsonld')?.textContent || '').includes('"ATC"') }));
 if (!(avail.avail >= 2 && avail.same && avail.rx && avail.routes && avail.ld)) fail(`medication page taxonomy: ${JSON.stringify(avail)}`); else ok(`medication page: availability by country (${avail.avail} rows), same-class medicines, RxNorm/ATC codes`);
 await page.goto(dirUrl('tests'), { waitUntil: 'load' }); await rendered();
 const facetSel = await page.evaluate(() => document.querySelectorAll('#facets select').length);
-if (facetSel < 2) fail(`tests hub facets: ${facetSel} selects`); else { await page.selectOption('#facets select[data-facet="specimens"]', 'serum'); await page.waitForTimeout(400); const nf = await page.evaluate(() => document.querySelectorAll('#cards .card').length); if (!(nf >= 1 && nf < 25)) fail(`tests hub specimen facet: ${nf} cards`); else ok(`tests hub facets: ${facetSel} selects, ${nf} serum tests`); }
+if (facetSel < 2) fail(`tests hub facets: ${facetSel} selects`); else { await page.selectOption('#facets select[data-facet="specimens"]', 'serum'); await page.waitForFunction(() => document.querySelectorAll('#cards .card').length < 39 && document.querySelectorAll('#cards .card').length > 0, null, { timeout: 30000 }).catch(() => {}); const nf = await page.evaluate(() => document.querySelectorAll('#cards .card').length); if (!(nf >= 1 && nf < 25)) fail(`tests hub specimen facet: ${nf} cards`); else ok(`tests hub facets: ${facetSel} selects, ${nf} serum tests`); }
 // typeahead resolves a brand to its generic page
 await page.goto(base, { waitUntil: 'load' }); await page.fill('#hsearch-q', 'cozaar'); await page.waitForTimeout(800);
 const brand = await page.evaluate(() => document.querySelector('#hsearch-results li a')?.getAttribute('href') || '');
@@ -273,7 +293,9 @@ else {
         if (!/^https:\/\//.test(u)) { bad++; fail(`sitemap URL is not absolute https: ${u}`); }
         if (/^https:\/\/www\./.test(u)) { bad++; fail(`sitemap URL uses the www host: ${u}`); }
         if (u.includes('?')) { bad++; fail(`sitemap URL carries a query string: ${u}`); }
-        const rr = await page.request.get(u.replace(/^https?:\/\/[^/]+\//, base), { maxRedirects: 0 }); sampled++;
+        let rr = null;
+        for (let attempt = 0; attempt < 2 && !rr; attempt++) { try { rr = await page.request.get(u.replace(/^https?:\/\/[^/]+\//, base), { maxRedirects: 0, timeout: 45000 }); } catch (e) { if (attempt) { bad++; fail(`sitemap URL did not respond (${String(e.message).split('\n')[0]}) ${u}`); } } }
+        sampled++; if (!rr) continue;
         if (rr.status() !== 200) { bad++; fail(`sitemap URL ${rr.status()} ${u}`); continue; }
         if (STATIC) {
           // specification section 38: no sitemap URL may carry noindex or canonicalise somewhere else
@@ -290,6 +312,16 @@ else {
           if (dsc.length < 70 || dsc.length > 160) { bad++; fail(`sitemap URL meta description is ${dsc.length} characters (70-160): ${u}`); }
           if ((html.match(/<h1[\s>]/gi) || []).length !== 1) { bad++; fail(`sitemap URL does not have exactly one h1: ${u}`); }
           if (/"item":"[^"]*\/\.\.\//.test(html)) { bad++; fail(`sitemap URL carries a '..' address in its structured data: ${u}`); }
+          // v1.10.1: British English declared, large image previews allowed, the locale in Open Graph, the feed announced,
+          // and a headline that structured data can use (Google cuts it after 110 characters)
+          if (!/<html[^>]+lang="en-GB"/i.test(html)) { bad++; fail(`sitemap URL is not lang="en-GB": ${u}`); }
+          if (!/max-image-preview:large/.test(/<meta[^>]+name="robots"[^>]+content="([^"]*)"/i.exec(html)?.[1] || '')) { bad++; fail(`sitemap URL does not allow large image previews: ${u}`); }
+          if (!/<meta property="og:locale" content="en_GB"/.test(html)) { bad++; fail(`sitemap URL has no og:locale en_GB: ${u}`); }
+          if (!/\/explorer\/$/.test(u) && !/type="application\/rss\+xml"/.test(html)) { bad++; fail(`sitemap URL does not announce the RSS feed: ${u}`); }       // the explorer is an app with no feed link
+          for (const blk of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
+            let ld; try { ld = JSON.parse(blk[1]); } catch { bad++; fail(`sitemap URL has structured data that does not parse: ${u}`); continue; }
+            for (const n of ld['@graph'] || [ld]) if (/^(News)?Article$/.test(n['@type']) && String(n.headline || '').length > 110) { bad++; fail(`sitemap URL headline is ${n.headline.length} characters (110 at most): ${u}`); }
+          }
         }
       }
     }
@@ -314,24 +346,46 @@ const robots = await robotsRes.text();
   if (/^Disallow:\s*\/search\//m.test(robots)) probs.push('blocks /search/ (it must stay crawlable to be read for its noindex)');
   if (probs.length) fail(`robots.txt: ${probs.join('; ')}`); else ok('robots.txt: 200 text/plain, absolute sitemap, nothing needed for rendering or tools blocked');
 }
+// 6a. the RSS feed of the blog: valid RSS 2.0, absolute https links, each one a sitemap URL, newest first
+if (PRETTY) {
+  const fr = await page.request.get(base + 'feed.xml');
+  if (fr.status() !== 200) fail(`feed.xml returned ${fr.status()}`);
+  else {
+    const xml = await fr.text(); const probs = [];
+    if (!/^<\?xml/.test(xml) || !/<rss[^>]+version="2\.0"/.test(xml)) probs.push('not RSS 2.0');
+    const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => m[1]);
+    let lastDate = Infinity;
+    for (const it of items) {
+      const link = /<link>([^<]+)<\/link>/.exec(it)?.[1] || '', guid = /<guid[^>]*>([^<]+)<\/guid>/.exec(it)?.[1] || '', date = Date.parse(/<pubDate>([^<]+)<\/pubDate>/.exec(it)?.[1] || ''), title = /<title>([^<]+)<\/title>/.exec(it)?.[1] || '';
+      if (!/^https:\/\/[^/]+\/blog\/[a-z0-9-]+\/$/.test(link)) probs.push(`item link ${link}`);
+      if (link !== guid) probs.push(`guid differs from link: ${guid}`);
+      if (!title || isNaN(date)) probs.push(`item without a title or a valid pubDate: ${link}`);
+      if (sitemapUrls.length && !sitemapUrls.includes(link)) probs.push(`feed item not in the sitemap: ${link}`);
+      if (date > lastDate) probs.push('feed is not newest first'); lastDate = date;
+    }
+    if (probs.length) fail(`feed.xml: ${[...new Set(probs)].slice(0, 5).join('; ')}`); else ok(`feed.xml: valid RSS 2.0 with ${items.length} item(s), newest first, every link a sitemap URL`);
+  }
+}
+
 // 6b. no orphans: every sitemap URL must be reachable by a crawlable <a href> from another indexable page
 // (specification section 12: "Every orphaned indexable page is a failure"). Only meaningful against prerendered
 // HTML, where the links are in the initial response rather than added by the page script after load.
 if (STATIC && sitemapUrls.length) {
   const localOf = (u) => u.replace(/^https?:\/\/[^/]+\//, base);
-  const linkedTo = new Set();
+  const linkedTo = new Set(); const inbound = new Map();
   let scanned = 0, unreadable = 0;
   for (const u of sitemapUrls) {
     const from = localOf(u);
     const r = await page.request.get(from).catch(() => null);
     if (!r || r.status() !== 200) { unreadable++; continue; }
-    scanned++;
+    scanned++; const seenHere = new Set();
     for (const m of (await r.text()).matchAll(/<a\b[^>]*?\shref="([^"]+)"/gi)) {
       let target;
       try { target = new URL(m[1], from); } catch { continue; }
       const abs = target.origin + target.pathname;           // ignore #fragments and ?queries
       if (!abs.startsWith(base) || abs === from) continue;    // external, or a self-link
       linkedTo.add(abs);
+      if (!seenHere.has(abs)) { seenHere.add(abs); inbound.set(abs, (inbound.get(abs) || 0) + 1); }
     }
   }
   // Policy and contact pages are reached from the footer; the specification allows deliberately standalone
@@ -341,6 +395,10 @@ if (STATIC && sitemapUrls.length) {
   if (unreadable) fail(`orphan check could not read ${unreadable} sitemap URLs`);
   if (orphans.length) fail(`${orphans.length} orphaned sitemap URLs (no inbound internal link): ${orphans.slice(0, 8).map(u => u.replace(base, '/')).join(', ')}${orphans.length > 8 ? ' …' : ''}`);
   else ok(`no orphans: all ${sitemapUrls.length} sitemap URLs are linked from another page (${scanned} pages crawled, ${linkedTo.size} distinct targets)`);
+  // a post that only the hub links to is a weak page: each blog post is linked from the hub and from its neighbours under "More guides and news"
+  const thinLinked = sitemapUrls.map(localOf).filter(u => /\/blog\/[^/]+\/$/.test(u) && (inbound.get(u) || 0) < 3);
+  if (thinLinked.length) fail(`${thinLinked.length} blog posts are linked from fewer than three pages: ${thinLinked.slice(0, 6).map(u => u.replace(base, '/')).join(', ')}${thinLinked.length > 6 ? ' …' : ''}`);
+  else ok('every blog post is linked from at least three pages');
 }
 
 if (STATIC) {
@@ -367,6 +425,12 @@ if (STATIC) {
 
 // 7. URL rules: aliases, query URLs, index.html, trailing slash, retired paths, 404
 const status = async (p) => { const r = await page.request.get(base + p, { maxRedirects: 0 }); return [r.status(), (r.headers().location || '').replace(/^https?:\/\/[^/]+/, '')]; };
+if (STATIC) {
+  // the query-URL templates are build inputs: a prerendered build serves every page at its clean address and nothing else (a template has no canonical, no h1 and no content)
+  const served = [];
+  for (const t of ['blog/post.html', 'conditions/condition.html', 'medications/medication.html', 'anatomy/organ.html', 'symptoms/symptom.html', 'tests/test.html']) { const [st] = await status(t); if (st === 200) served.push(t); }
+  if (served.length) fail(`template pages are served: ${served.join(', ')}`); else ok('no query-URL template page is served');
+}
 const nf = await status('no-such-page-xyz');
 if (nf[0] !== 404) fail(`missing page returned ${nf[0]} instead of 404`); else ok('404 status for a missing page');
 if (PRETTY) {

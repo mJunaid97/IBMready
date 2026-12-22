@@ -241,7 +241,9 @@ def validate_cross(types, products, errors, queues):
         # a variant shares a stem with the ingredient name or with one of its synonyms (an INN spelling such as
         # 'fludeoxyglucose (18F)' for 'Fluorodeoxyglucose F-18' is recorded as an alias, so it is the same ingredient)
         stems = {norm(x).split(" ")[0][:5] for x in [m["name"], *(m.get("aliases") or [])] if len(norm(x).split(" ")[0]) >= 5}
-        for v in m.get("ingredientVariants") or []:
+        # a page that stands for a combination product (`combinationProduct: true`, the combined pill) lists the ingredients of its
+        # products, which share no stem with the page's name: they are deliberate, not spellings of one ingredient
+        for v in ([] if m.get("combinationProduct") else m.get("ingredientVariants") or []):
             if not any(st in norm(v) for st in stems): queues["possible_active_ingredient_error"].append({"entity": where, "detail": f"ingredient variant '{v}' does not contain the ingredient name '{m['name']}'"})
         cls = (m.get("links") or {}).get("drugClass", [None])[0]
         listed_in = member_of.get(norm(m["name"]), set())
@@ -370,7 +372,8 @@ def build_medication_taxonomy(types, updated):
         for d in m.get("dosageFormIds") or []: facets["dosageForms"][d].append(mid)
         if m.get("productType"): facets["productTypes"][m["productType"]].append(mid)
         for c in m.get("categories") or []: facets["areas"][c].append(mid)
-    unmapped_classes = [c["id"] for c in classes if not any(cc.get("page") == c for a in MED_TAX["areas"] for g in a["groups"] for cc in g["classes"])]
+    mapped_pages = {cc.get("page") for a in MED_TAX["areas"] for g in a["groups"] for cc in g["classes"] if cc.get("page")}
+    unmapped_classes = sorted(cid for cid in classes if cid not in mapped_pages)      # drug-class pages no therapeutic-area class points at yet
     return {"updated": updated, "atcGroups": vocab("atcGroups"), "areas": areas, "facets": {k: dict(v) for k, v in facets.items()},
             "vocabularies": {k: vocab(k) for k in ("routes", "dosageForms", "productTypes", "regulatoryStatuses")}, "classesOutsideTaxonomy": unmapped_classes}
 

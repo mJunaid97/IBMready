@@ -33,18 +33,19 @@ export const TYPES = {
   tests:          { name: 'Medical tests', singular: 'Medical test',     dir: 'tests',        page: 'test.html',       field: 'tests',       icon: 'tests',       descriptor: 'Purpose, Procedure & Results',   blurb: 'Blood, urine, heart and lung tests: what they measure, how they are done and how results are read.' },
   imaging:        { name: 'Imaging',       singular: 'Imaging study',    dir: 'imaging',      page: 'study.html',      field: 'imaging',     icon: 'imaging',     descriptor: 'How It Works, Uses & Risks',     blurb: 'X-ray, CT, MRI, ultrasound, PET, mammography and fluoroscopy: how each works and what it shows.' },
   procedures:     { name: 'Procedures',    singular: 'Procedure',        dir: 'procedures',   page: 'procedure.html',  field: 'procedures',  icon: 'procedures',  descriptor: 'Steps, Recovery & Risks',        blurb: 'Operations and procedures step by step, with the anatomy involved, recovery and risks.' },
-  medications:    { name: 'Medications',   singular: 'Medication',       dir: 'medications',  page: 'medication.html', field: 'medications', icon: 'medications', descriptor: 'Uses, Mechanism & Side Effects', blurb: 'How common medicines work in the body, what they are for and what to watch for. Education, not prescribing.' },
-  'drug-classes': { name: 'Drug classes',  singular: 'Drug class',       dir: 'drug-classes', page: 'class.html',      field: 'drugClass',   icon: 'drug-classes', descriptor: 'Mechanism, Uses & Examples',    blurb: 'Families of medicines that share a mechanism: what they target in the body, which conditions they treat and their members.' },
+  medications:    { name: 'Medications',   singular: 'Medication',       dir: 'medications',  page: 'medication.html', field: 'medications', icon: 'medications', descriptor: 'Uses, Side Effects & How It Works', blurb: 'How common medicines work in the body, what they are for and what to watch for. Education, not prescribing.' },
+  'drug-classes': { name: 'Drug classes',  singular: 'Drug class',       dir: 'drug-classes', page: 'class.html',      field: 'drugClass',   icon: 'drug-classes', descriptor: 'Examples, Uses & How They Work',    blurb: 'Families of medicines that share a mechanism: what they target in the body, which conditions they treat and their members.' },
   biomarkers:     { name: 'Biomarkers',    singular: 'Biomarker',        dir: 'biomarkers',   page: 'biomarker.html',  field: 'biomarkers',  icon: 'biomarkers',  descriptor: 'What It Measures & Why It Changes', blurb: 'The substances tests measure: what each is, which organ makes or clears it, why a result may be higher or lower and what distorts it.' },
   targets:        { name: 'Drug targets',  singular: 'Biological target', dir: 'targets',     page: 'target.html',     field: 'targets',     icon: 'targets',     descriptor: 'Receptors, Enzymes & Pathways',  blurb: 'The receptors, enzymes, channels and pathways medicines act on: what each does in the body, where it is found and which medicines change it.' },
   'first-aid':    { name: 'First aid',     singular: 'First aid topic',  dir: 'first-aid',    page: 'topic.html',      field: 'firstAid',    icon: 'first-aid',   descriptor: 'What to Do Step by Step',        blurb: 'CPR, choking, bleeding, burns, fractures, fainting, seizures and more, aligned with resuscitation guidelines.' },
   health:         { name: 'Health',        singular: 'Health topic',     dir: 'health',       page: 'topic.html',      field: 'health',      icon: 'health',      descriptor: 'Effects on the Body & Guidance', blurb: 'Exercise, sleep, nutrition, weight, smoking, alcohol and hydration, explained through the organs they act on.' },
+  blog:           { name: 'Blog',          singular: 'Article',          dir: 'blog',         page: 'post.html',       field: 'blog',        icon: 'blog',        descriptor: '',                               blurb: 'Guides to common conditions, medicines and tests, and plain-English summaries of the latest health announcements, each with its sources.' },
 };
-export const TYPE_ORDER = ['conditions', 'symptoms', 'physiology', 'tests', 'biomarkers', 'imaging', 'procedures', 'medications', 'drug-classes', 'targets', 'first-aid', 'health'];
-export const TYPE_LABEL = { structure: '3D structure · opens the explorer', organ: 'Anatomy article', system: 'Body system', region: 'Region', term: 'Term', physiology: 'Physiology', symptoms: 'Symptom', conditions: 'Condition', tests: 'Test', biomarkers: 'Biomarker', imaging: 'Imaging', procedures: 'Procedure', medications: 'Medication', 'drug-classes': 'Drug class', targets: 'Drug target', 'first-aid': 'First aid', health: 'Health', product: 'Product', substance: 'Named substance',
+export const TYPE_ORDER = ['conditions', 'symptoms', 'physiology', 'tests', 'biomarkers', 'imaging', 'procedures', 'medications', 'drug-classes', 'targets', 'first-aid', 'health', 'blog'];
+export const TYPE_LABEL = { structure: '3D structure · opens the explorer', organ: 'Anatomy article', system: 'Body system', region: 'Region', term: 'Term', physiology: 'Physiology', symptoms: 'Symptom', conditions: 'Condition', tests: 'Test', biomarkers: 'Biomarker', imaging: 'Imaging', procedures: 'Procedure', medications: 'Medication', 'drug-classes': 'Drug class', targets: 'Drug target', 'first-aid': 'First aid', health: 'Health', blog: 'Blog article', product: 'Product', substance: 'Named substance',
   'test-category': 'Test category', 'test-concept': 'Test concept (catalogued)', 'class-concept': 'Drug class (catalogued)', 'medication-area': 'Therapeutic area' };
 /** Search-result families, used to tint the type tag: what it is in the body, what medicine does with it, how to learn it. */
-export const TYPE_KIND = { structure: 'anatomy', organ: 'anatomy', system: 'anatomy', region: 'anatomy', conditions: 'clinical', symptoms: 'clinical', tests: 'clinical', biomarkers: 'clinical', imaging: 'clinical', procedures: 'clinical', medications: 'clinical', 'drug-classes': 'clinical', targets: 'clinical', product: 'clinical', substance: 'clinical', term: 'learn', physiology: 'learn', 'first-aid': 'learn', health: 'learn', 'test-category': 'clinical', 'test-concept': 'clinical', 'class-concept': 'clinical', 'medication-area': 'clinical' };
+export const TYPE_KIND = { structure: 'anatomy', organ: 'anatomy', system: 'anatomy', region: 'anatomy', conditions: 'clinical', symptoms: 'clinical', tests: 'clinical', biomarkers: 'clinical', imaging: 'clinical', procedures: 'clinical', medications: 'clinical', 'drug-classes': 'clinical', targets: 'clinical', product: 'clinical', substance: 'clinical', term: 'learn', physiology: 'learn', 'first-aid': 'learn', health: 'learn', blog: 'learn', 'test-category': 'clinical', 'test-concept': 'clinical', 'class-concept': 'clinical', 'medication-area': 'clinical' };
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 export { esc };
@@ -67,6 +68,7 @@ const ICON_PATHS = {
   'drug-classes': '<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>',
   targets: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>',
   'first-aid': '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M12 9v7M8.5 12.5h7M9 5V3.5h6V5"/>',
+  blog: '<path d="M5 4h11a1 1 0 0 1 1 1v14a1 1 0 0 0 1 1H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Z"/><path d="M17 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M7.5 8h6M7.5 11.5h6M7.5 15h4"/>',
   health: '<path d="M20 4c-8 0-15 4-15 12 0 1.5.3 2.7.8 3.7C8.5 15 12 11 16 9c-3 2.5-5.8 6-7.6 10.6C9.3 20 10.6 20.5 12 20.5 20 20.5 20 10 20 4Z"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/>',
   compare: '<rect x="3.5" y="4" width="7" height="16" rx="1.5"/><rect x="13.5" y="4" width="7" height="16" rx="1.5"/>',
@@ -212,7 +214,7 @@ export const NAV_GROUPS = [
   ['Anatomy', [['anatomy', 'Anatomy A–Z', () => link.page('anatomy')], ['organs', 'Organs by system', () => link.page('organs')], ['systems', 'Body systems', () => link.page('systems')], ['explorer', '3D explorer', () => link.explorer()], ['physiology', 'Physiology', () => typeLink('physiology')]]],
   ['Clinical', [['symptoms', 'Symptoms', () => typeLink('symptoms')], ['conditions', 'Conditions', () => typeLink('conditions')], ['tests', 'Medical tests', () => typeLink('tests')], ['test-categories', 'Test categories', () => link.testCategories()], ['biomarkers', 'Biomarkers', () => typeLink('biomarkers')], ['imaging', 'Imaging', () => typeLink('imaging')], ['procedures', 'Procedures', () => typeLink('procedures')]]],
   ['Medicines', [['medications', 'Medications', () => typeLink('medications')], ['drug-classes', 'Drug classes', () => typeLink('drug-classes')], ['medication-classes', 'Medication taxonomy', () => link.medicationClasses()], ['targets', 'Drug targets', () => typeLink('targets')], ['checker', 'Drug Interaction Checker', () => link.checker()], ['tools', 'Clinical tools', () => link.tools()], ['compare', 'Comparisons', () => link.compare()]]],
-  ['Learn', [['first-aid', 'First aid', () => typeLink('first-aid')], ['health', 'Health', () => typeLink('health')], ['medical-terms', 'Medical terms', () => link.page('medical-terms')], ['study', 'Study tools', () => link.page('study')], ['search', 'Search everything', () => link.page('search')], ['about', 'About Anatomy Nexus', () => link.page('about')]]],
+  ['Learn', [['blog', 'Blog and health news', () => typeLink('blog')], ['first-aid', 'First aid', () => typeLink('first-aid')], ['health', 'Health', () => typeLink('health')], ['medical-terms', 'Medical terms', () => link.page('medical-terms')], ['study', 'Study tools', () => link.page('study')], ['search', 'Search everything', () => link.page('search')], ['about', 'About Anatomy Nexus', () => link.page('about')]]],
 ];
 export const NAV_MORE = NAV_GROUPS.flatMap(([, items]) => items);
 
@@ -286,7 +288,7 @@ export function renderFooter() {
         <p>${esc(BRAND)} is an educational resource. It does not give medical advice, diagnosis or treatment; in an emergency call your local emergency number. Content is written from the public guidance cited on each page and is <a href="${link.page('medical-review-policy')}">awaiting independent medical review</a>.</p>
       </div>
       ${col('Anatomy', [['Anatomy A–Z', link.page('anatomy')], ['Body systems', link.page('systems')], ['Organs by system', link.page('organs')], ['3D explorer', link.explorer()], ['Physiology', typeLink('physiology')], ['Medical terms', link.page('medical-terms')]])}
-      ${col('Clinical', [['Symptoms', typeLink('symptoms')], ['Conditions', typeLink('conditions')], ['Medical tests', typeLink('tests')], ['Biomarkers', typeLink('biomarkers')], ['Imaging', typeLink('imaging')], ['Procedures', typeLink('procedures')], ['First aid', typeLink('first-aid')], ['Health', typeLink('health')]])}
+      ${col('Clinical', [['Symptoms', typeLink('symptoms')], ['Conditions', typeLink('conditions')], ['Medical tests', typeLink('tests')], ['Biomarkers', typeLink('biomarkers')], ['Imaging', typeLink('imaging')], ['Procedures', typeLink('procedures')], ['First aid', typeLink('first-aid')], ['Health', typeLink('health')], ['Blog and health news', typeLink('blog')]])}
       ${col('Medicines', [['Medications', typeLink('medications')], ['Drug classes', typeLink('drug-classes')], ['Drug targets', typeLink('targets')], ['Drug Interaction Checker', link.checker()], ['Clinical tools', link.tools()], ['Comparisons', link.compare()], ['Study tools', link.page('study')]])}
       ${col('About', [['About', link.page('about')], ['Privacy', link.page('privacy')], ['Editorial policy', link.page('editorial-policy')], ['Medical review policy', link.page('medical-review-policy')], ['References policy', link.page('references-policy')], ['Corrections policy', link.page('corrections-policy')], ['Disclaimer', link.page('disclaimer')], ['Contact', link.page('contact')], ['Roadmap', link.page('roadmap')]])}
     </div>
@@ -307,11 +309,13 @@ export function emptyHtml(title, text, actionsHtml = '', icon = 'search') {
 }
 
 /** Click-to-load 3D view: a static preview image with a button that swaps in the explorer iframe (progressive enhancement:
- *  without scripts the button is a link to the explorer). Keeps the 13 MB model off article pages until it is wanted. */
+ *  without scripts the button is a link to the explorer). Keeps the 13 MB model off article pages until it is wanted.
+ *  The preview is the largest thing above the fold on every page that has one, so it loads first (no loading="lazy": that made it
+ *  the last-loaded largest contentful paint, 1.5 s late on a slow phone). */
 export function facadeHtml(hash, name) {
   if (!hash) return '';
   return `<figure class="facade" data-embed="${esc(link.embed(hash))}">
-    <img src="${esc(link.preview(hash))}" width="1200" height="630" alt="3D model of the ${esc(name)} in the ${esc(BRAND)} anatomy atlas" loading="lazy" decoding="async">
+    <img src="${esc(link.preview(hash))}" width="1200" height="630" alt="3D model of the ${esc(name)} in the ${esc(BRAND)} anatomy atlas" fetchpriority="high" decoding="async">
     <figcaption><span>Interactive 3D model: ${esc(name)}. Orbit, zoom and click the structures.</span><a class="btn btn-primary facade-load" href="${esc(link.explorer(hash))}">${iconSvg('explorer')}Load the 3D model</a></figcaption>
   </figure>`;
 }
@@ -381,7 +385,7 @@ let _entries = null;
 export async function searchEntries() {
   if (_entries) return _entries;
   const idx = await loadSearchIndex();
-  const rank = { system: 3, organ: 2.9, conditions: 2.7, symptoms: 2.7, 'first-aid': 2.6, region: 2.4, tests: 2.5, imaging: 2.5, procedures: 2.5, medications: 2.5, 'drug-classes': 2.4, biomarkers: 2.4, targets: 2.3, product: 2.3, physiology: 2.4, health: 2.4, term: 2.2, structure: 2, 'test-category': 2.3, 'medication-area': 2.2, 'test-concept': 1.9, 'class-concept': 1.9 };
+  const rank = { system: 3, organ: 2.9, conditions: 2.7, symptoms: 2.7, 'first-aid': 2.6, region: 2.4, tests: 2.5, imaging: 2.5, procedures: 2.5, medications: 2.5, 'drug-classes': 2.4, biomarkers: 2.4, targets: 2.3, product: 2.3, physiology: 2.4, health: 2.4, blog: 2.2, term: 2.2, structure: 2, 'test-category': 2.3, 'medication-area': 2.2, 'test-concept': 1.9, 'class-concept': 1.9 };
   _entries = idx.entries.map(([type, id, name, aliases, sub, systems]) => {
     const al = aliases ? aliases.split('|').map(normalize) : [];
     return { type, id, name, norm: normalize(name), aliases: al, words: [name, ...al].join(' ').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean), sub, systems: systems ? systems.split('|') : [], rank: rank[type] ?? 2 };

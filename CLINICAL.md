@@ -61,6 +61,9 @@ country ("guidance and licensed information may differ by country").
 (interpret a result against the interval supplied by the laboratory that performed the test).
 Clinical decision thresholds are separate records (`thresholds[]`: name, value, unit, context,
 jurisdiction, source) and are never derived from a reference interval.
+`thresholdScales[]` (optional) group some of a test's own threshold records into one scale: `{title, bands: [threshold names, in order of value]}`. The page
+draws a scale as a strip of bands above the table (equal width, not to scale, and the caption says so); every word on the strip comes from the sourced
+records, so a scale adds no figure or claim. The compiler rejects a scale with fewer than two bands and a band that is not the name of one of the test's thresholds.
 
 ## 4. Interactions
 
@@ -209,6 +212,12 @@ and the CPR and choking sequences are not touched (§5.2). The enriched pages ke
 (`source-verified`: facts checked against the cited sources, not clinically reviewed) because that is exactly what
 the two passes establish, and the file's `_updated` date records when the sources were checked. Every page so
 treated ends with at least two references from different publishers, at least one of them an official health body.
+
+Record of the October 2026 pass (released in v1.10.1): 146 pages written in two waves (28 conditions, 16 tests, 7 imaging
+studies, 6 biomarkers, 13 procedures, 16 medicines, 16 drug classes, 4 first-aid topics, 30 physiology pages, 10 anatomy
+articles) and 11 further anatomy articles; the second pass issued 107 edits (removals, softenings and corrections) and
+rejected no page. The per-page verdicts (`docs/verification/source-recheck-2026-10/`) name each removed sentence and the reason (unsupported,
+wrong, unsafe, schema).
 A draft that has had only the first pass is not added to the content files: it stays in `content/drafts/anatomy/` (not
 compiled, packaged or served) with its sentence ledger and a README that says what remains. The web search tool allows
 200 calls per turn, shared by every agent in the turn, and each pass costs roughly 25 searches per article, so plan three
@@ -228,6 +237,32 @@ Signposting rule from that round: every list of red flags names the route to car
 if" list with a standard line (999 in an emergency, 112 elsewhere in Europe, NHS 111 or the GP the same day otherwise); the
 smoke test fails a symptom page whose list does not name 999. First-aid, condition and procedure text that says "urgent" says
 to whom (999, A&E, NHS 111, GP the same day).
+
+### 5.6 New pages written by author sessions (conditions, medicines, guides, news briefs)
+
+New conditions, medicines, blog guides and news briefs are produced in batches by author sessions that each have their own web
+search budget, under the same protocol as §5.5 and the brief in `docs/authoring/` (the evidence protocol, the writing rules,
+the schemas and one assignment per batch). A session writes only from retrieved text, keeps a sentence ledger, has every
+sentence re-retrieved and classified by separate subagents (supported, textbook, unsupported, wrong, unsafe) and publishes only
+the supported and textbook sentences, in `content/drafts/batches/<batch>/fragment.json`. The maintainer validates a fragment with
+`tools/verification/check_batch.py` (the real compiler on a scratch copy: ids, links, vocabularies, the publishing gate),
+reads `tools/verification/lint_new_content.py` (doses and schedules in prose, instructions to an individual, absolute claims, US
+spellings, urgency without a route, the crisis route on mental-health pages), merges with `tools/verification/merge_batches.py`
+(a batch is merged only after its final report exists; an early fragment can hold first-pass text) and applies
+`tools/verification/post_merge_fixups.py`. The ledgers and reports of every merged batch are kept in `content/drafts/batches/`
+(not compiled, packaged or served), so the evidence behind any sentence can be inspected.
+
+What the second pass found: across the first 37 batches it classified 19,255 first-pass sentences and removed 6,097 (31 per cent)
+as unsupported (5,693), wrong (250) or unsafe (154); 13,158 were kept. A first pass written without the second pass would have
+published about three unsupported sentences in ten. The pages are `source-verified` and not clinically reviewed.
+
+Known limits, stated on the pages' evidence trail rather than hidden: the search tool returns summaries that blend several pages and
+rarely the nhs.uk page itself, so many attributions rest on NHS trust, NHS inform or NHS 111 Wales pages, or on a summary that named the
+page; per-sentence URLs in the ledgers are therefore page-level. NICE clinical knowledge summaries and the BNF were almost never
+returned, so no BNF page is cited by the new content and NICE CKS only occasionally. Several urgent-care routes
+(999 or NHS 111 or A&E) rest on the wording the sources gave and are listed in each `BATCH-REPORT.md` for a clinician to confirm;
+`docs/verification/README.md` collects them. News briefs state only what the announcement says, with its date and publisher; US
+agency briefs say they are US decisions and that UK availability is decided separately.
 
 ## 6. Adding content
 

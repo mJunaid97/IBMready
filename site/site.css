@@ -247,6 +247,7 @@ kbd { font: 11px/1 var(--mono); border: 1px solid var(--border-strong); border-b
 .hero-search .btn { min-height: var(--control-h-lg); }
 .hero-note { font-size: 13px; color: var(--text-secondary); margin: 0 0 10px; }
 .hero-art { display: block; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow-lg); background: var(--surface-alt); aspect-ratio: 14 / 9; }
+.hero-art picture { display: block; width: 100%; height: 100%; }
 .hero-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .stats { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 18px 0 0; }
 .stat b { display: block; font-size: 26px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
@@ -340,6 +341,9 @@ select { height: var(--control-h-sm); padding: 0 8px; border: 1px solid var(--bo
 .kv tbody th { color: var(--text-primary); font-weight: 600; width: 34%; }
 .grid-table th, .grid-table td { font-size: 13.5px; }
 .grid-table th[scope="row"] { width: auto; min-width: 120px; }
+/* a table of four or more columns keeps its words whole (a long code widens the table inside its scrolling wrapper instead of being cut into letters), and on a phone scrolls inside the wrapper */
+table.wide th, table.wide td { overflow-wrap: break-word; }
+@media (max-width: 640px) { table.wide { min-width: 560px; } }
 table.compare th[scope="row"] { width: 22%; }
 table.compare thead th { font-size: 14px; text-transform: none; letter-spacing: 0; color: var(--text-primary); }
 table.compare thead th a { text-decoration: none; }
@@ -359,6 +363,23 @@ dl.facts.pops dt { font-weight: 600; color: var(--text-primary); }
 .steps li { position: relative; padding: 0 0 16px 46px; }
 .steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--interactive); color: var(--interactive-ink); font-weight: 700; display: grid; place-items: center; font-size: 13.5px; }
 .steps li b { display: block; margin-bottom: 2px; }
+/* step flow: the numbered steps are joined by a line, so the order reads as a sequence */
+.steps li:not(:last-child)::after { content: ""; position: absolute; left: 14px; top: 33px; bottom: 3px; width: 2px; border-radius: 1px; background: var(--border-strong); }
+/* threshold bands: the sourced threshold records of one scale, in order of value, equal width (not to scale) */
+.bands { margin: 10px 0 6px; }
+.bands figcaption { font-weight: 600; margin-bottom: 8px; }
+ol.band-strip { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
+ol.band-strip .band { position: relative; flex: 1 1 0; min-width: 0; padding: 14px 12px 10px; border: 1px solid var(--border-strong); border-radius: var(--control-radius); background: var(--surface); font-size: 14px; line-height: 1.35; }
+ol.band-strip .band::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; border-radius: var(--control-radius) var(--control-radius) 0 0; background: var(--brand-teal); opacity: var(--band-opacity, .5); }
+ol.band-strip .band-0 { --band-opacity: .28; } ol.band-strip .band-1 { --band-opacity: .5; } ol.band-strip .band-2 { --band-opacity: .72; } ol.band-strip .band-3 { --band-opacity: .88; } ol.band-strip .band-4 { --band-opacity: 1; }
+.band-name { display: block; font-weight: 600; overflow-wrap: anywhere; }
+.band-value { display: block; margin-top: 2px; overflow-wrap: anywhere; }
+.band-unit { color: var(--muted); font-size: 12.5px; }
+@media (max-width: 640px) { ol.band-strip { flex-direction: column; } }
+/* organ pages: the box with HTML for reusing the 3D preview, with the credit line the 3D data's licence requires */
+.share details { border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 12px; background: var(--surface); }
+.share summary { cursor: pointer; font-weight: 600; }
+.share-code { width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; font-family: var(--mono); font-size: 12px; line-height: 1.45; color: var(--text-primary); background: var(--surface-alt); border: 1px solid var(--border-strong); border-radius: var(--control-radius); resize: vertical; }
 
 /* ================================================================== 10. knowledge-graph components: related topics, in the body, pathway, terms, sources, editorial */
 .rel-group { margin: 0 0 12px; }
@@ -669,6 +690,25 @@ dl.ix dd { margin: 0; }
   .stats { gap: 8px 20px; }
   .stat b { font-size: 22px; }
 }
+/* ---- blog and news: byline, key points, source box, questions and answers ---- */
+.byline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: -4px 0 14px; font-size: 14px; color: var(--text-secondary); }
+.byline time { color: inherit; }
+.key-points { margin: 18px 0 24px; padding: 14px 18px 6px; max-width: var(--max-prose); border: 1px solid var(--border); border-left: 4px solid var(--brand-teal); border-radius: var(--radius); background: var(--accent-soft); }
+.key-points h2 { margin: 0 0 8px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+.key-points ul { padding-left: 20px; }
+.key-points li { margin-bottom: 6px; }
+.source-box { margin: 24px 0; padding: 12px 16px; max-width: var(--max-prose); border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-alt); font-size: 14px; overflow-wrap: anywhere; }
+.source-box b { margin-right: 6px; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+.faq { max-width: var(--max-prose); }
+.faq h3 { margin: 20px 0 4px; font-size: 16.5px; }
+.faq p { margin: 0 0 10px; }
+.card .meta time { color: inherit; }
+/* ---- connected pages in detail ---- */
+.connected h3 { margin: 18px 0 6px; font-size: 15px; letter-spacing: .02em; color: var(--text-secondary); }
+.rel-list { list-style: none; margin: 0 0 8px; padding: 0; }
+.rel-list li { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 14.5px; line-height: 1.5; }
+.rel-list li:last-child { border-bottom: 0; }
+.rel-list a { font-weight: 600; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
@@ -678,3 +718,4 @@ dl.ix dd { margin: 0; }
   body { background: #fff; color: #000; }
   .two { grid-template-columns: 1fr; }
 }
+.more-posts { margin-top: 28px; }
