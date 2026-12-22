@@ -704,5 +704,39 @@
    "newSentence": "Main risk: Bleeding"
   }
  ],
- "notes": "Head-injury route: retrieved NHS page says NHS 111; some trust leaflets say A&E; both stated. Human reviewer should open the live NHS page. 'Large or unexplained bruising' urgent sign kept as textbook (not re-retrieved). No UK/NHS split on pregnancy. Safety recheck 2026-12-22: head-injury route raised to A&E/999 from CUH and Rotherham NHS pages. The nhs.uk head injury page (search summary) still says NHS 111 for people on blood thinners; a human reviewer should open the live page."
+ "notes": "Head-injury route: retrieved NHS page says NHS 111; some trust leaflets say A&E; both stated. Human reviewer should open the live NHS page. 'Large or unexplained bruising' urgent sign kept as textbook (not re-retrieved). No UK/NHS split on pregnancy. Safety recheck 2026-12-22: head-injury route raised to A&E/999 from CUH and Rotherham NHS pages. The nhs.uk head injury page (search summary) still says NHS 111 for people on blood thinners; a human reviewer should open the live page.",
+ "urgencyCheck": {
+  "date": "2026-12-22",
+  "method": "WebSearch summaries only; nhs.uk not reachable by direct fetch",
+  "url": "https://www.nhs.uk/medicines/rivaroxaban/side-effects-of-rivaroxaban/",
+  "changed": [
+   {
+    "old": "Red urine, black stools, or large or unexplained bruising: call the GP or NHS 111 urgently",
+    "new": "Red urine, black stools, or large or unexplained bruising: call a doctor or NHS 111 straight away",
+    "places": 1,
+    "ledgerRows": 1
+   },
+   {
+    "old": "Signs of bleeding or anaemia are reported to the doctor.",
+    "new": "Serious bleeding needs 999 or A&E, and red urine or black stools need a call to a doctor or NHS 111 straight away. Signs of anaemia need telling to a doctor.",
+    "places": 1,
+    "ledgerRows": 1
+   },
+   {
+    "old": "Bleeding that is bothersome or does not stop is something to raise with a doctor.",
+    "new": "Minor bleeding that is bothersome or keeps happening needs telling to a doctor, but a nosebleed or cut that will not stop means going to A&E.",
+    "places": 1,
+    "ledgerRows": 1
+   },
+   {
+    "old": "Red urine or black stools need an urgent call to a GP or NHS 111.",
+    "new": "Red urine, black stools, or large or unexplained bruising mean calling a doctor or NHS 111 straight away.",
+    "places": 1,
+    "ledgerRows": 1
+   }
+  ],
+  "notConfirmed": [
+   "A&E/999 line for numbness or tingling"
+  ]
+ }
 }

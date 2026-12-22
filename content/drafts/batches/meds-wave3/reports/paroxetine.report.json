@@ -2,9 +2,9 @@
  "id": "paroxetine",
  "searchesUsed": 6,
  "counts": {
-  "supported": 27,
-  "textbook": 14,
-  "unsupported": 40,
+  "supported": 81,
+  "textbook": 0,
+  "unsupported": 41,
   "wrong": 0,
   "unsafe": 2,
   "unchecked": 0
@@ -675,5 +675,252 @@
    "newSentence": ""
   }
  ],
- "notes": "Pregnancy: NHS says can be used if needed; GOV.UK/MHRA says higher risk of birth defects (mainly heart) with first-trimester use. Both are now on the page; the earlier text omitted the second. NICE advice on stopping when planning pregnancy was not confirmed. Self-harm: NHS main page says 111, side-effects page 999/A&E; 999 used. Paroxetine reduces tamoxifen effect (not retrieved, so not added; hot-flush use in breast cancer removed). Textbook share above 1 in 20. Human clinical review advised for pregnancy."
+ "notes": "Pregnancy: NHS says can be used if needed; GOV.UK/MHRA says higher risk of birth defects (mainly heart) with first-trimester use. Both are now on the page; the earlier text omitted the second. NICE advice on stopping when planning pregnancy was not confirmed. Self-harm: NHS main page says 111, side-effects page 999/A&E; 999 used. Paroxetine reduces tamoxifen effect (not retrieved, so not added; hot-flush use in breast cancer removed). Textbook share above 1 in 20. Human clinical review advised for pregnancy.",
+ "cleanup": {
+  "searchesUsed": 11,
+  "textbookAfter": 0,
+  "sentences": 81,
+  "changes": [
+   {
+    "where": "summary",
+    "sentence": "Paroxetine is an SSRI antidepressant used for depression and sometimes OCD, panic attacks, anxiety or PTSD.",
+    "action": "edited",
+    "newSentence": "Paroxetine is an SSRI antidepressant used for depression, OCD, panic disorder, some anxiety disorders and PTSD.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc",
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "howItWorks",
+    "sentence": "Paroxetine is a selective serotonin reuptake inhibitor, or SSRI.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/",
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "howItWorks",
+    "sentence": "SSRIs are thought to work by raising levels of serotonin, a chemical linked to mood, in the brain.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "usedFor[1]",
+    "sentence": "Obsessive compulsive disorder (OCD)",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "usedFor[2]",
+    "sentence": "Anxiety, including panic disorder and social anxiety disorder",
+    "action": "edited",
+    "newSentence": "Generalised anxiety disorder, social anxiety disorder and panic disorder",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "usedFor[3]",
+    "sentence": "Post-traumatic stress disorder (PTSD)",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "cautions[1]",
+    "sentence": "It is generally not used for children and adolescents under 18.",
+    "action": "edited",
+    "newSentence": "Product information says it is not used for children and adolescents under 18.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "cautions[2]",
+    "sentence": "Anticoagulants such as warfarin and anti-inflammatory painkillers such as ibuprofen can add to bleeding risk with it.",
+    "action": "edited",
+    "newSentence": "Anticoagulants such as warfarin and anti-inflammatory painkillers can add to bleeding risk with it.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "cautions[3]",
+    "sentence": "Tramadol and lithium can raise the risk of serotonin syndrome when taken with it.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "cautions[12]",
+    "sentence": "Sleepiness or dizziness can affect driving.",
+    "action": "edited",
+    "newSentence": "Product information advises caution about driving and using machines.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "sideEffects.serious[1]",
+    "sentence": "Seizures or loss of consciousness are 999 emergencies.",
+    "action": "edited",
+    "newSentence": "Seizures or loss of consciousness can be signs of severe serotonin syndrome: call 999.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/side-effects/"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "It is one of the selective serotonin reuptake inhibitors, or SSRIs.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "These include obsessive compulsive disorder, panic disorder, social anxiety and post-traumatic stress disorder.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "SSRIs are thought to work by raising levels of serotonin in the brain.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "The effect builds slowly.",
+    "action": "removed",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": []
+   },
+   {
+    "where": "article.sections[2]",
+    "sentence": "Younger adults, and people who have had these thoughts before, may be more at risk.",
+    "action": "edited",
+    "newSentence": "Product information reports a higher risk of suicidal behaviour with antidepressants in adults under 25.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "article.sections[3]",
+    "sentence": "Seizures or loss of consciousness are 999 emergencies.",
+    "action": "edited",
+    "newSentence": "Seizures or loss of consciousness can be signs of severe serotonin syndrome: call 999.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/side-effects/"
+    ]
+   },
+   {
+    "where": "article.sections[3]",
+    "sentence": "A seizure or collapse needs 999.",
+    "action": "edited",
+    "newSentence": "A seizure after taking too much needs 999.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/paroxetine/"
+    ]
+   },
+   {
+    "where": "article.sections[4]",
+    "sentence": "Warfarin, anti-inflammatory painkillers, tramadol, lithium and some antipsychotics can interact with it.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "article.faqs[2]",
+    "sentence": "It is generally not used for children and adolescents under 18.",
+    "action": "edited",
+    "newSentence": "Product information says it is not used for children and adolescents under 18.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "article.keyFacts[0]",
+    "sentence": "SSRI antidepressant",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/",
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "article.keyFacts[1]",
+    "sentence": "Seroxat",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc",
+     "https://www.nhs.uk/medicines/paroxetine/"
+    ]
+   },
+   {
+    "where": "article.keyFacts[2]",
+    "sentence": "Depression, OCD, panic, anxiety and PTSD",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7592/smpc"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "action": "added",
+    "newSentence": "The NHS also says low serotonin is not the whole explanation for depression.",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   }
+  ]
+ }
 }

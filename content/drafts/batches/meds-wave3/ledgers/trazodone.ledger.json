@@ -21,15 +21,19 @@
   "where": "howItWorks",
   "sentence": "Trazodone is a serotonin antagonist and reuptake inhibitor, which affects how serotonin, a chemical linked to mood, acts in the brain.",
   "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: textbook: SARI class name"
  },
  {
   "where": "howItWorks",
   "sentence": "Its action is not fully understood.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: SmPC: exact mode of action not fully known"
  },
  {
   "where": "onset",
@@ -70,9 +74,12 @@
  {
   "where": "usedFor[2]",
   "sentence": "Sometimes insomnia, although it is not licensed for this",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+   "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+  ],
+  "note": "cleanup: NHS formulary/ICB: trazodone for insomnia is off-label"
  },
  {
   "where": "cautions[0]",
@@ -114,10 +121,12 @@
  },
  {
   "where": "cautions[4]",
-  "sentence": "Other antidepressants and sedatives can also interact with it.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Other sedating medicines can add to the sleepiness it causes.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: SmPC: sedation intensified by other sedating medicines"
  },
  {
   "where": "cautions[5]",
@@ -248,9 +257,12 @@
  {
   "where": "article.sections[0]",
   "sentence": "Trazodone is a prescription antidepressant, also sold as Molipaxin.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4194/pil",
+   "https://www.nhs.uk/medicines/trazodone/"
+  ],
+  "note": "cleanup: Molipaxin leaflet; NHS"
  },
  {
   "where": "article.sections[0]",
@@ -264,30 +276,40 @@
  {
   "where": "article.sections[0]",
   "sentence": "It is also sometimes given for insomnia, which means difficulty sleeping.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+   "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+  ],
+  "note": "cleanup: NHS formulary/ICB: used for insomnia, off-label"
  },
  {
   "where": "article.sections[0]",
   "sentence": "This is an unlicensed use.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+   "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+  ],
+  "note": "cleanup: off-label"
  },
  {
   "where": "article.sections[1]",
-  "sentence": "Trazodone is known as a serotonin antagonist and reuptake inhibitor.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Trazodone is an antidepressant that acts on serotonin in the brain.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: SmPC: antiserotonin effect, inhibits serotonin uptake"
  },
  {
   "where": "article.sections[1]",
   "sentence": "The full way it works is not completely understood.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: SmPC: mode of action not fully known"
  },
  {
   "where": "article.sections[1]",
@@ -327,10 +349,12 @@
  },
  {
   "where": "article.sections[2]",
-  "sentence": "Younger adults, and people who have had these thoughts before, may be more at risk.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Product information reports a higher risk of suicidal behaviour with antidepressants in adults under 25.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: a trazodone tablet SmPC cites under-25 meta-analysis (exact product page uncertain)"
  },
  {
   "where": "article.sections[2]",
@@ -466,16 +490,21 @@
  {
   "where": "article.faqs[0]",
   "sentence": "Trazodone is an antidepressant.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/trazodone/"
+  ],
+  "note": "cleanup: NHS"
  },
  {
   "where": "article.faqs[0]",
   "sentence": "It is sometimes given for insomnia, but that use is not officially licensed.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+   "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+  ],
+  "note": "cleanup: off-label"
  },
  {
   "where": "article.faqs[0]",
@@ -514,13 +543,6 @@
   "note": "second pass: retrieved search text"
  },
  {
-  "where": "article.faqs[1]",
-  "sentence": "Anyone thinking about coming off it can speak to the prescriber first.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
- },
- {
   "where": "article.faqs[2]",
   "sentence": "The NHS says someone with a single episode of depression takes it for at least 6 months after feeling better.",
   "basis": "excerpt",
@@ -549,17 +571,21 @@
  },
  {
   "where": "article.keyFacts[0]",
-  "sentence": "Antidepressant (serotonin antagonist and reuptake inhibitor)",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Antidepressant",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/trazodone/"
+  ],
+  "note": "cleanup: NHS"
  },
  {
   "where": "article.keyFacts[1]",
   "sentence": "Molipaxin",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4194/pil"
+  ],
+  "note": "cleanup: UK brand"
  },
  {
   "where": "article.keyFacts[2]",
@@ -602,8 +628,10 @@
   "where": "drug-classes.summary",
   "sentence": "Serotonin antagonist and reuptake inhibitors (SARIs) are a group of antidepressants.",
   "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: textbook: class name"
  },
  {
   "where": "drug-classes.summary",
@@ -616,17 +644,21 @@
  },
  {
   "where": "drug-classes.mechanism",
-  "sentence": "These medicines block some serotonin receptors and also reduce the reuptake of serotonin.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Product information describes trazodone as blocking some serotonin effects and, at higher concentrations, reducing serotonin reuptake.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: SmPC pharmacodynamics"
  },
  {
   "where": "drug-classes.mechanism",
   "sentence": "The full way they work is not completely understood.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4975/smpc"
+  ],
+  "note": "cleanup: SmPC"
  },
  {
   "where": "drug-classes.cautions[0]",

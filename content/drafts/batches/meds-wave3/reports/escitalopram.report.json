@@ -2,9 +2,9 @@
  "id": "escitalopram",
  "searchesUsed": 6,
  "counts": {
-  "supported": 22,
-  "textbook": 14,
-  "unsupported": 46,
+  "supported": 72,
+  "textbook": 0,
+  "unsupported": 48,
   "wrong": 0,
   "unsafe": 1,
   "unchecked": 0
@@ -675,5 +675,233 @@
    "newSentence": ""
   }
  ],
- "notes": "OCD and the named anxiety disorders, forms and brand rest on textbook knowledge (not re-retrieved). Added from retrieved text: bleeding, low sodium, pregnancy heart/newborn/postpartum bleeding risks. Textbook share is above 1 in 20. ssris class medications list does not link this page (maintainer)."
+ "notes": "OCD and the named anxiety disorders, forms and brand rest on textbook knowledge (not re-retrieved). Added from retrieved text: bleeding, low sodium, pregnancy heart/newborn/postpartum bleeding risks. Textbook share is above 1 in 20. ssris class medications list does not link this page (maintainer).",
+ "cleanup": {
+  "searchesUsed": 11,
+  "textbookAfter": 0,
+  "sentences": 72,
+  "changes": [
+   {
+    "where": "howItWorks",
+    "sentence": "Escitalopram is a selective serotonin reuptake inhibitor, or SSRI.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/",
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "howItWorks",
+    "sentence": "SSRIs are thought to work by raising levels of serotonin, a chemical linked to mood, in the brain.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "onset",
+    "sentence": "The full effect is not immediate and can take some weeks.",
+    "action": "edited",
+    "newSentence": "The NHS says it usually takes 4 to 6 weeks to work fully.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/escitalopram/about-escitalopram/"
+    ]
+   },
+   {
+    "where": "usedFor[1]",
+    "sentence": "Generalised anxiety disorder, social anxiety disorder and panic disorder",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7718/smpc",
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "usedFor[2]",
+    "sentence": "Obsessive compulsive disorder (OCD)",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7718/smpc",
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "sideEffects.serious[2]",
+    "sentence": "Seizures or loss of consciousness are 999 emergencies.",
+    "action": "edited",
+    "newSentence": "Seizures or loss of consciousness can be signs of severe serotonin syndrome: call 999.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/side-effects/"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "Escitalopram, sold as Cipralex, is an antidepressant available on prescription.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "It belongs to a group called selective serotonin reuptake inhibitors, usually shortened to SSRIs.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/escitalopram/",
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "It is also used for obsessive compulsive disorder, generalised anxiety disorder, social anxiety disorder and panic disorder.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7718/smpc",
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "SSRIs are thought to work by raising levels of serotonin in the brain.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "Serotonin is a chemical linked to mood.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "The full effect is not immediate and can take some weeks.",
+    "action": "edited",
+    "newSentence": "The NHS says it usually takes 4 to 6 weeks to work fully.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/escitalopram/about-escitalopram/"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "The word selective means these medicines mainly act on serotonin rather than other brain chemicals.",
+    "action": "removed",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": []
+   },
+   {
+    "where": "article.sections[2]",
+    "sentence": "Younger adults, and people who have had these thoughts before, may be more at risk.",
+    "action": "edited",
+    "newSentence": "Product information reports a higher risk of suicidal behaviour with antidepressants in adults under 25.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7718/smpc"
+    ]
+   },
+   {
+    "where": "article.sections[3]",
+    "sentence": "Serotonin syndrome is a reaction caused by too much serotonin activity.",
+    "action": "removed",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": []
+   },
+   {
+    "where": "article.sections[3]",
+    "sentence": "Seizures or loss of consciousness are 999 emergencies.",
+    "action": "edited",
+    "newSentence": "Seizures or loss of consciousness can be signs of severe serotonin syndrome: call 999.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/side-effects/"
+    ]
+   },
+   {
+    "where": "article.keyFacts[0]",
+    "sentence": "SSRI antidepressant",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/",
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "article.keyFacts[1]",
+    "sentence": "Cipralex",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "article.keyFacts[2]",
+    "sentence": "Depression, anxiety disorders, panic disorder and OCD",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/7718/smpc",
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "article.keyFacts[3]",
+    "sentence": "Some weeks for full effect",
+    "action": "edited",
+    "newSentence": "4 to 6 weeks for full effect",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/escitalopram/about-escitalopram/"
+    ]
+   },
+   {
+    "where": "article.keyFacts[4]",
+    "sentence": "Prescription only",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/escitalopram/"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "action": "added",
+    "newSentence": "The NHS also says low serotonin is not the whole explanation for depression.",
+    "urls": [
+     "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    ]
+   }
+  ]
+ }
 }

@@ -2,9 +2,9 @@
  "id": "trazodone",
  "searchesUsed": 6,
  "counts": {
-  "supported": 40,
-  "textbook": 12,
-  "unsupported": 43,
+  "supported": 74,
+  "textbook": 2,
+  "unsupported": 44,
   "wrong": 0,
   "unsafe": 0,
   "unchecked": 0
@@ -771,5 +771,196 @@
    "newSentence": ""
   }
  ],
- "notes": "Jaundice/bruising/heartbeat/urine: two searches put them under 'call a doctor or call 111 now'; one blended summary put jaundice and heartbeat under 999. Please open the NHS side-effects page. Old 'Formulary guidance' monitoring sentence replaced by emc product information. StatPearls not re-retrieved, so mechanism reduced to textbook. Warfarin and digoxin interactions dropped as not re-retrieved. Textbook share above 1 in 20."
+ "notes": "Jaundice/bruising/heartbeat/urine: two searches put them under 'call a doctor or call 111 now'; one blended summary put jaundice and heartbeat under 999. Please open the NHS side-effects page. Old 'Formulary guidance' monitoring sentence replaced by emc product information. StatPearls not re-retrieved, so mechanism reduced to textbook. Warfarin and digoxin interactions dropped as not re-retrieved. Textbook share above 1 in 20.",
+ "cleanup": {
+  "searchesUsed": 11,
+  "textbookAfter": 2,
+  "sentences": 76,
+  "changes": [
+   {
+    "where": "howItWorks",
+    "sentence": "Trazodone is a serotonin antagonist and reuptake inhibitor, which affects how serotonin, a chemical linked to mood, acts in the brain.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "textbook",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "howItWorks",
+    "sentence": "Its action is not fully understood.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "usedFor[2]",
+    "sentence": "Sometimes insomnia, although it is not licensed for this",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+     "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+    ]
+   },
+   {
+    "where": "cautions[4]",
+    "sentence": "Other antidepressants and sedatives can also interact with it.",
+    "action": "edited",
+    "newSentence": "Other sedating medicines can add to the sleepiness it causes.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "Trazodone is a prescription antidepressant, also sold as Molipaxin.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4194/pil",
+     "https://www.nhs.uk/medicines/trazodone/"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "It is also sometimes given for insomnia, which means difficulty sleeping.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+     "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+    ]
+   },
+   {
+    "where": "article.sections[0]",
+    "sentence": "This is an unlicensed use.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+     "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "Trazodone is known as a serotonin antagonist and reuptake inhibitor.",
+    "action": "edited",
+    "newSentence": "Trazodone is an antidepressant that acts on serotonin in the brain.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "article.sections[1]",
+    "sentence": "The full way it works is not completely understood.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "article.sections[2]",
+    "sentence": "Younger adults, and people who have had these thoughts before, may be more at risk.",
+    "action": "edited",
+    "newSentence": "Product information reports a higher risk of suicidal behaviour with antidepressants in adults under 25.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "article.faqs[0]",
+    "sentence": "Trazodone is an antidepressant.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/trazodone/"
+    ]
+   },
+   {
+    "where": "article.faqs[0]",
+    "sentence": "It is sometimes given for insomnia, but that use is not officially licensed.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.selondonjointmedicinesformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=4&SubSectionRef=04.01.01&SubSectionID=A100",
+     "https://www.bucksoxonberksw.icb.nhs.uk/media/5024/bob-icb-advice-for-gps-on-managing-insomnia.pdf"
+    ]
+   },
+   {
+    "where": "article.faqs[1]",
+    "sentence": "Anyone thinking about coming off it can speak to the prescriber first.",
+    "action": "removed",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": []
+   },
+   {
+    "where": "article.keyFacts[0]",
+    "sentence": "Antidepressant (serotonin antagonist and reuptake inhibitor)",
+    "action": "edited",
+    "newSentence": "Antidepressant",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.nhs.uk/medicines/trazodone/"
+    ]
+   },
+   {
+    "where": "article.keyFacts[1]",
+    "sentence": "Molipaxin",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4194/pil"
+    ]
+   },
+   {
+    "where": "drug-classes.summary",
+    "sentence": "Serotonin antagonist and reuptake inhibitors (SARIs) are a group of antidepressants.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "textbook",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "drug-classes.mechanism",
+    "sentence": "These medicines block some serotonin receptors and also reduce the reuptake of serotonin.",
+    "action": "edited",
+    "newSentence": "Product information describes trazodone as blocking some serotonin effects and, at higher concentrations, reducing serotonin reuptake.",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   },
+   {
+    "where": "drug-classes.mechanism",
+    "sentence": "The full way they work is not completely understood.",
+    "action": "kept",
+    "newSentence": "",
+    "basis": "excerpt",
+    "urls": [
+     "https://www.medicines.org.uk/emc/product/4975/smpc"
+    ]
+   }
+  ],
+  "routeCheck": "NHS side-effects page: jaundice and irregular heartbeat are 'call your doctor or call 111 now' (not 999); current wording kept."
+ }
 }

@@ -1,10 +1,13 @@
 [
  {
   "where": "summary",
-  "sentence": "Paroxetine is an SSRI antidepressant used for depression and sometimes OCD, panic attacks, anxiety or PTSD.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Paroxetine is an SSRI antidepressant used for depression, OCD, panic disorder, some anxiety disorders and PTSD.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc",
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+  ],
+  "note": "cleanup: Seroxat 30mg SmPC 4.1: depression, OCD, panic, social anxiety, GAD, PTSD"
  },
  {
   "where": "summary",
@@ -28,16 +31,21 @@
  {
   "where": "howItWorks",
   "sentence": "Paroxetine is a selective serotonin reuptake inhibitor, or SSRI.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/",
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: NHS SSRI overview: SSRIs listed (incl. escitalopram, paroxetine); thought to work by increasing serotonin, a chemical messenger thought to affect mood"
  },
  {
   "where": "howItWorks",
   "sentence": "SSRIs are thought to work by raising levels of serotonin, a chemical linked to mood, in the brain.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+  ],
+  "note": "cleanup: NHS SSRI overview: SSRIs listed (incl. escitalopram, paroxetine); thought to work by increasing serotonin, a chemical messenger thought to affect mood"
  },
  {
   "where": "onset",
@@ -78,23 +86,29 @@
  {
   "where": "usedFor[1]",
   "sentence": "Obsessive compulsive disorder (OCD)",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat 30mg SmPC 4.1: depression, OCD, panic, social anxiety, GAD, PTSD"
  },
  {
   "where": "usedFor[2]",
-  "sentence": "Anxiety, including panic disorder and social anxiety disorder",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Generalised anxiety disorder, social anxiety disorder and panic disorder",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat 30mg SmPC 4.1: depression, OCD, panic, social anxiety, GAD, PTSD"
  },
  {
   "where": "usedFor[3]",
   "sentence": "Post-traumatic stress disorder (PTSD)",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat 30mg SmPC 4.1: depression, OCD, panic, social anxiety, GAD, PTSD"
  },
  {
   "where": "cautions[0]",
@@ -107,24 +121,30 @@
  },
  {
   "where": "cautions[1]",
-  "sentence": "It is generally not used for children and adolescents under 18.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Product information says it is not used for children and adolescents under 18.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat SmPC: should not be used under 18"
  },
  {
   "where": "cautions[2]",
-  "sentence": "Anticoagulants such as warfarin and anti-inflammatory painkillers such as ibuprofen can add to bleeding risk with it.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Anticoagulants such as warfarin and anti-inflammatory painkillers can add to bleeding risk with it.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: SmPC 4.5: oral anticoagulants and NSAIDs raise bleeding risk"
  },
  {
   "where": "cautions[3]",
   "sentence": "Tramadol and lithium can raise the risk of serotonin syndrome when taken with it.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: SmPC: serotonergic medicines incl. tramadol, lithium: caution, monitoring"
  },
  {
   "where": "cautions[4]",
@@ -220,10 +240,12 @@
  },
  {
   "where": "cautions[12]",
-  "sentence": "Sleepiness or dizziness can affect driving.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Product information advises caution about driving and using machines.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: SmPC 4.7: caution about driving"
  },
  {
   "where": "sideEffects.common[0]",
@@ -281,10 +303,12 @@
  },
  {
   "where": "sideEffects.serious[1]",
-  "sentence": "Seizures or loss of consciousness are 999 emergencies.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Seizures or loss of consciousness can be signs of severe serotonin syndrome: call 999.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/side-effects/"
+  ],
+  "note": "cleanup: NHS SSRI side effects: severe serotonin syndrome incl. seizures, loss of consciousness: dial 999"
  },
  {
   "where": "sideEffects.serious[2]",
@@ -335,9 +359,11 @@
  {
   "where": "article.sections[0]",
   "sentence": "It is one of the selective serotonin reuptake inhibitors, or SSRIs.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+  ],
+  "note": "cleanup: NHS SSRI overview: SSRIs listed (incl. escitalopram, paroxetine); thought to work by increasing serotonin, a chemical messenger thought to affect mood"
  },
  {
   "where": "article.sections[0]",
@@ -351,23 +377,20 @@
  {
   "where": "article.sections[0]",
   "sentence": "These include obsessive compulsive disorder, panic disorder, social anxiety and post-traumatic stress disorder.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat 30mg SmPC 4.1: depression, OCD, panic, social anxiety, GAD, PTSD"
  },
  {
   "where": "article.sections[1]",
   "sentence": "SSRIs are thought to work by raising levels of serotonin in the brain.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
- },
- {
-  "where": "article.sections[1]",
-  "sentence": "The effect builds slowly.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+  ],
+  "note": "cleanup: NHS SSRI overview: SSRIs listed (incl. escitalopram, paroxetine); thought to work by increasing serotonin, a chemical messenger thought to affect mood"
  },
  {
   "where": "article.sections[1]",
@@ -377,6 +400,15 @@
    "https://www.nhs.uk/medicines/paroxetine/"
   ],
   "note": "second pass: retrieved search text"
+ },
+ {
+  "where": "article.sections[1]",
+  "sentence": "The NHS also says low serotonin is not the whole explanation for depression.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+  ],
+  "note": "cleanup: NHS SSRI overview: low serotonin is not the whole explanation"
  },
  {
   "where": "article.sections[2]",
@@ -398,10 +430,12 @@
  },
  {
   "where": "article.sections[2]",
-  "sentence": "Younger adults, and people who have had these thoughts before, may be more at risk.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Product information reports a higher risk of suicidal behaviour with antidepressants in adults under 25.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat SmPC: higher suicidal behaviour risk under 25"
  },
  {
   "where": "article.sections[2]",
@@ -479,10 +513,12 @@
  },
  {
   "where": "article.sections[3]",
-  "sentence": "Seizures or loss of consciousness are 999 emergencies.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Seizures or loss of consciousness can be signs of severe serotonin syndrome: call 999.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/side-effects/"
+  ],
+  "note": "cleanup: NHS SSRI side effects: severe serotonin syndrome incl. seizures, loss of consciousness: dial 999"
  },
  {
   "where": "article.sections[3]",
@@ -495,10 +531,12 @@
  },
  {
   "where": "article.sections[3]",
-  "sentence": "A seizure or collapse needs 999.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "A seizure after taking too much needs 999.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/paroxetine/"
+  ],
+  "note": "cleanup: NHS paroxetine: overdose with seizure: call 999"
  },
  {
   "where": "article.sections[4]",
@@ -512,9 +550,11 @@
  {
   "where": "article.sections[4]",
   "sentence": "Warfarin, anti-inflammatory painkillers, tramadol, lithium and some antipsychotics can interact with it.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: SmPC 4.3/4.5: all listed (pimozide, thioridazine)"
  },
  {
   "where": "article.sections[4]",
@@ -629,10 +669,12 @@
  },
  {
   "where": "article.faqs[2]",
-  "sentence": "It is generally not used for children and adolescents under 18.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "sentence": "Product information says it is not used for children and adolescents under 18.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat SmPC: should not be used under 18"
  },
  {
   "where": "article.faqs[2]",
@@ -646,23 +688,31 @@
  {
   "where": "article.keyFacts[0]",
   "sentence": "SSRI antidepressant",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/",
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: NHS SSRI overview: SSRIs listed (incl. escitalopram, paroxetine); thought to work by increasing serotonin, a chemical messenger thought to affect mood"
  },
  {
   "where": "article.keyFacts[1]",
   "sentence": "Seroxat",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc",
+   "https://www.nhs.uk/medicines/paroxetine/"
+  ],
+  "note": "cleanup: SmPC: Seroxat"
  },
  {
   "where": "article.keyFacts[2]",
   "sentence": "Depression, OCD, panic, anxiety and PTSD",
-  "basis": "textbook",
-  "urls": [],
-  "note": "second pass: textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/7592/smpc"
+  ],
+  "note": "cleanup: Seroxat 30mg SmPC 4.1: depression, OCD, panic, social anxiety, GAD, PTSD"
  },
  {
   "where": "article.keyFacts[3]",
