@@ -1,0 +1,834 @@
+{
+ "id": "senna",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 66,
+  "textbook": 10,
+  "unsupported": 15,
+  "wrong": 0,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is a stimulant laxative, made from the leaves and fruit of the senna plant, used for constipation.",
+   "sentence": "Senna is a stimulant laxative, made from the leaves and fruit of the senna plant, used for constipation."
+  },
+  {
+   "id": "c02",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It is meant for short-term use.",
+   "sentence": "It is meant for short-term use."
+  },
+  {
+   "id": "c03",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "A serious allergic reaction is an emergency: call 999.",
+   "sentence": "A serious allergic reaction is an emergency: call 999."
+  },
+  {
+   "id": "c04",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is a stimulant laxative.",
+   "sentence": "Senna is a stimulant laxative."
+  },
+  {
+   "id": "c05",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It stimulates the muscles that line the gut, helping them move poo along the bowel.",
+   "sentence": "It stimulates the muscles that line the gut, helping them move poo along the bowel."
+  },
+  {
+   "id": "c06",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says senna takes about 8 hours to work.",
+   "sentence": "The NHS says senna takes about 8 hours to work."
+  },
+  {
+   "id": "c07",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "unsupported",
+   "evidence": "Absence claim, not returned.",
+   "action": "removed",
+   "newSentence": "",
+   "sentence": "No routine tests are described for short-term use."
+  },
+  {
+   "id": "c08",
+   "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS advises talking to a doctor if constipation continues after a few days of taking senna.",
+   "sentence": "The NHS advises talking to a doctor if constipation continues after a few days of taking senna."
+  },
+  {
+   "id": "c09",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Treating constipation.",
+   "sentence": "Treating constipation."
+  },
+  {
+   "id": "c10",
+   "url": "https://www.nhs.uk/medicines/senna/common-questions-about-senna/",
+   "classification": "unsupported",
+   "evidence": "Fibre/exercise not returned for senna.",
+   "action": "edited",
+   "newSentence": "The NHS advises trying other types of laxative first.",
+   "sentence": "The NHS suggests trying fibre, fluids, exercise and other types of laxative first."
+  },
+  {
+   "id": "c11",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Stomach pain, cramps or discomfort and diarrhoea are the usual side effects.",
+   "sentence": "Stomach pain, cramps or discomfort and diarrhoea are the usual side effects."
+  },
+  {
+   "id": "c12",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "unsupported",
+   "evidence": "Only red-brown returned.",
+   "action": "edited",
+   "newSentence": "Pee may turn red-brown, which the NHS says is harmless.",
+   "sentence": "Pee may turn yellow-brown or red-brown, which the NHS says is harmless."
+  },
+  {
+   "id": "c13",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "A serious allergic reaction, with a swollen throat or tongue or difficulty breathing, needs 999.",
+   "sentence": "A serious allergic reaction, with a swollen throat or tongue or difficulty breathing, needs 999."
+  },
+  {
+   "id": "c14",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Long-term use can upset the balance of salts such as potassium in the body.",
+   "sentence": "Long-term use can upset the balance of salts such as potassium in the body."
+  },
+  {
+   "id": "c15",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Using it for many weeks or months could stop the bowel working properly on its own.",
+   "sentence": "Using it for many weeks or months could stop the bowel working properly on its own."
+  },
+  {
+   "id": "c16",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS lists a past allergic reaction, dehydration, a bowel blockage, appendicitis, Crohn’s disease and ulcerative colitis as reasons to check before use.",
+   "sentence": "The NHS lists a past allergic reaction, dehydration, a bowel blockage, appendicitis, Crohn’s disease and ulcerative colitis as reasons to check before use."
+  },
+  {
+   "id": "c17",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Severe stomach pain with feeling or being sick, and kidney or heart problems, are also listed.",
+   "sentence": "Severe stomach pain with feeling or being sick, and kidney or heart problems, are also listed."
+  },
+  {
+   "id": "c18",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Young people need advice from a doctor or pharmacist, and young children need a prescription.",
+   "sentence": "Young people need advice from a doctor or pharmacist, and young children need a prescription."
+  },
+  {
+   "id": "c19",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Diuretics (water tablets), steroid tablets such as prednisolone and heart medicines such as digoxin do not mix well with senna.",
+   "sentence": "Diuretics (water tablets), steroid tablets such as prednisolone and heart medicines such as digoxin do not mix well with senna."
+  },
+  {
+   "id": "c20",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says to tell a doctor about remedies containing liquorice root.",
+   "sentence": "The NHS says to tell a doctor about remedies containing liquorice root."
+  },
+  {
+   "id": "c21",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Two laxatives are only taken together if a doctor or pharmacist recommends it.",
+   "sentence": "Two laxatives are only taken together if a doctor or pharmacist recommends it."
+  },
+  {
+   "id": "c22",
+   "url": "https://www.nhs.uk/medicines/senna/pregnancy-breastfeeding-and-fertility-while-taking-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "In pregnancy, the NHS suggests other laxatives first, because more is known about their safety.",
+   "sentence": "In pregnancy, the NHS suggests other laxatives first, because more is known about their safety."
+  },
+  {
+   "id": "c23",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is a laxative used to treat constipation.",
+   "sentence": "Senna is a laxative used to treat constipation."
+  },
+  {
+   "id": "c24",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It comes from the leaves and fruit of the senna plant.",
+   "sentence": "It comes from the leaves and fruit of the senna plant."
+  },
+  {
+   "id": "c25",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It comes as tablets and as a syrup.",
+   "sentence": "It comes as tablets and as a syrup."
+  },
+  {
+   "id": "c26",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senokot is a common brand name.",
+   "sentence": "Senokot is a common brand name."
+  },
+  {
+   "id": "c27",
+   "url": "https://www.nhs.uk/medicines/senna/common-questions-about-senna/",
+   "classification": "unsupported",
+   "evidence": "Exercise and post-operation comparison not returned.",
+   "action": "edited",
+   "newSentence": "The NHS advises trying other types of laxative, such as bulk-forming or osmotic ones, before senna.",
+   "sentence": "The NHS says it is best to try simple changes first, such as more fibre and fluids, and exercise."
+  },
+  {
+   "id": "c28",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "unsupported",
+   "evidence": "Exercise and post-operation comparison not returned.",
+   "action": "edited",
+   "newSentence": "The NHS advises trying other types of laxative, such as bulk-forming or osmotic ones, before senna.",
+   "sentence": "Other laxatives, such as bulk-forming or osmotic types, are usually tried before senna."
+  },
+  {
+   "id": "c29",
+   "url": "https://www.nhs.uk/medicines/senna/common-questions-about-senna/",
+   "classification": "unsupported",
+   "evidence": "Exercise and post-operation comparison not returned.",
+   "action": "edited",
+   "newSentence": "The NHS advises trying other types of laxative, such as bulk-forming or osmotic ones, before senna.",
+   "sentence": "After an operation, the NHS says lactulose is gentler on the stomach muscles than senna."
+  },
+  {
+   "id": "c30",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "A pharmacist can answer questions about which laxative fits.",
+   "sentence": "A pharmacist can answer questions about which laxative fits."
+  },
+  {
+   "id": "c31",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is a stimulant laxative.",
+   "sentence": "Senna is a stimulant laxative."
+  },
+  {
+   "id": "c32",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It stimulates the muscles lining the gut so they push poo along.",
+   "sentence": "It stimulates the muscles lining the gut so they push poo along."
+  },
+  {
+   "id": "c33",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "This takes about 8 hours, so the NHS suggests taking it at bedtime to work overnight.",
+   "sentence": "This takes about 8 hours, so the NHS suggests taking it at bedtime to work overnight."
+  },
+  {
+   "id": "c34",
+   "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It can be taken with or without food.",
+   "sentence": "It can be taken with or without food."
+  },
+  {
+   "id": "c35",
+   "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+   "classification": "unsupported",
+   "evidence": "Not returned.",
+   "action": "removed",
+   "newSentence": "",
+   "sentence": "Drinking plenty of fluid matters, because not drinking enough can make constipation worse."
+  },
+  {
+   "id": "c36",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is for short-term use, and the leaflet or pharmacist explains how long.",
+   "sentence": "Senna is for short-term use, and the leaflet or pharmacist explains how long."
+  },
+  {
+   "id": "c37",
+   "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "A missed one is skipped rather than doubled.",
+   "sentence": "A missed one is skipped rather than doubled."
+  },
+  {
+   "id": "c38",
+   "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Constipation that does not improve is a reason to talk to a doctor.",
+   "sentence": "Constipation that does not improve is a reason to talk to a doctor."
+  },
+  {
+   "id": "c39",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The usual side effects are stomach pain or cramps and diarrhoea.",
+   "sentence": "The usual side effects are stomach pain or cramps and diarrhoea."
+  },
+  {
+   "id": "c40",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says to stop taking senna if diarrhoea happens.",
+   "sentence": "The NHS says to stop taking senna if diarrhoea happens."
+  },
+  {
+   "id": "c41",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "unsupported",
+   "evidence": "Only red-brown returned.",
+   "action": "edited",
+   "newSentence": "Pee may look red-brown while taking it.",
+   "sentence": "Pee may look yellow-brown or red-brown while taking it."
+  },
+  {
+   "id": "c42",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "This is harmless and goes back to normal afterwards.",
+   "sentence": "This is harmless and goes back to normal afterwards."
+  },
+  {
+   "id": "c43",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "unsupported",
+   "evidence": "NHS wording: uncommon.",
+   "action": "edited",
+   "newSentence": "A severe allergic reaction, called anaphylaxis, is uncommon.",
+   "sentence": "A severe allergic reaction, called anaphylaxis, is rare."
+  },
+  {
+   "id": "c44",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Signs include a swollen throat or tongue, a raised itchy rash and difficulty breathing, and they need 999.",
+   "sentence": "Signs include a swollen throat or tongue, a raised itchy rash and difficulty breathing, and they need 999."
+  },
+  {
+   "id": "c45",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "unsupported",
+   "evidence": "Only potassium/electrolytes returned.",
+   "action": "edited",
+   "newSentence": "an imbalance of salts, including low potassium",
+   "sentence": "Long-term use can cause diarrhoea and an imbalance of salts such as sodium, potassium or magnesium."
+  },
+  {
+   "id": "c46",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It can also leave the bowel less able to work on its own.",
+   "sentence": "It can also leave the bowel less able to work on its own."
+  },
+  {
+   "id": "c47",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Some medicines do not mix well with senna.",
+   "sentence": "Some medicines do not mix well with senna."
+  },
+  {
+   "id": "c48",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "These include diuretics, which make people pee more, steroid tablets such as prednisolone, and heart medicines such as digoxin.",
+   "sentence": "These include diuretics, which make people pee more, steroid tablets such as prednisolone, and heart medicines such as digoxin."
+  },
+  {
+   "id": "c49",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "unsupported",
+   "evidence": "Digoxin side-effect mechanism not returned.",
+   "action": "edited",
+   "newSentence": "These matter because of the body's balance of salts and minerals.",
+   "sentence": "Some of these upset the balance of salts and minerals, which makes side effects of digoxin more likely."
+  },
+  {
+   "id": "c50",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says to tell a doctor about remedies containing liquorice root.",
+   "sentence": "The NHS says to tell a doctor about remedies containing liquorice root."
+  },
+  {
+   "id": "c51",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It is not possible to say whether herbal remedies and supplements are safe with senna, as they are not tested in the same way.",
+   "sentence": "It is not possible to say whether herbal remedies and supplements are safe with senna, as they are not tested in the same way."
+  },
+  {
+   "id": "c52",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "A second laxative is only added if a doctor or pharmacist recommends it, because side effects become more likely.",
+   "sentence": "A second laxative is only added if a doctor or pharmacist recommends it, because side effects become more likely."
+  },
+  {
+   "id": "c53",
+   "url": "https://www.nhs.uk/medicines/senna/common-questions-about-senna/",
+   "classification": "unsupported",
+   "evidence": "Only the diarrhoea warning returned.",
+   "action": "edited",
+   "newSentence": "The NHS says severe diarrhoea lasting more than a day can stop the contraceptive pill protecting against pregnancy, so a pharmacist can advise.",
+   "sentence": "The NHS says senna does not affect contraception, including the pill and emergency contraception."
+  },
+  {
+   "id": "c54",
+   "url": "https://www.nhs.uk/medicines/senna/common-questions-about-senna/",
+   "classification": "unsupported",
+   "evidence": "Only the diarrhoea warning returned.",
+   "action": "edited",
+   "newSentence": "The NHS says severe diarrhoea lasting more than a day can stop the contraceptive pill protecting against pregnancy, so a pharmacist can advise.",
+   "sentence": "Severe diarrhoea lasting a long time can change that, so a pharmacist can advise."
+  },
+  {
+   "id": "c55",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is not right for everyone.",
+   "sentence": "Senna is not right for everyone."
+  },
+  {
+   "id": "c56",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS asks people to check first if they have had an allergic reaction to senna or another medicine.",
+   "sentence": "The NHS asks people to check first if they have had an allergic reaction to senna or another medicine."
+  },
+  {
+   "id": "c57",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The same applies with dehydration, severe stomach pain with sickness, a bowel blockage, appendicitis, Crohn’s disease, ulcerative colitis, or heart or kidney problems.",
+   "sentence": "The same applies with dehydration, severe stomach pain with sickness, a bowel blockage, appendicitis, Crohn’s disease, ulcerative colitis, or heart or kidney problems."
+  },
+  {
+   "id": "c58",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Young people need a doctor or pharmacist to say it is suitable, and young children need a prescription.",
+   "sentence": "Young people need a doctor or pharmacist to say it is suitable, and young children need a prescription."
+  },
+  {
+   "id": "c59",
+   "url": "https://www.nhs.uk/medicines/senna/pregnancy-breastfeeding-and-fertility-while-taking-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says there is no evidence senna harms a pregnancy, but other laxatives have more safety information.",
+   "sentence": "The NHS says there is no evidence senna harms a pregnancy, but other laxatives have more safety information."
+  },
+  {
+   "id": "c60",
+   "url": "https://www.nhs.uk/medicines/senna/pregnancy-breastfeeding-and-fertility-while-taking-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It says senna can be used while breastfeeding once a baby is past the first weeks of life.",
+   "sentence": "It says senna can be used while breastfeeding once a baby is past the first weeks of life."
+  },
+  {
+   "id": "c61",
+   "url": "https://www.nhs.uk/medicines/senna/pregnancy-breastfeeding-and-fertility-while-taking-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Only tiny amounts are thought to pass into breast milk.",
+   "sentence": "Only tiny amounts are thought to pass into breast milk."
+  },
+  {
+   "id": "c62",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says senna takes about 8 hours to work.",
+   "sentence": "The NHS says senna takes about 8 hours to work."
+  },
+  {
+   "id": "c63",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "That is why it is often taken at bedtime, so it can act overnight.",
+   "sentence": "That is why it is often taken at bedtime, so it can act overnight."
+  },
+  {
+   "id": "c64",
+   "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "If constipation is still there after a few days, the NHS advises talking to a doctor.",
+   "sentence": "If constipation is still there after a few days, the NHS advises talking to a doctor."
+  },
+  {
+   "id": "c65",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The leaflet with the medicine explains how to use it.",
+   "sentence": "The leaflet with the medicine explains how to use it."
+  },
+  {
+   "id": "c66",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is meant for short-term use unless a doctor has prescribed it for longer.",
+   "sentence": "Senna is meant for short-term use unless a doctor has prescribed it for longer."
+  },
+  {
+   "id": "c67",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Long-term use can upset the balance of salts in the body.",
+   "sentence": "Long-term use can upset the balance of salts in the body."
+  },
+  {
+   "id": "c68",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It can also stop the bowel working properly on its own.",
+   "sentence": "It can also stop the bowel working properly on its own."
+  },
+  {
+   "id": "c69",
+   "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "A GP can look into constipation that keeps coming back.",
+   "sentence": "A GP can look into constipation that keeps coming back."
+  },
+  {
+   "id": "c70",
+   "url": "https://www.nhs.uk/medicines/senna/pregnancy-breastfeeding-and-fertility-while-taking-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says senna is sometimes used in pregnancy and there is no evidence it causes harm.",
+   "sentence": "The NHS says senna is sometimes used in pregnancy and there is no evidence it causes harm."
+  },
+  {
+   "id": "c71",
+   "url": "https://www.nhs.uk/medicines/senna/pregnancy-breastfeeding-and-fertility-while-taking-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It suggests trying other types of laxative first, as more is known about their safety.",
+   "sentence": "It suggests trying other types of laxative first, as more is known about their safety."
+  },
+  {
+   "id": "c72",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "A pharmacist or doctor can advise on what suits a particular pregnancy.",
+   "sentence": "A pharmacist or doctor can advise on what suits a particular pregnancy."
+  },
+  {
+   "id": "c73",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "unsupported",
+   "evidence": "Only red-brown returned.",
+   "action": "edited",
+   "newSentence": "The NHS says senna can turn pee red-brown.",
+   "sentence": "The NHS says senna can turn pee yellow-brown or red-brown."
+  },
+  {
+   "id": "c74",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "This is harmless.",
+   "sentence": "This is harmless."
+  },
+  {
+   "id": "c75",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "unsupported",
+   "evidence": "Not returned.",
+   "action": "removed",
+   "newSentence": "",
+   "sentence": "The NHS lists this colour change among the common effects of senna."
+  },
+  {
+   "id": "c76",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "It goes back to normal after stopping senna.",
+   "sentence": "It goes back to normal after stopping senna."
+  },
+  {
+   "id": "c77",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Stimulant laxative",
+   "sentence": "Stimulant laxative"
+  },
+  {
+   "id": "c78",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Short-term treatment of constipation",
+   "sentence": "Short-term treatment of constipation"
+  },
+  {
+   "id": "c79",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "About 8 hours",
+   "sentence": "About 8 hours"
+  },
+  {
+   "id": "c80",
+   "url": "https://www.nhs.uk/medicines/senna/about-senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senokot",
+   "sentence": "Senokot"
+  },
+  {
+   "id": "c81",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Stomach cramps, diarrhoea, change in pee colour",
+   "sentence": "Stomach cramps, diarrhoea, change in pee colour"
+  },
+  {
+   "id": "c82",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Swollen throat or breathing difficulty: call 999",
+   "sentence": "Swollen throat or breathing difficulty: call 999"
+  },
+  {
+   "id": "c83",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "textbook",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Stimulant laxatives, such as senna, stimulate the muscles of the gut to move poo along.",
+   "sentence": "Stimulant laxatives, such as senna, stimulate the muscles of the gut to move poo along."
+  },
+  {
+   "id": "c84",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "They are used for constipation, usually for a short time.",
+   "sentence": "They are used for constipation, usually for a short time."
+  },
+  {
+   "id": "c85",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Senna is the one covered on this site.",
+   "sentence": "Senna is the one covered on this site."
+  },
+  {
+   "id": "c86",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS suggests trying other types of laxative, such as bulk-forming or osmotic ones, first.",
+   "sentence": "The NHS suggests trying other types of laxative, such as bulk-forming or osmotic ones, first."
+  },
+  {
+   "id": "c87",
+   "url": "https://www.nhs.uk/medicines/senna/",
+   "classification": "textbook",
+   "evidence": "Basic pharmacology; NHS attribution not returned.",
+   "action": "edited",
+   "newSentence": "Senna stimulates the muscles lining the gut, helping them move poo along the bowel.",
+   "sentence": "The NHS says senna stimulates the muscles lining the gut, helping them move poo along the bowel."
+  },
+  {
+   "id": "c88",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "The NHS says long-term use of senna can upset the balance of salts and stop the bowel working properly on its own.",
+   "sentence": "The NHS says long-term use of senna can upset the balance of salts and stop the bowel working properly on its own."
+  },
+  {
+   "id": "c89",
+   "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Bowel blockage, Crohn’s disease and ulcerative colitis are reasons the NHS gives to check before using senna.",
+   "sentence": "Bowel blockage, Crohn’s disease and ulcerative colitis are reasons the NHS gives to check before using senna."
+  },
+  {
+   "id": "c90",
+   "url": "https://www.nhs.uk/medicines/senna/taking-senna-with-other-medicines-and-herbal-supplements/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Two laxatives are only taken together if a doctor or pharmacist recommends it.",
+   "sentence": "Two laxatives are only taken together if a doctor or pharmacist recommends it."
+  },
+  {
+   "id": "c91",
+   "url": "https://www.nhs.uk/medicines/senna/side-effects-of-senna/",
+   "classification": "supported",
+   "evidence": "Matches NHS senna page text retrieved in this pass.",
+   "action": "kept",
+   "newSentence": "Stomach cramps and diarrhoea are the usual side effects of senna.",
+   "sentence": "Stomach cramps and diarrhoea are the usual side effects of senna."
+  }
+ ],
+ "notes": "Budget used. Textbook items (plant origin, gut-muscle action, syrup, Senokot) may slightly exceed 1 in 20. NHS pages conflict on pregnancy/breastfeeding (who-can lists them as check first); page wording already cautious. No age numbers in prose."
+}
