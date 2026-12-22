@@ -523,5 +523,19 @@
    "newSentence": ""
   }
  ],
- "notes": "Removed sentences are mostly ones not re-retrieved within the 4-search budget, not shown false. Rewritten and new sentences are in the ledger."
+ "notes": "Removed sentences are mostly ones not re-retrieved within the 4-search budget, not shown false. Rewritten and new sentences are in the ledger.",
+ "cleanup": {
+  "searchesUsed": 2,
+  "removed": [
+   "A pharmacist can advise if the taste makes the medicine hard to take."
+  ],
+  "reworded": [],
+  "added": [],
+  "reconfirmedOrRebased": [
+   "A doctor or pharmacist decides what happens to a statin during the course, so they need to know about it beforehand.",
+   "UK product information says simvastatin and lovastatin must not be taken with clarithromycin.",
+   "For statins, NHS England directions advise considering a pause during treatment to lower the risk of muscle damage."
+  ],
+  "notes": "Taste FAQ rests on SmPC 7072 text quoted by the earlier pass; the new search did not return that section."
+ }
 }

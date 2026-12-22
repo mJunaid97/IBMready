@@ -258,13 +258,6 @@
   "note": "Second-pass retrieval (search summary; page attribution may be blended)."
  },
  {
-  "where": "article.faqs[0]",
-  "sentence": "A pharmacist can advise if the taste makes the medicine hard to take.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "Plain general statement."
- },
- {
   "where": "article.faqs[1]",
   "sentence": "Some statins cause problems.",
   "basis": "excerpt",
@@ -280,7 +273,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/7072/smpc"
   ],
-  "note": "Second-pass retrieval (search summary; page attribution may be blended)."
+  "note": "cleanup search: SmPCs contraindicate lovastatin and simvastatin"
  },
  {
   "where": "article.faqs[1]",
@@ -289,14 +282,16 @@
   "urls": [
    "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-5b.-sore-throat-clarithromycin-patient-group-direction-pharmacy-first.pdf"
   ],
-  "note": "Second-pass retrieval (search summary; page attribution may be blended)."
+  "note": "cleanup search: consider withholding statin; rhabdomyolysis risk"
  },
  {
   "where": "article.faqs[1]",
   "sentence": "A doctor or pharmacist decides what happens to a statin during the course, so they need to know about it beforehand.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "Plain general statement."
+  "basis": "excerpt",
+  "urls": [
+   "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-5b.-sore-throat-clarithromycin-patient-group-direction-pharmacy-first.pdf"
+  ],
+  "note": "cleanup search: PGD: prescriber considers withholding the statin during the course"
  },
  {
   "where": "article.keyFacts[0]",
