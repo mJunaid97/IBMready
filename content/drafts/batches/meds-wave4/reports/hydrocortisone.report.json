@@ -1,10 +1,10 @@
 {
  "id": "hydrocortisone",
- "searchesUsed": 5,
+ "searchesUsed": 11,
  "counts": {
-  "supported": 14,
+  "supported": 23,
   "textbook": 2,
-  "unsupported": 43,
+  "unsupported": 46,
   "wrong": 5,
   "unsafe": 0,
   "unchecked": 0
@@ -521,6 +521,102 @@
    "url": "",
    "action": "removed",
    "newSentence": ""
+  },
+  {
+   "id": "e01",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says not to stop hydrocortisone tablets without speaking to a doctor."
+  },
+  {
+   "id": "e02",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Stopping suddenly can bring symptoms back and cause withdrawal effects, such as severe tiredness and dizziness."
+  },
+  {
+   "id": "e03",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "For adrenal or pituitary conditions, the NHS says to carry a red steroid emergency card, or an adrenal insufficiency card for children."
+  },
+  {
+   "id": "e04",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says to show this card before medical or dental treatment, surgery or invasive procedures, so extra steroid can be given if needed."
+  },
+  {
+   "id": "e05",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Hydrocortisone can make infections more likely."
+  },
+  {
+   "id": "e06",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says to keep away from people with infectious illnesses, especially chickenpox, shingles or measles."
+  },
+  {
+   "id": "e07",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "After contact with someone who has one of these, the NHS says to tell a doctor straight away, as protective medicine may be possible."
+  },
+  {
+   "id": "e08",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Anyone giving a vaccine needs to know about the steroid."
+  },
+  {
+   "id": "e09",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "Live vaccines may not be suitable while taking it."
+  },
+  {
+   "id": "e10",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Non-live vaccines, such as those for flu, shingles and polio, can be given while taking it, according to the NHS."
+  },
+  {
+   "id": "e11",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says to tell a doctor straight away after contact with chickenpox, shingles or measles."
+  },
+  {
+   "id": "e12",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "Live vaccines may not be suitable while taking these tablets."
   }
  ],
  "notes": "Pregnancy conflict: NHS pregnancy page used (can be taken if benefits outweigh risks); the unretrieved check-first list was cut. Live-vaccine claim cut (not retrieved; likely wrong for replacement doses). Infection-contact (chickenpox, shingles, measles) advice and blue/red card detail cut as not retrieved. 999 adrenal crisis: NHS Addison's treatment page plus trust leaflets; side-effects page lists sudden confusion/drowsiness/dizziness as 999. Reference URLs for trust leaflets come from search result lists, so attribution is approximate."

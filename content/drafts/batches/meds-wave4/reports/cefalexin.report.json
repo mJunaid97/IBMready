@@ -2,9 +2,9 @@
  "id": "cefalexin",
  "searchesUsed": 5,
  "counts": {
-  "supported": 43,
+  "supported": 46,
   "textbook": 2,
-  "unsupported": 21,
+  "unsupported": 22,
   "wrong": 0,
   "unsafe": 0,
   "unchecked": 0
@@ -537,6 +537,38 @@
    "url": "https://www.nhs.uk/medicines/cefalexin/",
    "action": "kept",
    "newSentence": "Cefalexin works by killing bacteria. It is only available on prescription, as capsules, tablets or a liquid. Taking antibiotics often can lead bacteria to become less affected by them, known as antibiotic resistance."
+  },
+  {
+   "id": "e13",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS says to call a doctor or 111 now for yellow skin or eyes, or pale poo with dark pee, which may mean liver problems."
+  },
+  {
+   "id": "e14",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "The same applies to unexplained bruising."
+  },
+  {
+   "id": "e15",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "edited",
+   "newSentence": "The NHS also lists a rash that is swollen, raised, itchy, blistered or peeling among the signs of a serious allergic reaction that need 999."
+  },
+  {
+   "id": "e16",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Call a doctor or 111 now for yellow skin or eyes, pale poo with dark pee, or unexplained bruising."
   }
  ],
  "notes": "Listed infection types are textbook (page text not retrieved). Liver, dark urine and bruising signs cut as not retrieved; maintainer may wish to re-source them. Blood-cell effects and \"other antibiotics\" interaction cut."

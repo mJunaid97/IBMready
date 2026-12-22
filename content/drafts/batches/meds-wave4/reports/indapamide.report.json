@@ -1,775 +1,943 @@
 {
- "id": "indapamide",
- "searchesUsed": 5,
- "counts": {
-  "supported": 57,
-  "textbook": 0,
-  "unsupported": 37,
-  "wrong": 0,
-  "unsafe": 0,
-  "unchecked": 0
- },
- "claims": [
-  {
-   "id": "c01",
-   "classification": "supported",
-   "evidence": "NHS medicine page summary",
-   "url": "https://www.nhs.uk/medicines/indapamide/",
-   "action": "kept",
-   "newSentence": "Indapamide is a prescription water tablet used mainly for high blood pressure."
-  },
-  {
-   "id": "c02",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c03",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS says a severe allergic reaction to it needs a 999 call."
-  },
-  {
-   "id": "c04",
-   "classification": "supported",
-   "evidence": "NHS medicine page summary",
-   "url": "https://www.nhs.uk/medicines/indapamide/",
-   "action": "kept",
-   "newSentence": "High blood pressure"
-  },
-  {
-   "id": "c05",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c06",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c07",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "Indapamide is a diuretic, often called a water tablet."
-  },
-  {
-   "id": "c08",
-   "classification": "unsupported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "edited",
-   "newSentence": "It causes the kidneys to pass more salt and water out of the body in the urine."
-  },
-  {
-   "id": "c09",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c10",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c11",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c12",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c13",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "kept",
-   "newSentence": "Severe allergic reaction, such as sudden swelling of the lips, mouth, throat or tongue: the NHS says to call 999"
-  },
-  {
-   "id": "c14",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "edited",
-   "newSentence": "Irregular heartbeat, a rare serious side effect: the NHS says to tell a doctor or call 111 straight away"
-  },
-  {
-   "id": "c15",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "edited",
-   "newSentence": "Sudden severe stomach pain, which could be a sign of pancreatitis (an inflamed pancreas): the NHS says to tell a doctor or call 111 straight away"
-  },
-  {
-   "id": "c16",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "edited",
-   "newSentence": "Yellow skin or eyes, or dark pee, which could be signs of liver disease: the NHS says to tell a doctor or call 111 straight away"
-  },
-  {
-   "id": "n01",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "added",
-   "newSentence": "Tiredness, constipation or muscle cramps, which can be signs of low potassium: the NHS says to tell a doctor or call 111 straight away"
-  },
-  {
-   "id": "c17",
-   "classification": "supported",
-   "evidence": "NHS who can and cannot take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS lists pregnancy, trying to get pregnant and breastfeeding among the things to tell a doctor about before taking it."
-  },
-  {
-   "id": "c18",
-   "classification": "supported",
-   "evidence": "NHS who can and cannot take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
-   "action": "kept",
-   "newSentence": "Liver or kidney disease, gout, diabetes and lupus are also on the NHS list."
-  },
-  {
-   "id": "c19",
-   "classification": "unsupported",
-   "evidence": "NHS who can and cannot take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
-   "action": "edited",
-   "newSentence": "So are low potassium or sodium, high calcium, heart rhythm problems and Addison’s disease."
-  },
-  {
-   "id": "c20",
-   "classification": "supported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "kept",
-   "newSentence": "A UK patient leaflet advises against taking it with lithium, because lithium levels in the blood can rise."
-  },
-  {
-   "id": "c21",
-   "classification": "unsupported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "edited",
-   "newSentence": "UK patient leaflets say anti-inflammatory painkillers such as ibuprofen need special care with it."
-  },
-  {
-   "id": "c22",
-   "classification": "unsupported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "edited",
-   "newSentence": "The leaflets also list digitalis-type heart medicines, such as digoxin, as needing special care."
-  },
-  {
-   "id": "c23",
-   "classification": "unsupported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "edited",
-   "newSentence": "During vomiting or diarrhoea, the NHS says a doctor may recommend stopping it until the person is better."
-  },
-  {
-   "id": "c24",
-   "classification": "unsupported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "edited",
-   "newSentence": "The NHS says regular blood tests may be needed to check the medicine is not affecting potassium levels."
-  },
-  {
-   "id": "c25",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c26",
-   "classification": "supported",
-   "evidence": "NHS medicine page summary",
-   "url": "https://www.nhs.uk/medicines/indapamide/",
-   "action": "kept",
-   "newSentence": "Indapamide is a medicine mainly used to treat high blood pressure."
-  },
-  {
-   "id": "c27",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c28",
-   "classification": "supported",
-   "evidence": "NHS medicine page summary",
-   "url": "https://www.nhs.uk/medicines/indapamide/",
-   "action": "kept",
-   "newSentence": "It is only available on prescription."
-  },
-  {
-   "id": "c29",
-   "classification": "unsupported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "edited",
-   "newSentence": "Treatment for high blood pressure is often long term."
-  },
-  {
-   "id": "c30",
-   "classification": "supported",
-   "evidence": "NG136 recommendations 1.4.38-1.4.39",
-   "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
-   "action": "kept",
-   "newSentence": "NICE guidance on high blood pressure says that when a diuretic is started or changed, a thiazide-like one such as indapamide is preferred."
-  },
-  {
-   "id": "c31",
-   "classification": "supported",
-   "evidence": "NG136 recommendations 1.4.38-1.4.39",
-   "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
-   "action": "kept",
-   "newSentence": "The preference is over conventional thiazides such as bendroflumethiazide."
-  },
-  {
-   "id": "c32",
-   "classification": "supported",
-   "evidence": "NG136 recommendations 1.4.38-1.4.39",
-   "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
-   "action": "kept",
-   "newSentence": "People already stable and well controlled on bendroflumethiazide are advised to carry on with it."
-  },
-  {
-   "id": "c33",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "Indapamide is a diuretic, which means it increases the amount of salt and water leaving the body in urine."
-  },
-  {
-   "id": "c34",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "A StatPearls review says thiazide-like medicines block a salt transporter in the distal convoluted tubule of the kidney."
-  },
-  {
-   "id": "c35",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c36",
-   "classification": "supported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "kept",
-   "newSentence": "It comes as standard and slow-release tablets."
-  },
-  {
-   "id": "c37",
-   "classification": "supported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS says it is usually taken in the morning, because a late dose can mean getting up at night to pee."
-  },
-  {
-   "id": "c38",
-   "classification": "supported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "kept",
-   "newSentence": "It can be taken with or without food, and slow-release tablets are not crushed or chewed."
-  },
-  {
-   "id": "c39",
-   "classification": "supported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS says a missed tablet is never made up by doubling the next one."
-  },
-  {
-   "id": "c40",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c41",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c42",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c43",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "kept",
-   "newSentence": "Serious side effects are rare."
-  },
-  {
-   "id": "c44",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "kept",
-   "newSentence": "They include a severe allergic reaction, for which the NHS says to call 999."
-  },
-  {
-   "id": "c45",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "edited",
-   "newSentence": "The NHS also lists an irregular heartbeat, pancreatitis and liver problems, and says to tell a doctor or call 111 straight away for these."
-  },
-  {
-   "id": "c46",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "kept",
-   "newSentence": "Sudden severe stomach pain can be a sign of pancreatitis."
-  },
-  {
-   "id": "c47",
-   "classification": "supported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "kept",
-   "newSentence": "Yellow eyes or skin, dark pee, pale poo, tiredness or loss of appetite can be signs of liver disease."
-  },
-  {
-   "id": "c48",
-   "classification": "unsupported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "edited",
-   "newSentence": "A mild rash is a reason to speak to a doctor, as treatment may need to be changed."
-  },
-  {
-   "id": "c49",
-   "classification": "supported",
-   "evidence": "NHS who can and cannot take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
-   "action": "kept",
-   "newSentence": "Most adults can take indapamide, but it is not suitable for everyone."
-  },
-  {
-   "id": "c50",
-   "classification": "supported",
-   "evidence": "NHS who can and cannot take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS asks people to tell a doctor about liver or kidney disease, gout, diabetes, lupus or heart rhythm problems."
-  },
-  {
-   "id": "c51",
-   "classification": "unsupported",
-   "evidence": "NHS who can and cannot take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
-   "action": "edited",
-   "newSentence": "It also lists low potassium or sodium, high calcium and Addison’s disease."
-  },
-  {
-   "id": "c52",
-   "classification": "supported",
-   "evidence": "NHS who can and cannot take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
-   "action": "kept",
-   "newSentence": "A previous allergic reaction to indapamide or another medicine matters too."
-  },
-  {
-   "id": "c53",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS says indapamide is not usually taken in pregnancy, and other medicines may be more suitable."
-  },
-  {
-   "id": "c54",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "It is not usually recommended during breastfeeding, partly because it can reduce the amount of milk."
-  },
-  {
-   "id": "c55",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS says there is no evidence that it affects fertility."
-  },
-  {
-   "id": "c56",
-   "classification": "supported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "kept",
-   "newSentence": "Because it can lower sodium levels, the NHS says very strict low-salt diets are not recommended."
-  },
-  {
-   "id": "c57",
-   "classification": "supported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "kept",
-   "newSentence": "Some medicines do not mix well with indapamide."
-  },
-  {
-   "id": "c58",
-   "classification": "supported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "kept",
-   "newSentence": "A UK patient leaflet advises against combining it with lithium, as lithium levels can rise."
-  },
-  {
-   "id": "c59",
-   "classification": "unsupported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "edited",
-   "newSentence": "The leaflets also flag anti-inflammatory painkillers such as ibuprofen as needing special care."
-  },
-  {
-   "id": "c60",
-   "classification": "unsupported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "edited",
-   "newSentence": "Digitalis-type heart medicines, such as digoxin, are listed in the same way."
-  },
-  {
-   "id": "c61",
-   "classification": "supported",
-   "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
-   "url": "https://www.medicines.org.uk/emc/product/4188/pil",
-   "action": "kept",
-   "newSentence": "Steroid tablets are also named as interacting medicines."
-  },
-  {
-   "id": "c62",
-   "classification": "unsupported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "edited",
-   "newSentence": "Drinking alcohol with indapamide can lower blood pressure or cause dehydration, leading to dizziness or light-headedness."
-  },
-  {
-   "id": "c63",
-   "classification": "unsupported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "edited",
-   "newSentence": "During vomiting or diarrhoea, the NHS says a doctor may recommend stopping it for a short time."
-  },
-  {
-   "id": "c64",
-   "classification": "unsupported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "edited",
-   "newSentence": "Regular blood tests may be needed to check potassium levels."
-  },
-  {
-   "id": "c65",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "Yes."
-  },
-  {
-   "id": "c66",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "It is a diuretic, which makes the kidneys remove extra salt and water into the urine."
-  },
-  {
-   "id": "c67",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "This is why it is often called a water tablet."
-  },
-  {
-   "id": "c68",
-   "classification": "unsupported",
-   "evidence": "NHS medicine page summary",
-   "url": "https://www.nhs.uk/medicines/indapamide/",
-   "action": "edited",
-   "newSentence": "The NHS describes it as a medicine to treat high blood pressure."
-  },
-  {
-   "id": "c69",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS says it is not usually taken in pregnancy."
-  },
-  {
-   "id": "c70",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "Anyone trying to get pregnant, or already pregnant, is advised to talk to a doctor about other medicines."
-  },
-  {
-   "id": "c71",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "Other treatments may be more suitable."
-  },
-  {
-   "id": "c72",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "It is also not usually recommended while breastfeeding, because it can reduce milk supply."
-  },
-  {
-   "id": "c73",
-   "classification": "unsupported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "edited",
-   "newSentence": "Vomiting or diarrhoea can lead to dehydration while taking indapamide."
-  },
-  {
-   "id": "c74",
-   "classification": "supported",
-   "evidence": "NHS how and when to take page",
-   "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
-   "action": "kept",
-   "newSentence": "The NHS says a doctor may advise stopping it for a short time until the person is better."
-  },
-  {
-   "id": "c75",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c76",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c77",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c78",
-   "classification": "unsupported",
-   "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
-   "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
-   "action": "edited",
-   "newSentence": "These checks matter because indapamide can lower potassium levels in the body."
-  },
-  {
-   "id": "c79",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "Also called: Water tablet"
-  },
-  {
-   "id": "c80",
-   "classification": "supported",
-   "evidence": "NG136 recommendations 1.4.38-1.4.39",
-   "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
-   "action": "kept",
-   "newSentence": "Type: Thiazide-like diuretic"
-  },
-  {
-   "id": "c81",
-   "classification": "supported",
-   "evidence": "NHS medicine page summary",
-   "url": "https://www.nhs.uk/medicines/indapamide/",
-   "action": "kept",
-   "newSentence": "Main use: High blood pressure"
-  },
-  {
-   "id": "c82",
-   "classification": "supported",
-   "evidence": "NHS medicine page summary",
-   "url": "https://www.nhs.uk/medicines/indapamide/",
-   "action": "kept",
-   "newSentence": "Availability: Prescription only"
-  },
-  {
-   "id": "c83",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c84",
-   "classification": "supported",
-   "evidence": "NHS pregnancy and breastfeeding page",
-   "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
-   "action": "kept",
-   "newSentence": "Pregnancy: Not usually recommended, according to the NHS"
-  },
-  {
-   "id": "c85",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "Thiazide and thiazide-like diuretics are water tablets that make the kidneys pass more salt and water into the urine."
-  },
-  {
-   "id": "c86",
-   "classification": "supported",
-   "evidence": "NG136 recommendations 1.4.38-1.4.39",
-   "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
-   "action": "kept",
-   "newSentence": "Bendroflumethiazide is a thiazide, and indapamide is thiazide-like."
-  },
-  {
-   "id": "c87",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "These medicines block a transporter in the distal convoluted tubule, a part of the kidney’s filtering tubes."
-  },
-  {
-   "id": "c88",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "The transporter normally takes sodium and chloride back into the body."
-  },
-  {
-   "id": "c89",
-   "classification": "unsupported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "edited",
-   "newSentence": "A StatPearls review links the class with low levels of sodium and potassium in the blood."
-  },
-  {
-   "id": "c90",
-   "classification": "unsupported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "edited",
-   "newSentence": "The same review links the class with raised uric acid, which can lead to gout, and with raised blood sugar."
-  },
-  {
-   "id": "c91",
-   "classification": "supported",
-   "evidence": "NG136 recommendations 1.4.38-1.4.39",
-   "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
-   "action": "kept",
-   "newSentence": "NICE guidance on high blood pressure prefers a thiazide-like diuretic such as indapamide when a diuretic is started or changed."
-  },
-  {
-   "id": "c92",
-   "classification": "supported",
-   "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
-   "action": "kept",
-   "newSentence": "With less sodium and chloride taken back, more salt and water leave the body in the urine."
-  },
-  {
-   "id": "c93",
-   "classification": "unsupported",
-   "evidence": "not found in retrieved text",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c94",
-   "classification": "supported",
-   "evidence": "NG136 recommendations 1.4.38-1.4.39",
-   "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
-   "action": "kept",
-   "newSentence": "People already stable and well controlled on bendroflumethiazide are advised by NICE to continue it."
-  }
- ],
- "notes": "Second pass from search summaries; page text not fetched. Sentences whose support was not re-retrieved within budget were cut. Common side effects list removed: no retrieved text named common effects (restore after checking the NHS side effects page). Heart failure and oedema uses cut. Route for non-allergic serious effects added from NHS side effects page. Also edits the thiazide-diuretics class."
+  "id": "indapamide",
+  "searchesUsed": 15,
+  "counts": {
+    "supported": 77,
+    "textbook": 0,
+    "unsupported": 38,
+    "wrong": 0,
+    "unsafe": 0,
+    "unchecked": 0
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/indapamide/",
+      "action": "kept",
+      "newSentence": "Indapamide is a prescription water tablet used mainly for high blood pressure."
+    },
+    {
+      "id": "c02",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c03",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says a severe allergic reaction to it needs a 999 call."
+    },
+    {
+      "id": "c04",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/indapamide/",
+      "action": "kept",
+      "newSentence": "High blood pressure"
+    },
+    {
+      "id": "c05",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c06",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c07",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "Indapamide is a diuretic, often called a water tablet."
+    },
+    {
+      "id": "c08",
+      "classification": "unsupported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "edited",
+      "newSentence": "It causes the kidneys to pass more salt and water out of the body in the urine."
+    },
+    {
+      "id": "c09",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c10",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c11",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c12",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c13",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Severe allergic reaction, such as sudden swelling of the lips, mouth, throat or tongue: the NHS says to call 999"
+    },
+    {
+      "id": "c14",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "edited",
+      "newSentence": "Irregular heartbeat, a rare serious side effect: the NHS says to tell a doctor or call 111 straight away"
+    },
+    {
+      "id": "c15",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "edited",
+      "newSentence": "Sudden severe stomach pain, which could be a sign of pancreatitis (an inflamed pancreas): the NHS says to tell a doctor or call 111 straight away"
+    },
+    {
+      "id": "c16",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "edited",
+      "newSentence": "Yellow skin or eyes, or dark pee, which could be signs of liver disease: the NHS says to tell a doctor or call 111 straight away"
+    },
+    {
+      "id": "n01",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "added",
+      "newSentence": "Tiredness, constipation or muscle cramps, which can be signs of low potassium: the NHS says to tell a doctor or call 111 straight away"
+    },
+    {
+      "id": "c17",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS lists pregnancy, trying to get pregnant and breastfeeding among the things to tell a doctor about before taking it."
+    },
+    {
+      "id": "c18",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
+      "action": "kept",
+      "newSentence": "Liver or kidney disease, gout, diabetes and lupus are also on the NHS list."
+    },
+    {
+      "id": "c19",
+      "classification": "unsupported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
+      "action": "edited",
+      "newSentence": "So are low potassium or sodium, high calcium, heart rhythm problems and Addison’s disease."
+    },
+    {
+      "id": "c20",
+      "classification": "supported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "kept",
+      "newSentence": "A UK patient leaflet advises against taking it with lithium, because lithium levels in the blood can rise."
+    },
+    {
+      "id": "c21",
+      "classification": "unsupported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "edited",
+      "newSentence": "UK patient leaflets say anti-inflammatory painkillers such as ibuprofen need special care with it."
+    },
+    {
+      "id": "c22",
+      "classification": "unsupported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "edited",
+      "newSentence": "The leaflets also list digitalis-type heart medicines, such as digoxin, as needing special care."
+    },
+    {
+      "id": "c23",
+      "classification": "unsupported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "edited",
+      "newSentence": "During vomiting or diarrhoea, the NHS says a doctor may recommend stopping it until the person is better."
+    },
+    {
+      "id": "c24",
+      "classification": "unsupported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "edited",
+      "newSentence": "The NHS says regular blood tests may be needed to check the medicine is not affecting potassium levels."
+    },
+    {
+      "id": "c25",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c26",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/indapamide/",
+      "action": "kept",
+      "newSentence": "Indapamide is a medicine mainly used to treat high blood pressure."
+    },
+    {
+      "id": "c27",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c28",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/indapamide/",
+      "action": "kept",
+      "newSentence": "It is only available on prescription."
+    },
+    {
+      "id": "c29",
+      "classification": "unsupported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "edited",
+      "newSentence": "Treatment for high blood pressure is often long term."
+    },
+    {
+      "id": "c30",
+      "classification": "supported",
+      "evidence": "NG136 recommendations 1.4.38-1.4.39",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "action": "kept",
+      "newSentence": "NICE guidance on high blood pressure says that when a diuretic is started or changed, a thiazide-like one such as indapamide is preferred."
+    },
+    {
+      "id": "c31",
+      "classification": "supported",
+      "evidence": "NG136 recommendations 1.4.38-1.4.39",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "action": "kept",
+      "newSentence": "The preference is over conventional thiazides such as bendroflumethiazide."
+    },
+    {
+      "id": "c32",
+      "classification": "supported",
+      "evidence": "NG136 recommendations 1.4.38-1.4.39",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "action": "kept",
+      "newSentence": "People already stable and well controlled on bendroflumethiazide are advised to carry on with it."
+    },
+    {
+      "id": "c33",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "Indapamide is a diuretic, which means it increases the amount of salt and water leaving the body in urine."
+    },
+    {
+      "id": "c34",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "A StatPearls review says thiazide-like medicines block a salt transporter in the distal convoluted tubule of the kidney."
+    },
+    {
+      "id": "c35",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c36",
+      "classification": "supported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "kept",
+      "newSentence": "It comes as standard and slow-release tablets."
+    },
+    {
+      "id": "c37",
+      "classification": "supported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says it is usually taken in the morning, because a late dose can mean getting up at night to pee."
+    },
+    {
+      "id": "c38",
+      "classification": "supported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "kept",
+      "newSentence": "It can be taken with or without food, and slow-release tablets are not crushed or chewed."
+    },
+    {
+      "id": "c39",
+      "classification": "supported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says a missed tablet is never made up by doubling the next one."
+    },
+    {
+      "id": "c40",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c41",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c42",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c43",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Serious side effects are rare."
+    },
+    {
+      "id": "c44",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "They include a severe allergic reaction, for which the NHS says to call 999."
+    },
+    {
+      "id": "c45",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "edited",
+      "newSentence": "The NHS also lists an irregular heartbeat, pancreatitis and liver problems, and says to tell a doctor or call 111 straight away for these."
+    },
+    {
+      "id": "c46",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Sudden severe stomach pain can be a sign of pancreatitis."
+    },
+    {
+      "id": "c47",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Yellow eyes or skin, dark pee, pale poo, tiredness or loss of appetite can be signs of liver disease."
+    },
+    {
+      "id": "c48",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "edited",
+      "newSentence": "A mild rash is a reason to speak to a doctor, as treatment may need to be changed."
+    },
+    {
+      "id": "c49",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
+      "action": "kept",
+      "newSentence": "Most adults can take indapamide, but it is not suitable for everyone."
+    },
+    {
+      "id": "c50",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS asks people to tell a doctor about liver or kidney disease, gout, diabetes, lupus or heart rhythm problems."
+    },
+    {
+      "id": "c51",
+      "classification": "unsupported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
+      "action": "edited",
+      "newSentence": "It also lists low potassium or sodium, high calcium and Addison’s disease."
+    },
+    {
+      "id": "c52",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/who-can-and-cannot-take-indapamide/",
+      "action": "kept",
+      "newSentence": "A previous allergic reaction to indapamide or another medicine matters too."
+    },
+    {
+      "id": "c53",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says indapamide is not usually taken in pregnancy, and other medicines may be more suitable."
+    },
+    {
+      "id": "c54",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "It is not usually recommended during breastfeeding, partly because it can reduce the amount of milk."
+    },
+    {
+      "id": "c55",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says there is no evidence that it affects fertility."
+    },
+    {
+      "id": "c56",
+      "classification": "supported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "kept",
+      "newSentence": "Because it can lower sodium levels, the NHS says very strict low-salt diets are not recommended."
+    },
+    {
+      "id": "c57",
+      "classification": "supported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "kept",
+      "newSentence": "Some medicines do not mix well with indapamide."
+    },
+    {
+      "id": "c58",
+      "classification": "supported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "kept",
+      "newSentence": "A UK patient leaflet advises against combining it with lithium, as lithium levels can rise."
+    },
+    {
+      "id": "c59",
+      "classification": "unsupported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "edited",
+      "newSentence": "The leaflets also flag anti-inflammatory painkillers such as ibuprofen as needing special care."
+    },
+    {
+      "id": "c60",
+      "classification": "unsupported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "edited",
+      "newSentence": "Digitalis-type heart medicines, such as digoxin, are listed in the same way."
+    },
+    {
+      "id": "c61",
+      "classification": "supported",
+      "evidence": "emc leaflets: lithium, NSAIDs, digitalis, oral corticosteroids",
+      "url": "https://www.medicines.org.uk/emc/product/4188/pil",
+      "action": "kept",
+      "newSentence": "Steroid tablets are also named as interacting medicines."
+    },
+    {
+      "id": "c62",
+      "classification": "unsupported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "edited",
+      "newSentence": "Drinking alcohol with indapamide can lower blood pressure or cause dehydration, leading to dizziness or light-headedness."
+    },
+    {
+      "id": "c63",
+      "classification": "unsupported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "edited",
+      "newSentence": "During vomiting or diarrhoea, the NHS says a doctor may recommend stopping it for a short time."
+    },
+    {
+      "id": "c64",
+      "classification": "unsupported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "edited",
+      "newSentence": "Regular blood tests may be needed to check potassium levels."
+    },
+    {
+      "id": "c65",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "Yes."
+    },
+    {
+      "id": "c66",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "It is a diuretic, which makes the kidneys remove extra salt and water into the urine."
+    },
+    {
+      "id": "c67",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "This is why it is often called a water tablet."
+    },
+    {
+      "id": "c68",
+      "classification": "unsupported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/indapamide/",
+      "action": "edited",
+      "newSentence": "The NHS describes it as a medicine to treat high blood pressure."
+    },
+    {
+      "id": "c69",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says it is not usually taken in pregnancy."
+    },
+    {
+      "id": "c70",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "Anyone trying to get pregnant, or already pregnant, is advised to talk to a doctor about other medicines."
+    },
+    {
+      "id": "c71",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "Other treatments may be more suitable."
+    },
+    {
+      "id": "c72",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "It is also not usually recommended while breastfeeding, because it can reduce milk supply."
+    },
+    {
+      "id": "c73",
+      "classification": "unsupported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "edited",
+      "newSentence": "Vomiting or diarrhoea can lead to dehydration while taking indapamide."
+    },
+    {
+      "id": "c74",
+      "classification": "supported",
+      "evidence": "NHS how and when to take page",
+      "url": "https://www.nhs.uk/medicines/indapamide/how-and-when-to-take-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says a doctor may advise stopping it for a short time until the person is better."
+    },
+    {
+      "id": "c75",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c76",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c77",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c78",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "edited",
+      "newSentence": "These checks matter because indapamide can lower potassium levels in the body."
+    },
+    {
+      "id": "c79",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "Also called: Water tablet"
+    },
+    {
+      "id": "c80",
+      "classification": "supported",
+      "evidence": "NG136 recommendations 1.4.38-1.4.39",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "action": "kept",
+      "newSentence": "Type: Thiazide-like diuretic"
+    },
+    {
+      "id": "c81",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/indapamide/",
+      "action": "kept",
+      "newSentence": "Main use: High blood pressure"
+    },
+    {
+      "id": "c82",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/indapamide/",
+      "action": "kept",
+      "newSentence": "Availability: Prescription only"
+    },
+    {
+      "id": "c83",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c84",
+      "classification": "supported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/indapamide/pregnancy-breastfeeding-and-fertility-while-taking-indapamide/",
+      "action": "kept",
+      "newSentence": "Pregnancy: Not usually recommended, according to the NHS"
+    },
+    {
+      "id": "c85",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "Thiazide and thiazide-like diuretics are water tablets that make the kidneys pass more salt and water into the urine."
+    },
+    {
+      "id": "c86",
+      "classification": "supported",
+      "evidence": "NG136 recommendations 1.4.38-1.4.39",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "action": "kept",
+      "newSentence": "Bendroflumethiazide is a thiazide, and indapamide is thiazide-like."
+    },
+    {
+      "id": "c87",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "These medicines block a transporter in the distal convoluted tubule, a part of the kidney’s filtering tubes."
+    },
+    {
+      "id": "c88",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "The transporter normally takes sodium and chloride back into the body."
+    },
+    {
+      "id": "c89",
+      "classification": "unsupported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "edited",
+      "newSentence": "A StatPearls review links the class with low levels of sodium and potassium in the blood."
+    },
+    {
+      "id": "c90",
+      "classification": "unsupported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "edited",
+      "newSentence": "The same review links the class with raised uric acid, which can lead to gout, and with raised blood sugar."
+    },
+    {
+      "id": "c91",
+      "classification": "supported",
+      "evidence": "NG136 recommendations 1.4.38-1.4.39",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "action": "kept",
+      "newSentence": "NICE guidance on high blood pressure prefers a thiazide-like diuretic such as indapamide when a diuretic is started or changed."
+    },
+    {
+      "id": "c92",
+      "classification": "supported",
+      "evidence": "StatPearls thiazide diuretics: NCC block in DCT; adverse effects",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/",
+      "action": "kept",
+      "newSentence": "With less sodium and chloride taken back, more salt and water leave the body in the urine."
+    },
+    {
+      "id": "c93",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c94",
+      "classification": "supported",
+      "evidence": "NG136 recommendations 1.4.38-1.4.39",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "action": "kept",
+      "newSentence": "People already stable and well controlled on bendroflumethiazide are advised by NICE to continue it."
+    },
+    {
+      "id": "e01",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/about-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says it is also sometimes used for heart failure and for a build-up of fluid in the body, called oedema."
+    },
+    {
+      "id": "e02",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/about-indapamide/",
+      "action": "kept",
+      "newSentence": "It also sometimes comes combined with perindopril for blood pressure."
+    },
+    {
+      "id": "e03",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says a skin rash is the most common side effect."
+    },
+    {
+      "id": "e04",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Other common side effects include headaches, feeling sick and dizziness from low blood pressure."
+    },
+    {
+      "id": "e05",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "People may pee more often when they first start it, but this should settle after a few weeks."
+    },
+    {
+      "id": "e06",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says indapamide starts to work within hours."
+    },
+    {
+      "id": "e07",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "Blood pressure may take a couple of weeks to respond, and several months to reach the full effect."
+    },
+    {
+      "id": "e08",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "Unlike most diuretics, it causes only a small increase in pee."
+    },
+    {
+      "id": "e09",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "Its main effect on blood pressure comes from widening the blood vessels."
+    },
+    {
+      "id": "e10",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says it can be taken long term."
+    },
+    {
+      "id": "e11",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "Blood pressure checks, with blood and urine tests of salt levels and kidney function, are used to monitor it."
+    },
+    {
+      "id": "e12",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says any weight lost is fluid, not fat."
+    },
+    {
+      "id": "e13",
+      "classification": "unsupported",
+      "evidence": "Not found (as worded) in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "edited",
+      "newSentence": "Taking water tablets to try to lose weight might increase the chance of kidney damage."
+    },
+    {
+      "id": "e14",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "Indapamide does not affect contraception, but vomiting may make the pill less effective."
+    },
+    {
+      "id": "e15",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/common-questions-about-indapamide/",
+      "action": "kept",
+      "newSentence": "The NHS says anyone who feels dizzy is advised not to drive or cycle until they feel better."
+    },
+    {
+      "id": "e16",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Skin rash"
+    },
+    {
+      "id": "e17",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Headaches"
+    },
+    {
+      "id": "e18",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Feeling sick"
+    },
+    {
+      "id": "e19",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/side-effects-of-indapamide/",
+      "action": "kept",
+      "newSentence": "Dizziness from low blood pressure"
+    },
+    {
+      "id": "e20",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/about-indapamide/",
+      "action": "kept",
+      "newSentence": "Heart failure"
+    },
+    {
+      "id": "e21",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/indapamide/about-indapamide/",
+      "action": "kept",
+      "newSentence": "Fluid build-up in the body (oedema)"
+    }
+  ],
+  "notes": "Second pass from search summaries; page text not fetched. Sentences whose support was not re-retrieved within budget were cut. Common side effects list removed: no retrieved text named common effects (restore after checking the NHS side effects page). Heart failure and oedema uses cut. Route for non-allergic serious effects added from NHS side effects page. Also edits the thiazide-diuretics class. Top-up pass (e-claims): 10 searches shared across the four BP items, logged under indapamide."
 }

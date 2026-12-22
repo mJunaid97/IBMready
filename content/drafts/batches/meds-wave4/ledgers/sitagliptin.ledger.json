@@ -8,7 +8,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/",
    "https://www.gatesheadhealth.nhs.uk/resources/dpp-4-inhibitors/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "summary",
@@ -17,16 +17,16 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "usedFor[0]",
-  "sentence": "Type 2 diabetes, for people whose blood sugar is still high despite a sensible diet and regular exercise",
+  "sentence": "Treating type 2 diabetes",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Treatment of type 2 diabetes retrieved; diet-and-exercise qualifier not."
  },
  {
   "where": "howItWorks",
@@ -35,7 +35,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "howItWorks",
@@ -44,7 +44,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "howItWorks",
@@ -53,7 +53,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "onset",
@@ -63,7 +63,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "sideEffects.common[0]",
@@ -72,7 +72,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "sideEffects.common[1]",
@@ -82,26 +82,17 @@
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "sideEffects.serious[0]",
-  "sentence": "Severe pain in the stomach or back that does not go away can be a sign of pancreatitis.",
-  "basis": "excerpt",
+  "sentence": "Severe pain in the stomach or back that does not go away can be a sign of pancreatitis, and the NHS says to call 999.",
+  "basis": "textbook",
   "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
+   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
+   "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
- },
- {
-  "where": "sideEffects.serious[0]",
-  "sentence": "The NHS's main sitagliptin page says to call 999 if pancreatitis is suspected; its side-effects page says to call a doctor or 111 straight away.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/",
-   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
-  ],
-  "note": "Two NHS pages differ; both recorded."
+  "note": "NHS: call 999 for pancreatitis; SmPC: persistent severe abdominal pain. Back pain is textbook."
  },
  {
   "where": "sideEffects.serious[1]",
@@ -111,34 +102,35 @@
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "sideEffects.serious[2]",
-  "sentence": "An itchy or painful rash, mouth ulcers or blisters with trouble breathing can be a sign of Stevens-Johnson syndrome, and the NHS says to call 999.",
+  "sentence": "A severe rash with blistering or peeling skin, or sores in the mouth, can be a sign of Stevens-Johnson syndrome, and the NHS says to call 999.",
   "basis": "excerpt",
   "urls": [
+   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "NHS: call 999 for SJS. \"With trouble breathing\" could delay the call; removed."
  },
  {
   "where": "sideEffects.serious[3]",
-  "sentence": "Blistering of the skin may be a sign of bullous pemphigoid, a rare reaction; the UK patient leaflet says a doctor may ask for the medicine to be stopped.",
+  "sentence": "Blistering of the skin can be a sign of bullous pemphigoid, which has been reported with this group of medicines; UK product information says sitagliptin is stopped if it is suspected.",
   "basis": "excerpt",
   "urls": [
-   "https://www.medicines.org.uk/emc/product/14097/pil"
+   "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "SmPC: post-marketing reports; discontinue if suspected."
  },
  {
   "where": "sideEffects.serious[4]",
-  "sentence": "The NHS says to call 111 for other serious side effects.",
+  "sentence": "Yellowing of the skin or the whites of the eyes can signal liver problems, and the NHS says to contact a doctor or call 111.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/"
+   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Side-effects page: yellow skin or eyes, contact doctor or call 111."
  },
  {
   "where": "cautions[0]",
@@ -148,7 +140,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "cautions[1]",
@@ -157,7 +149,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "cautions[2]",
@@ -166,7 +158,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "cautions[3]",
@@ -175,7 +167,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/pregnancy-breastfeeding-and-fertility-while-taking-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "cautions[4]",
@@ -185,16 +177,17 @@
    "https://www.nhs.uk/medicines/sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/pregnancy-breastfeeding-and-fertility-while-taking-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "cautions[5]",
-  "sentence": "Taken with insulin or gliclazide, the risk of low blood sugar rises, and a doctor may lower the amounts of those medicines.",
+  "sentence": "Taken with insulin or gliclazide, the risk of low blood sugar rises.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
+   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
+   "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Dose-lowering clause not retrieved."
  },
  {
   "where": "cautions[6]",
@@ -204,7 +197,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "monitoring",
@@ -213,7 +206,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/100696/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[0]",
@@ -223,16 +216,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
- },
- {
-  "where": "article.sections[0]",
-  "sentence": "The NHS says it is prescribed for people who still have high blood sugar, even though they eat a sensible diet and exercise regularly.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
-  ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[0]",
@@ -241,16 +225,16 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[0]",
   "sentence": "UK product information also lists an oral solution.",
   "basis": "excerpt",
   "urls": [
-   "https://www.medicines.org.uk/emc/product/100696/smpc"
+   "https://www.medicines.org.uk/emc/product/14243/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "SmPC for sitagliptin oral solution returned."
  },
  {
   "where": "article.sections[0]",
@@ -259,16 +243,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
- },
- {
-  "where": "article.sections[0]",
-  "sentence": "A combined tablet of sitagliptin and metformin, another diabetes medicine, is sold as Janumet.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
-  ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[0]",
@@ -277,7 +252,7 @@
   "urls": [
    "https://www.gatesheadhealth.nhs.uk/resources/dpp-4-inhibitors/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -286,7 +261,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -295,7 +270,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -304,7 +279,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -313,7 +288,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -322,7 +297,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -332,7 +307,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -342,7 +317,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/how-and-when-to-take-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -351,7 +326,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[1]",
@@ -360,7 +335,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[2]",
@@ -369,7 +344,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[2]",
@@ -379,7 +354,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[2]",
@@ -388,26 +363,27 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[2]",
-  "sentence": "Severe stomach pain, or pain in the stomach or back that does not go away, can mean pancreatitis, which is inflammation of the pancreas.",
-  "basis": "excerpt",
+  "sentence": "Severe pain in the stomach or back that does not go away can mean pancreatitis, which is inflammation of the pancreas.",
+  "basis": "textbook",
   "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
+   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
+   "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Back pain textbook."
  },
  {
   "where": "article.sections[2]",
-  "sentence": "The NHS's main sitagliptin page says to call 999 if pancreatitis is suspected, while its side-effects page says to call a doctor or 111 straight away.",
+  "sentence": "The NHS says to call 999 if pancreatitis is suspected.",
   "basis": "excerpt",
   "urls": [
-   "https://www.nhs.uk/medicines/sitagliptin/",
-   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
+   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
+   "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "More urgent NHS route only."
  },
  {
   "where": "article.sections[2]",
@@ -416,7 +392,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[2]",
@@ -425,16 +401,16 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[2]",
-  "sentence": "A rash that is swollen, raised, itchy, blistered or peeling can signal a serious allergic reaction that needs immediate medical help, by 999 if breathing or swelling is involved.",
+  "sentence": "A rash that is swollen, raised, itchy, blistered or peeling can also be a sign of a serious allergic reaction, which needs a 999 call.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Old wording limited 999 to breathing or swelling: a softening."
  },
  {
   "where": "article.sections[3]",
@@ -443,7 +419,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[3]",
@@ -452,7 +428,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[3]",
@@ -461,7 +437,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[3]",
@@ -470,7 +446,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/pregnancy-breastfeeding-and-fertility-while-taking-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[3]",
@@ -479,7 +455,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/pregnancy-breastfeeding-and-fertility-while-taking-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[3]",
@@ -489,7 +465,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/pregnancy-breastfeeding-and-fertility-while-taking-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.sections[3]",
@@ -498,7 +474,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/pregnancy-breastfeeding-and-fertility-while-taking-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[0]",
@@ -507,7 +483,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[0]",
@@ -517,7 +493,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[0]",
@@ -526,7 +502,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[1]",
@@ -535,7 +511,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[1]",
@@ -544,7 +520,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[2]",
@@ -554,7 +530,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/how-and-when-to-take-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[2]",
@@ -564,7 +540,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/how-and-when-to-take-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[2]",
@@ -574,7 +550,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/how-and-when-to-take-sitagliptin/",
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[3]",
@@ -583,7 +559,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/100696/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[3]",
@@ -592,7 +568,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/100696/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.faqs[3]",
@@ -601,7 +577,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.keyFacts[0]",
@@ -610,7 +586,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.keyFacts[1]",
@@ -620,7 +596,7 @@
    "https://www.gatesheadhealth.nhs.uk/resources/dpp-4-inhibitors/",
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.keyFacts[2]",
@@ -629,7 +605,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.keyFacts[3]",
@@ -639,7 +615,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/",
    "https://www.medicines.org.uk/emc/product/100696/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.keyFacts[4]",
@@ -648,7 +624,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/about-sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "article.keyFacts[5]",
@@ -657,7 +633,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.summary",
@@ -667,7 +643,7 @@
    "https://www.nhs.uk/medicines/linagliptin/common-questions-about-linagliptin/",
    "https://www.gatesheadhealth.nhs.uk/resources/dpp-4-inhibitors/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.mechanism",
@@ -676,7 +652,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.mechanism",
@@ -685,7 +661,7 @@
   "urls": [
    "https://www.medicines.org.uk/emc/product/14248/smpc"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.mechanism",
@@ -694,7 +670,7 @@
   "urls": [
    "https://www.nhs.uk/medicines/linagliptin/common-questions-about-linagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.mechanism",
@@ -703,17 +679,17 @@
   "urls": [
    "https://www.gatesheadhealth.nhs.uk/resources/dpp-4-inhibitors/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.cautions[0]",
-  "sentence": "Pancreatitis is a recognised serious side effect, and the NHS pages for individual gliptins say to call 999 or 111.",
+  "sentence": "Pancreatitis is a recognised serious side effect, and the NHS says to call 999 if it is suspected.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
    "https://www.nhs.uk/medicines/linagliptin/side-effects-of-linagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Both NHS side-effects pages: 999."
  },
  {
   "where": "drug-classes.cautions[1]",
@@ -723,7 +699,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/",
    "https://www.nhs.uk/medicines/linagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.cautions[2]",
@@ -733,7 +709,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/pregnancy-breastfeeding-and-fertility-while-taking-sitagliptin/",
    "https://www.nhs.uk/medicines/linagliptin/pregnancy-breastfeeding-and-fertility-while-taking-linagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.classEffects[0]",
@@ -743,7 +719,7 @@
    "https://www.nhs.uk/medicines/sitagliptin/common-questions-about-sitagliptin/",
    "https://www.nhs.uk/medicines/linagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
  },
  {
   "where": "drug-classes.classEffects[1]",
@@ -753,6 +729,15 @@
    "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
    "https://www.nhs.uk/medicines/linagliptin/side-effects-of-linagliptin/"
   ],
-  "note": "Stated in the retrieved search text for the cited page(s)."
+  "note": "Second pass: supported by re-retrieved search text."
+ },
+ {
+  "where": "article.sections[2]",
+  "sentence": "Yellow skin or eyes can signal liver problems, and the NHS says to contact a doctor or call 111.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/"
+  ],
+  "note": "Second pass: side-effects page."
  }
 ]

@@ -1,0 +1,779 @@
+{
+ "id": "carbimazole",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 42,
+  "textbook": 3,
+  "unsupported": 30,
+  "wrong": 1,
+  "unsafe": 6,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "where": "summary",
+   "sentence": "Carbimazole is a prescription tablet for an overactive thyroid.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c02",
+   "where": "summary",
+   "sentence": "The NHS says to stop it and contact a doctor or call 111 for fever, sore throat or mouth ulcers, which can mean a dangerously low white blood cell count.",
+   "classification": "unsupported",
+   "evidence": "NHS wording is \"now\"; first pass was weaker.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "The NHS says to stop it and call a doctor or 111 now for a high temperature, sore throat or mouth ulcers, which can mean a dangerously low white blood cell count."
+  },
+  {
+   "id": "c03",
+   "where": "summary",
+   "sentence": "It can cause pancreatitis and can harm an unborn baby, so effective contraception is advised.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "kept"
+  },
+  {
+   "id": "c04",
+   "where": "usedFor[0]",
+   "sentence": "Overactive thyroid (hyperthyroidism), to control the thyroid gland's overactivity",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c05",
+   "where": "howItWorks",
+   "sentence": "The body changes carbimazole into an active substance called methimazole.",
+   "classification": "textbook",
+   "evidence": "Standard pharmacology; not re-retrieved.",
+   "url": "https://www.medicines.org.uk/emc/product/14324/smpc",
+   "action": "edited",
+   "newSentence": "Carbimazole is an antithyroid medicine that reduces how much hormone an overactive thyroid makes."
+  },
+  {
+   "id": "c06",
+   "where": "howItWorks",
+   "sentence": "This stops the thyroid processing iodine in the usual way, so it makes less thyroid hormone.",
+   "classification": "unsupported",
+   "evidence": "Merged into previous sentence.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c07",
+   "where": "onset",
+   "sentence": "The NHS says people may start to feel better within a few weeks, but it can take a couple of months to work fully.",
+   "classification": "unsupported",
+   "evidence": "Onset not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c08",
+   "where": "sideEffects.common[0]",
+   "sentence": "The NHS says side effects usually happen in the first few weeks of treatment and tend not to last long.",
+   "classification": "wrong",
+   "evidence": "Retrieved \"first 8 weeks\" refers to the white cell warning signs; \"tend not to last long\" not retrieved.",
+   "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/Advice_and_Guidance-GP_referrals/Documents/Carbimazole_or_Propylthiouracil.pdf",
+   "action": "edited",
+   "newSentence": "Less serious side effects listed in NHS trust leaflets include nausea, headache, aching joints, skin rashes and itching."
+  },
+  {
+   "id": "c09",
+   "where": "sideEffects.serious[0]",
+   "sentence": "A high temperature, sore throat, mouth ulcers, severe tiredness or flu-like symptoms can be signs of a low white blood cell count (agranulocytosis).",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c10",
+   "where": "sideEffects.serious[0]",
+   "sentence": "The NHS says to stop carbimazole and contact a doctor or call 111; UK patient leaflets say to see a doctor straight away.",
+   "classification": "unsafe",
+   "evidence": "NHS: call doctor or 111 now; blood count immediately.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "The NHS says to stop carbimazole and call a doctor or 111 now, so that an urgent blood test can be done."
+  },
+  {
+   "id": "c11",
+   "where": "sideEffects.serious[1]",
+   "sentence": "Bruising or bleeding more easily than usual, or feeling generally unwell, are also reasons to stop it and contact a doctor or call 111.",
+   "classification": "supported",
+   "evidence": "SPS: stop immediately and seek advice.",
+   "url": "https://sps.nhs.uk/monitorings/carbimazole-monitoring/",
+   "action": "edited",
+   "newSentence": "Bruising or bleeding more easily than usual, or feeling generally unwell, are also reasons to stop it and contact a doctor or 111 straight away."
+  },
+  {
+   "id": "c12",
+   "where": "sideEffects.serious[2]",
+   "sentence": "Sudden, severe stomach pain can be acute pancreatitis, and the NHS says to call a doctor or 111 straight away.",
+   "classification": "textbook",
+   "evidence": "MHRA confirms pancreatitis; route not re-retrieved.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "edited",
+   "newSentence": "Sudden, severe stomach pain can be acute pancreatitis, which needs a doctor or NHS 111 straight away."
+  },
+  {
+   "id": "c13",
+   "where": "sideEffects.serious[3]",
+   "sentence": "Yellow skin or yellowing of the whites of the eyes can mean liver problems, and the NHS says to call a doctor or 111 straight away.",
+   "classification": "textbook",
+   "evidence": "Route not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "edited",
+   "newSentence": "Yellow skin or yellowing of the whites of the eyes can mean a liver problem, which needs a doctor or NHS 111 straight away."
+  },
+  {
+   "id": "c14",
+   "where": "sideEffects.serious[4]",
+   "sentence": "Swelling of the lips, mouth, throat or tongue, or difficulty breathing, needs a 999 call, and the NHS says not to drive to A&E.",
+   "classification": "unsupported",
+   "evidence": "Drive-to-A&E clause not retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "Swelling of the lips, mouth, throat or tongue, or difficulty breathing, needs a 999 call."
+  },
+  {
+   "id": "c15",
+   "where": "cautions[0]",
+   "sentence": "The NHS says it is not suitable for people who have had an allergic reaction to carbimazole or propylthiouracil, another antithyroid medicine.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c16",
+   "where": "cautions[1]",
+   "sentence": "It is not suitable for people who have had severe pancreatitis after taking it before.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c17",
+   "where": "cautions[2]",
+   "sentence": "The MHRA says that if acute pancreatitis occurs, carbimazole is stopped immediately and permanently.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "kept"
+  },
+  {
+   "id": "c18",
+   "where": "cautions[2]",
+   "sentence": "Taking it again must be avoided, because pancreatitis can return sooner and be life-threatening.",
+   "classification": "unsupported",
+   "evidence": "\"Life-threatening\" not retrieved.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "edited",
+   "newSentence": "Taking it again is avoided, because pancreatitis can come back, and sooner."
+  },
+  {
+   "id": "c19",
+   "where": "cautions[2]",
+   "sentence": "The NHS says sudden, severe stomach pain means calling a doctor or 111 straight away.",
+   "classification": "unsupported",
+   "evidence": "Duplicate; NHS attribution not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c20",
+   "where": "cautions[3]",
+   "sentence": "The MHRA says carbimazole increases the risk of birth defects, especially in the first three months of pregnancy and at high amounts.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "kept"
+  },
+  {
+   "id": "c21",
+   "where": "cautions[3]",
+   "sentence": "It advises effective contraception during treatment for anyone who could become pregnant.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "kept"
+  },
+  {
+   "id": "c22",
+   "where": "cautions[4]",
+   "sentence": "The NHS says to tell a doctor first about liver problems, a blood disorder, a goitre (swollen thyroid), radioactive iodine treatment or being unable to have regular blood tests.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c23",
+   "where": "monitoring",
+   "sentence": "Blood tests are part of treatment, and the NHS lists being unable to have them as a reason to speak to a doctor first.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c24",
+   "where": "monitoring",
+   "sentence": "A sore throat or fever calls for an urgent check of the blood count, so the NHS advises contacting a doctor or 111.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "A sore throat or fever calls for an urgent check of the blood count, after stopping the medicine and calling a doctor or 111 now."
+  },
+  {
+   "id": "c25",
+   "where": "article.sections[0]",
+   "sentence": "Carbimazole treats an overactive thyroid, also called hyperthyroidism.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c26",
+   "where": "article.sections[0]",
+   "sentence": "It controls the overactivity of the thyroid gland, which makes thyroid hormones.",
+   "classification": "unsupported",
+   "evidence": "Not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c27",
+   "where": "article.sections[0]",
+   "sentence": "The body converts it into methimazole, which blocks the way the thyroid handles iodine, so less hormone is made.",
+   "classification": "unsupported",
+   "evidence": "Duplicate textbook mechanism.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c28",
+   "where": "article.sections[0]",
+   "sentence": "The NHS says people may start to feel better within a few weeks, but it can take a couple of months to work fully.",
+   "classification": "unsupported",
+   "evidence": "Onset not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c29",
+   "where": "article.sections[0]",
+   "sentence": "Treatment is usually long term.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c30",
+   "where": "article.sections[0]",
+   "sentence": "The NHS says most adults, children and babies can take it, though not everyone.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c31",
+   "where": "article.sections[0]",
+   "sentence": "Another antithyroid medicine, propylthiouracil, may be used instead in some situations, such as early pregnancy.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "edited",
+   "newSentence": "Another antithyroid medicine, propylthiouracil, is usually used instead in pregnancy."
+  },
+  {
+   "id": "c32",
+   "where": "article.sections[1]",
+   "sentence": "Carbimazole can lower the number of white blood cells, which fight infection.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/common-questions-about-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c33",
+   "where": "article.sections[1]",
+   "sentence": "The NHS says this is uncommon, but it makes infection more likely.",
+   "classification": "unsupported",
+   "evidence": "\"Uncommon\" not retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "This makes infection more likely."
+  },
+  {
+   "id": "c34",
+   "where": "article.sections[1]",
+   "sentence": "Patient leaflets warn that it can become life-threatening if not caught early.",
+   "classification": "supported",
+   "evidence": "SmPC: fatalities reported.",
+   "url": "https://www.medicines.org.uk/emc/product/14324/smpc",
+   "action": "edited",
+   "newSentence": "UK product information records that some cases have been fatal."
+  },
+  {
+   "id": "c35",
+   "where": "article.sections[1]",
+   "sentence": "A high temperature, sore throat, mouth ulcers, severe tiredness, flu-like symptoms, easy bruising or bleeding, or feeling generally unwell are warning signs.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c36",
+   "where": "article.sections[1]",
+   "sentence": "The NHS says to stop carbimazole and contact a doctor or call 111.",
+   "classification": "unsafe",
+   "evidence": "NHS: now.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "The NHS says to stop carbimazole and call a doctor or 111 now."
+  },
+  {
+   "id": "c37",
+   "where": "article.sections[1]",
+   "sentence": "UK patient leaflets say to see a doctor straight away, so that a blood test can be done.",
+   "classification": "supported",
+   "evidence": "White cell count performed immediately.",
+   "url": "https://www.medicines.org.uk/emc/product/14324/smpc",
+   "action": "edited",
+   "newSentence": "A blood test is needed urgently."
+  },
+  {
+   "id": "c38",
+   "where": "article.sections[1]",
+   "sentence": "Sudden severe stomach pain, or yellow skin or eyes, needs a doctor or 111 straight away.",
+   "classification": "unsupported",
+   "evidence": "Stomach pain and jaundice route not re-retrieved; kept once in side effects.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c39",
+   "where": "article.sections[1]",
+   "sentence": "Swelling of the mouth or throat, or difficulty breathing, needs a 999 call.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c40",
+   "where": "article.sections[2]",
+   "sentence": "The MHRA, the UK medicines regulator, has warned that carbimazole can cause acute pancreatitis, a sudden inflammation of the pancreas.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "kept"
+  },
+  {
+   "id": "c41",
+   "where": "article.sections[2]",
+   "sentence": "It describes this as rare.",
+   "classification": "unsupported",
+   "evidence": "MHRA says very rare.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "removed"
+  },
+  {
+   "id": "c42",
+   "where": "article.sections[2]",
+   "sentence": "The NHS says sudden, severe stomach pain means calling a doctor or 111 straight away.",
+   "classification": "unsupported",
+   "evidence": "NHS attribution not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c43",
+   "where": "article.sections[2]",
+   "sentence": "If it happens, carbimazole is stopped immediately and permanently, and a different treatment is used.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "kept"
+  },
+  {
+   "id": "c44",
+   "where": "article.sections[2]",
+   "sentence": "Anyone who has had pancreatitis with carbimazole or thiamazole, a related medicine, must not take it again.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "edited",
+   "newSentence": "Anyone who has had pancreatitis with carbimazole or thiamazole, a related medicine, is not given it again."
+  },
+  {
+   "id": "c45",
+   "where": "article.sections[2]",
+   "sentence": "This is because it can come back sooner and may be life-threatening.",
+   "classification": "unsupported",
+   "evidence": "\"Life-threatening\" not retrieved.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "edited",
+   "newSentence": "This is because it can come back, and sooner."
+  },
+  {
+   "id": "c46",
+   "where": "article.sections[3]",
+   "sentence": "The MHRA says carbimazole increases the risk of birth defects, particularly when taken in the first three months of pregnancy and at high amounts.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "kept"
+  },
+  {
+   "id": "c47",
+   "where": "article.sections[3]",
+   "sentence": "Reported problems have affected the skin, face, abdominal wall, gut and heart.",
+   "classification": "unsupported",
+   "evidence": "List of malformations not retrieved.",
+   "url": "https://assets.publishing.service.gov.uk/media/68a6fc97960e2d135b4c8d24/DHPC_Letter_for_Carbimazole_August_2025.pdf",
+   "action": "removed"
+  },
+  {
+   "id": "c48",
+   "where": "article.sections[3]",
+   "sentence": "Anyone who could become pregnant is advised to use effective contraception during treatment.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "kept"
+  },
+  {
+   "id": "c49",
+   "where": "article.sections[3]",
+   "sentence": "In pregnancy it is used only after a careful weighing of benefits and risks, at the lowest effective amount, with close monitoring of parent and baby.",
+   "classification": "unsupported",
+   "evidence": "Monitoring clause not retrieved.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "edited",
+   "newSentence": "In pregnancy it is considered only after a careful weighing of benefits and risks, at the lowest effective amount."
+  },
+  {
+   "id": "c50",
+   "where": "article.sections[3]",
+   "sentence": "The NHS says it is not often recommended and people are usually switched to propylthiouracil.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c51",
+   "where": "article.sections[3]",
+   "sentence": "Anyone who becomes pregnant while taking it is advised to keep taking it and contact a doctor as soon as possible.",
+   "classification": "unsupported",
+   "evidence": "\"Keep taking it\" not re-retrieved; retrieved text says continuing may be safest.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "edited",
+   "newSentence": "Anyone who becomes pregnant while taking it needs to contact a doctor as soon as possible, as in some cases continuing carbimazole is the safest option."
+  },
+  {
+   "id": "c52",
+   "where": "article.sections[3]",
+   "sentence": "The NHS says breastfeeding is usually considered fine if the baby is healthy, as only small amounts pass into the milk.",
+   "classification": "unsupported",
+   "evidence": "\"Small amounts\" not retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "edited",
+   "newSentence": "The NHS says it is usually OK to take it while breastfeeding if the baby is healthy."
+  },
+  {
+   "id": "c53",
+   "where": "article.sections[3]",
+   "sentence": "For worries about the baby, the NHS says to call 111 or contact a healthcare professional.",
+   "classification": "unsupported",
+   "evidence": "Not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c54",
+   "where": "article.faqs[0]",
+   "sentence": "The NHS says to stop carbimazole and contact a doctor or call 111.",
+   "classification": "unsafe",
+   "evidence": "NHS: now.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "The NHS says to stop carbimazole and call a doctor or 111 now."
+  },
+  {
+   "id": "c55",
+   "where": "article.faqs[0]",
+   "sentence": "A sore throat or high temperature can be a sign of a low white blood cell count.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c56",
+   "where": "article.faqs[0]",
+   "sentence": "UK patient leaflets say to see a doctor straight away.",
+   "classification": "unsupported",
+   "evidence": "Weaker-worded duplicate route removed.",
+   "url": "https://www.medicines.org.uk/emc/files/pil.13015.pdf",
+   "action": "removed"
+  },
+  {
+   "id": "c57",
+   "where": "article.faqs[0]",
+   "sentence": "A blood test can check the white cells that fight infection.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.uhsussex.nhs.uk/resources/carbimazole-propylthiouracil-ptu-warning/",
+   "action": "kept"
+  },
+  {
+   "id": "c58",
+   "where": "article.faqs[1]",
+   "sentence": "It can harm an unborn baby, and the NHS says it is not often recommended in pregnancy.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c59",
+   "where": "article.faqs[1]",
+   "sentence": "People are usually switched to another medicine, propylthiouracil.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c60",
+   "where": "article.faqs[1]",
+   "sentence": "The NHS says anyone who finds out they are pregnant while taking it should keep taking it and contact their doctor as soon as possible.",
+   "classification": "unsupported",
+   "evidence": "\"Keep taking it\" not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "edited",
+   "newSentence": "Anyone who finds out they are pregnant while taking it needs to contact a doctor as soon as possible."
+  },
+  {
+   "id": "c61",
+   "where": "article.faqs[2]",
+   "sentence": "The NHS says some people feel better within a few weeks.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c62",
+   "where": "article.faqs[2]",
+   "sentence": "It can take a couple of months before the medicine works fully.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c63",
+   "where": "article.faqs[2]",
+   "sentence": "It works by stopping the thyroid processing iodine normally, so less thyroid hormone is made.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c64",
+   "where": "article.faqs[2]",
+   "sentence": "Side effects, when they happen, usually appear in the first few weeks.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c65",
+   "where": "article.faqs[3]",
+   "sentence": "The NHS says breastfeeding is usually considered fine if the baby is healthy.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c66",
+   "where": "article.faqs[3]",
+   "sentence": "Small amounts pass into breast milk, but side effects in the baby are unlikely.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c67",
+   "where": "article.faqs[3]",
+   "sentence": "If the baby is feeding poorly, unusually sleepy, irritable or has a rash, the NHS says to call 111 or speak to a healthcare professional.",
+   "classification": "unsupported",
+   "evidence": "Infant warning signs not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c68",
+   "where": "article.keyFacts[0]",
+   "sentence": "Overactive thyroid (hyperthyroidism)",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c69",
+   "where": "article.keyFacts[1]",
+   "sentence": "Antithyroid medicine",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c70",
+   "where": "article.keyFacts[2]",
+   "sentence": "Tablets",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.medicines.org.uk/emc/files/pil.13015.pdf",
+   "action": "kept"
+  },
+  {
+   "id": "c71",
+   "where": "article.keyFacts[3]",
+   "sentence": "Prescription only",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c72",
+   "where": "article.keyFacts[4]",
+   "sentence": "Fever, sore throat or mouth ulcers: stop it and contact a doctor or call 111",
+   "classification": "unsafe",
+   "evidence": "NHS: now.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "Fever, sore throat or mouth ulcers: stop it and call a doctor or 111 now"
+  },
+  {
+   "id": "c73",
+   "where": "article.keyFacts[5]",
+   "sentence": "Effective contraception is advised; risk of birth defects",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "kept"
+  },
+  {
+   "id": "c74",
+   "where": "drug-classes.summary",
+   "sentence": "Medicines that reduce how much hormone an overactive thyroid makes, such as carbimazole and propylthiouracil.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c75",
+   "where": "drug-classes.mechanism",
+   "sentence": "Carbimazole is turned into methimazole, which stops the thyroid processing iodine normally, so less thyroid hormone is made.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "edited",
+   "newSentence": "These medicines are used to treat an overactive thyroid."
+  },
+  {
+   "id": "c76",
+   "where": "drug-classes.mechanism",
+   "sentence": "The NHS says people may start to feel better within a few weeks, but it can take a couple of months to work fully.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/about-carbimazole/",
+   "action": "removed"
+  },
+  {
+   "id": "c77",
+   "where": "drug-classes.mechanism",
+   "sentence": "Blood tests are part of treatment.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c78",
+   "where": "drug-classes.mechanism",
+   "sentence": "Propylthiouracil is often used instead of carbimazole in pregnancy.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "kept"
+  },
+  {
+   "id": "c79",
+   "where": "drug-classes.mechanism",
+   "sentence": "Side effects such as fever or a sore throat need prompt contact with a doctor or 111.",
+   "classification": "unsafe",
+   "evidence": "NHS: now.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "Fever or a sore throat on carbimazole means stopping it and calling a doctor or 111 now."
+  },
+  {
+   "id": "c80",
+   "where": "drug-classes.cautions[0]",
+   "sentence": "A sore throat or fever can signal a very low white blood cell count and needs prompt contact with a doctor or 111.",
+   "classification": "unsafe",
+   "evidence": "NHS: now.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "edited",
+   "newSentence": "A sore throat or fever on carbimazole can signal a very low white blood cell count, and the NHS says to stop it and call a doctor or 111 now."
+  },
+  {
+   "id": "c81",
+   "where": "drug-classes.cautions[1]",
+   "sentence": "Carbimazole increases the risk of birth defects, and effective contraception is advised.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "kept"
+  },
+  {
+   "id": "c82",
+   "where": "drug-classes.classEffects[0]",
+   "sentence": "Low white blood cell count (agranulocytosis)",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.uhsussex.nhs.uk/resources/carbimazole-propylthiouracil-ptu-warning/",
+   "action": "kept"
+  }
+ ],
+ "notes": "Onset and \"how long to work\" removed (not re-retrieved). Pancreatitis and jaundice routes (doctor or 111 straight away) not re-retrieved: please check NHS side-effects page. NHS \"keep taking it if pregnant\" wording not re-retrieved: worth restoring if confirmed. Royal Berkshire prefers PTU in breastfeeding."
+}
