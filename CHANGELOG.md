@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.12.0 — 2026-12-22
+
+24 more medicines: 122 in all.
+
+- Blood pressure and heart: indapamide, bendroflumethiazide, doxazosin, atenolol, isosorbide mononitrate.
+- Infection and steroids: phenoxymethylpenicillin, cefalexin, ciprofloxacin, hydrocortisone.
+- Diabetes, thyroid, lungs: sitagliptin, linagliptin, carbimazole, tiotropium.
+- Supplements and contraception: ferrous fumarate, folic acid, colecalciferol, desogestrel.
+- Bladder, eye, gut, sleep, pain and sickness: oxybutynin, mirabegron, latanoprost, hyoscine butylbromide, melatonin, nefopam, cyclizine.
+- Every page went through the two-pass source check against search summaries. Source-verified, not clinically reviewed.
+- For review: where NHS pages disagree on 999 or 111, or on pregnancy and breastfeeding, the pages give the more urgent route or state both.
+
 ## v1.11.0 — 2026-12-22
 
 More medicines and more depth.
