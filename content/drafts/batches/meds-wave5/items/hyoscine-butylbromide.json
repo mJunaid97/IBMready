@@ -2,7 +2,7 @@
  "medications": {
   "hyoscine-butylbromide": {
    "name": "Hyoscine butylbromide",
-   "summary": "Hyoscine butylbromide, sold as Buscopan, is an antispasmodic that the NHS describes for stomach, bowel and bladder cramps, including pain from irritable bowel syndrome. It is different from hyoscine hydrobromide, which is used for travel sickness. A suspected serious allergic reaction needs a 999 call, and a painful red eye with loss of vision needs a call to a doctor or NHS 111 straight away.",
+   "summary": "Hyoscine butylbromide, sold as Buscopan, is an antispasmodic used for cramps. It is different from hyoscine hydrobromide, which is used for travel sickness. A suspected serious allergic reaction needs a 999 call. A painful red eye with loss of vision needs urgent care: 999 or A&E if it comes on suddenly.",
    "aliases": [
     "Buscopan",
     "hyoscine",
@@ -15,12 +15,11 @@
    "category": "gastrointestinal",
    "drugClass": "antispasmodics",
    "usedFor": [
-    "Stomach and bowel cramps, including those from irritable bowel syndrome",
-    "Bladder cramps",
-    "Period pain",
+    "Cramps, sold for this as Buscopan Cramps",
+    "Irritable bowel syndrome, sold for this as Buscopan IBS Relief",
     "Relaxing the bowel during some CT and MRI scans, as an injection in hospital"
    ],
-   "howItWorks": "Hyoscine butylbromide relaxes muscles in the stomach, bowel and bladder. This reduces the wave-like squeezing of their walls that causes cramping pain. It eases symptoms but does not cure their cause.",
+   "howItWorks": "Hyoscine butylbromide relaxes muscle in the walls of the gut, which eases cramping pain.",
    "anatomy": {
     "organs": [
      "stomach",
@@ -33,26 +32,27 @@
      "urinary"
     ]
    },
-   "onset": "The NHS says the tablets start to work within 15 minutes.",
    "sideEffects": {
     "common": [
-     "Side effects are unusual, but some people get a dry mouth, constipation or blurred vision."
+     "Some people get a dry mouth, constipation or blurred vision."
     ],
     "serious": [
-     "Signs of a serious allergic reaction, such as sudden swelling of the throat or tongue, struggling to breathe or fainting, need a 999 call.",
-     "A painful red eye with loss of vision means stopping the medicine and calling a doctor or NHS 111 straight away.",
-     "A fast heart rate or difficulty peeing also means calling a doctor or NHS 111 straight away."
+     "Signs of a serious allergic reaction, such as sudden swelling of the lips, mouth, throat or tongue or difficulty breathing, need a 999 call.",
+     "A painful red eye with loss of vision means stopping the medicine and getting help straight away: 999 or A&E if sudden, otherwise a doctor or NHS 111.",
+     "Eye pain after a Buscopan injection for a scan means going to the nearest eye hospital or A&E immediately.",
+     "A fast heart rate or difficulty peeing means calling a doctor or NHS 111 straight away."
     ]
    },
    "cautions": [
-    "The NHS says to check with a doctor or pharmacist first about glaucoma, myasthenia gravis, or a blocked or non-working bowel.",
-    "The same applies to people from middle age upwards and to anyone pregnant, trying to get pregnant or breastfeeding.",
-    "The patient leaflet says not to take it in pregnancy or while breastfeeding.",
-    "Some medicines, including certain antidepressants, antihistamines and antipsychotics, can affect or be affected by it.",
-    "It is not taken at the same time as other IBS remedies.",
+    "The NHS lists acute angle closure glaucoma, myasthenia gravis, a very enlarged bowel and a blocked bowel as reasons it may not be suitable.",
+    "A doctor or pharmacist is asked first by people aged 40 or over.",
+    "The same applies after recent blood in the stool, nausea or vomiting, or weight loss with no clear reason.",
+    "The NHS says it is not thought to be harmful in pregnancy, but it is not often recommended.",
+    "The product leaflet says not to take it in pregnancy, when likely to become pregnant or while breastfeeding.",
+    "Other medicines with anticholinergic effects can add to its side effects.",
     "Some brands are only for older children."
    ],
-   "monitoring": "No routine tests are described; the NHS says it is for short-term use unless a doctor advises longer.",
+   "monitoring": "The sources cited here describe no routine tests.",
    "conditions": [
     "irritable-bowel-syndrome"
    ],
@@ -105,10 +105,6 @@
    ],
    "references": [
     {
-     "title": "NHS: About Buscopan",
-     "url": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/about-buscopan/"
-    },
-    {
      "title": "NHS: Side effects of Buscopan",
      "url": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/side-effects-of-buscopan/"
     },
@@ -117,49 +113,73 @@
      "url": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/who-can-and-cannot-take-buscopan/"
     },
     {
-     "title": "NHS: Common questions about Buscopan",
-     "url": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/common-questions-about-buscopan/"
+     "title": "NHS: Pregnancy, breastfeeding and fertility while taking Buscopan",
+     "url": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/pregnancy-breastfeeding-and-fertility-while-taking-buscopan/"
     },
     {
      "title": "emc: Buscopan tablets patient leaflet",
      "url": "https://www.medicines.org.uk/emc/product/1775/pil"
+    },
+    {
+     "title": "emc: Buscopan Cramps patient leaflet",
+     "url": "https://www.medicines.org.uk/emc/product/891/pil"
+    },
+    {
+     "title": "emc: Buscopan IBS Relief patient leaflet",
+     "url": "https://www.medicines.org.uk/emc/product/3884/pil"
+    },
+    {
+     "title": "University Hospital Southampton NHS: Buscopan injection for CT or MRI scans",
+     "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Scansandx-rays/Hyoscine-butylbromide-injection-CT-or-MRI-scans-3703-PIL.pdf"
+    },
+    {
+     "title": "North Bristol NHS: CT colonoscopy aftercare",
+     "url": "https://www.nbt.nhs.uk/our-services/a-z-services/imaging-x-ray/imaging-patient-information-a-z/ct-colonoscopy-aftercare"
+    },
+    {
+     "title": "NHS: Hyoscine hydrobromide",
+     "url": "https://www.nhs.uk/medicines/hyoscine-hydrobromide/"
+    },
+    {
+     "title": "NHS: Vision loss",
+     "url": "https://www.nhs.uk/conditions/vision-loss/"
+    },
+    {
+     "title": "NHS: Red eye",
+     "url": "https://www.nhs.uk/symptoms/red-eye/"
+    },
+    {
+     "title": "NHS: About Buscopan",
+     "url": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/about-buscopan/"
     }
    ],
    "article": {
     "sections": [
      {
       "heading": "What is Buscopan used for?",
-      "body": "Buscopan is the best-known brand of hyoscine butylbromide. It is used for painful cramps in the stomach and bowel, including those of irritable bowel syndrome (IBS), and for bladder cramps and period pain. It belongs to the antispasmodics, medicines that stop muscles going into spasm.\n\nIt relaxes the muscle in the walls of the gut and bladder, which reduces the wave-like squeezing. This eases the pain but does not cure the problem behind it. Tablets are available on prescription, and Buscopan Cramps and Buscopan IBS Relief are sold over the counter. In hospital, an injection form is sometimes used, including during some CT and MRI scans to keep the bowel still."
+      "body": "Buscopan is a brand of hyoscine butylbromide, an antispasmodic used for cramps. Buscopan IBS Relief is sold for irritable bowel syndrome. In hospital, an injection form is used during some CT and MRI scans to relax the bowel."
      },
      {
-      "heading": "How is Buscopan different from other medicines?",
-      "body": "Buscopan is not the same as hyoscine hydrobromide, sold as Kwells, which is used for travel sickness. The names are similar, so it helps to check the pack.\n\nPeppermint oil and mebeverine work in a similar way for IBS and are available from pharmacies. The NHS says not to take Buscopan at the same time as other IBS remedies. It can be taken alongside painkillers such as paracetamol or ibuprofen. The NHS says the tablets start to work within 15 minutes. Over-the-counter packs are meant for short-term use, and a doctor advises on anything longer."
+      "heading": "How is Buscopan different from travel sickness medicine?",
+      "body": "Buscopan is not the same as hyoscine hydrobromide, which is used for travel sickness. The names are similar, so it helps to check the pack. Hyoscine hydrobromide is a separate medicine, with its own NHS information page."
      },
      {
       "heading": "What are the side effects of Buscopan?",
-      "body": "Side effects are unusual. Some people get a dry mouth, constipation or blurred vision. The NHS advises not driving, cycling or using machinery or tools if vision is blurred, until it has worn off.\n\nA serious allergic reaction is rare and needs a 999 call. Signs include sudden swelling of the lips, mouth, throat or tongue, breathing difficulty, a tight throat or fainting. A painful red eye with loss of vision can mean raised pressure in the eye. The NHS says to stop Buscopan and call a doctor or NHS 111 straight away. The same route applies to a fast heart rate or difficulty peeing."
+      "body": "Some people get a dry mouth, constipation or blurred vision. The NHS advises not driving, cycling or using machinery or tools if vision is blurred, until it has worn off.\n\nA serious allergic reaction needs a 999 call. Signs include sudden swelling of the lips, mouth, throat or tongue, or breathing difficulty. A painful red eye with loss of vision can mean raised pressure in the eye. The NHS says to stop Buscopan and call a doctor or NHS 111 straight away. If loss of vision or severe eye pain comes on suddenly, NHS eye advice is to call 999 or go to A&E. A fast heart rate or difficulty peeing also needs a doctor or NHS 111 straight away."
      },
      {
       "heading": "Who should check before taking Buscopan?",
-      "body": "The NHS lists several reasons to speak to a doctor or pharmacist first. These include acute angle closure glaucoma, myasthenia gravis (a condition causing muscle weakness), and a blocked bowel or one that is not working. They also include being pregnant, trying to get pregnant or breastfeeding, being middle-aged or older, and past allergic reactions to medicines.\n\nProduct leaflets are stricter about pregnancy and say not to take it then or while breastfeeding. The leaflet asks people to mention all other medicines, including herbal products. Certain antidepressants, antihistamines, antipsychotics and other anticholinergic medicines are named."
+      "body": "The NHS lists acute angle closure glaucoma, myasthenia gravis (a condition causing muscle weakness) and a blocked bowel as reasons it may not suit. It also asks people aged 40 or over to check first. Product leaflets are stricter than the NHS page about pregnancy and say not to take it then or while breastfeeding."
      }
     ],
     "faqs": [
      {
-      "q": "Can I drink alcohol with Buscopan?",
-      "a": "The NHS says alcohol can be drunk while taking it, within the national weekly limit. Anyone with dizziness or blurred vision is advised not to drive until it has passed."
-     },
-     {
       "q": "Can children take Buscopan?",
-      "a": "The NHS says older children can take some forms of it. Buscopan Cramps and Buscopan IBS Relief have different lower age limits, shown on the pack and leaflet."
+      "a": "The NHS says most older children can take it, but some brands are only for certain ages, shown on the pack and leaflet."
      },
      {
-      "q": "Is Buscopan the same as Kwells?",
-      "a": "No. Buscopan contains hyoscine butylbromide and is used for cramps. Kwells contains hyoscine hydrobromide and is used for motion sickness."
-     },
-     {
-      "q": "What is the difference between Buscopan Cramps and IBS Relief?",
-      "a": "The NHS says the two are essentially the same, with the same active ingredient and strength. They differ in the age of children who can take them."
+      "q": "Is Buscopan the same as travel sickness tablets?",
+      "a": "No. Buscopan contains hyoscine butylbromide and is used for cramps. Hyoscine hydrobromide is the one used for travel sickness."
      }
     ],
     "keyFacts": [
@@ -173,15 +193,7 @@
      },
      {
       "label": "Used for",
-      "value": "Stomach, bowel and bladder cramps, and period pain"
-     },
-     {
-      "label": "Availability",
-      "value": "Over the counter and on prescription"
-     },
-     {
-      "label": "Starts to work",
-      "value": "Within 15 minutes for tablets"
+      "value": "Cramps, including with irritable bowel syndrome"
      },
      {
       "label": "Common effects",
