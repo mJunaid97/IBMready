@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.11.0 — 2026-12-22
+
+More medicines and more depth.
+
+- 11 new medicine pages (rivaroxaban, edoxaban, dabigatran, candesartan, escitalopram, paroxetine, trazodone, famotidine, senna, macrogol, mebeverine), with four new drug classes: 98 medicines in all.
+- In-depth articles added to 12 medicine pages that had none (alendronate, allopurinol, azithromycin, beclometasone, clarithromycin, clopidogrel, furosemide, glyceryl trinitrate, inhaled corticosteroids, insulin, metoprolol, rosuvastatin).
+- 13 new medicine guides, including prednisolone, omeprazole, beta blockers, clopidogrel, GTN spray, furosemide, insulin, alendronic acid, allopurinol, clarithromycin, HRT, the flu vaccine and testosterone.
+- Every new page and article went through the two-pass source check. It is source-verified, not clinically reviewed.
+- About 200 reference links that had moved now point at their final addresses; two dead ones are gone.
+- For review: the apixaban and warfarin pages give NHS 111 for a head injury, while the new anticoagulant pages give A&E or 999 (NHS trust guidance). Attribution rests on search summaries, not full page text.
+
 ## v1.10.5 — 2026-11-05
 
 Found by checking v1.10.4 against the deployed pages, page by page.
