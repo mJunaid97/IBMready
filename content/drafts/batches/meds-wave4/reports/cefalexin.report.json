@@ -1,0 +1,543 @@
+{
+ "id": "cefalexin",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 43,
+  "textbook": 2,
+  "unsupported": 21,
+  "wrong": 0,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "edited",
+   "newSentence": "Cefalexin is a cephalosporin antibiotic used to treat bacterial infections."
+  },
+  {
+   "id": "c02",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Signs of a serious allergic reaction, such as a swollen throat or difficulty breathing, need 999."
+  },
+  {
+   "id": "c03",
+   "classification": "textbook",
+   "evidence": "standard uses; NHS page text listing them not retrieved",
+   "url": "",
+   "action": "edited",
+   "newSentence": "Bacterial infections, including chest, skin and urinary tract infections."
+  },
+  {
+   "id": "c04",
+   "classification": "unsupported",
+   "evidence": "merged into one usedFor line",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c05",
+   "classification": "unsupported",
+   "evidence": "merged into one usedFor line",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c06",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "kept",
+   "newSentence": "Cefalexin is a cephalosporin antibiotic, which works by killing bacteria."
+  },
+  {
+   "id": "c07",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "kept",
+   "newSentence": "It does not work against colds, flu or other viral infections."
+  },
+  {
+   "id": "c08",
+   "classification": "unsupported",
+   "evidence": "\"most people feel better\" not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c09",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Feeling sick and diarrhoea are the most common side effects."
+  },
+  {
+   "id": "c10",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Call 999 if the lips, mouth, throat or tongue swell, breathing becomes very fast or hard, or there is faintness or confusion."
+  },
+  {
+   "id": "c11",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Call 999 for signs of a severe skin reaction such as Stevens-Johnson syndrome."
+  },
+  {
+   "id": "c12",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "edited",
+   "newSentence": "Call a doctor or 111 now for severe diarrhoea, or diarrhoea containing blood or mucus."
+  },
+  {
+   "id": "c13",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/who-can-and-cannot-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "A past allergic reaction to cefalexin or a similar antibiotic is something to tell the doctor about."
+  },
+  {
+   "id": "c14",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/who-can-and-cannot-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "So are kidney problems, or severe diarrhoea, a rash or mouth sores after earlier antibiotics."
+  },
+  {
+   "id": "c15",
+   "classification": "unsupported",
+   "evidence": "\"other antibiotics\" not retrieved",
+   "url": "https://www.nhs.uk/medicines/cefalexin/taking-cefalexin-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "Probenecid, metformin and water tablets such as furosemide are medicines to mention to a doctor or pharmacist."
+  },
+  {
+   "id": "c16",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/taking-cefalexin-with-other-medicines-and-herbal-supplements/",
+   "action": "kept",
+   "newSentence": "Zinc supplements can reduce the amount of cefalexin in the body."
+  },
+  {
+   "id": "c17",
+   "classification": "unsupported",
+   "evidence": "usually possible, check first",
+   "url": "https://www.nhs.uk/medicines/cefalexin/",
+   "action": "edited",
+   "newSentence": "The NHS says it can usually be taken in pregnancy and breastfeeding, after checking with a pharmacist or doctor."
+  },
+  {
+   "id": "c18",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "edited",
+   "newSentence": "The NHS says to tell a doctor if symptoms do not start to improve after 2 to 3 days, or get worse at any time."
+  },
+  {
+   "id": "c19",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/",
+   "action": "kept",
+   "newSentence": "Cefalexin is an antibiotic in the cephalosporin group."
+  },
+  {
+   "id": "c20",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "edited",
+   "newSentence": "MedlinePlus, a United States service, says it treats certain infections caused by bacteria."
+  },
+  {
+   "id": "c21",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/about-cefalexin/",
+   "action": "kept",
+   "newSentence": "It is available only on prescription, as capsules, tablets or a liquid."
+  },
+  {
+   "id": "c22",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c23",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "kept",
+   "newSentence": "It works by killing bacteria."
+  },
+  {
+   "id": "c24",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "kept",
+   "newSentence": "It does not help colds, flu or other illnesses caused by viruses."
+  },
+  {
+   "id": "c25",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "kept",
+   "newSentence": "MedlinePlus, a United States service, spells the name cephalexin."
+  },
+  {
+   "id": "c26",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "Capsules and tablets are swallowed whole with water, without chewing or breaking them."
+  },
+  {
+   "id": "c27",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "It can be taken with or without food, with doses spaced evenly through the day."
+  },
+  {
+   "id": "c28",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c29",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS says to finish the course even after feeling better, because the infection could return."
+  },
+  {
+   "id": "c30",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "A forgotten dose is taken when remembered, unless the next one is nearly due."
+  },
+  {
+   "id": "c31",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS says two doses are never taken together to make up for a missed one."
+  },
+  {
+   "id": "c32",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/common-questions-about-cefalexin/",
+   "action": "kept",
+   "newSentence": "Taking antibiotics often can lead bacteria to change and become less affected by them, known as antibiotic resistance."
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Feeling sick and diarrhoea are the most common side effects."
+  },
+  {
+   "id": "c34",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c35",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "edited",
+   "newSentence": "The NHS says to call a doctor or 111 now for severe diarrhoea, or diarrhoea containing blood or mucus."
+  },
+  {
+   "id": "c36",
+   "classification": "textbook",
+   "evidence": "jaundice needs medical advice; liver signs not retrieved",
+   "url": "",
+   "action": "edited",
+   "newSentence": "Yellow skin or eyes needs prompt advice from a doctor or NHS 111."
+  },
+  {
+   "id": "c37",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "A serious allergic reaction is rare."
+  },
+  {
+   "id": "c38",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Call 999 if the lips, mouth, throat or tongue swell, breathing becomes very fast or hard, or there is faintness or confusion."
+  },
+  {
+   "id": "c39",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS also says not to drive yourself to A&E."
+  },
+  {
+   "id": "c40",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/who-can-and-cannot-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS asks people to tell a doctor about a past allergic reaction to cefalexin or a similar antibiotic."
+  },
+  {
+   "id": "c41",
+   "classification": "supported",
+   "evidence": "listed",
+   "url": "https://www.nhs.uk/medicines/cefalexin/",
+   "action": "kept",
+   "newSentence": "It also asks about kidney problems, and severe diarrhoea, rash or mouth sores after earlier antibiotics."
+  },
+  {
+   "id": "c42",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/taking-cefalexin-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "A doctor or pharmacist needs to know about probenecid, metformin and water tablets such as furosemide."
+  },
+  {
+   "id": "c43",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/taking-cefalexin-with-other-medicines-and-herbal-supplements/",
+   "action": "kept",
+   "newSentence": "Zinc supplements can reduce the amount of cefalexin in the body, so the NHS advises keeping them apart."
+  },
+  {
+   "id": "c44",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/pregnancy-breastfeeding-and-fertility-while-taking-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS says there is no evidence cefalexin harms a baby in pregnancy."
+  },
+  {
+   "id": "c45",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/pregnancy-breastfeeding-and-fertility-while-taking-cefalexin/",
+   "action": "kept",
+   "newSentence": "It is generally considered acceptable during breastfeeding, although a few babies have had diarrhoea."
+  },
+  {
+   "id": "c46",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/about-cefalexin/",
+   "action": "kept",
+   "newSentence": "No. Cefalexin is a cephalosporin antibiotic."
+  },
+  {
+   "id": "c47",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/who-can-and-cannot-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "A past reaction to cefalexin or a similar antibiotic is still important, and the NHS asks people to tell a doctor about it before taking it."
+  },
+  {
+   "id": "c48",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "edited",
+   "newSentence": "The NHS says to tell a doctor if symptoms do not start to improve after 2 to 3 days."
+  },
+  {
+   "id": "c49",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "edited",
+   "newSentence": "The same applies if symptoms get worse at any time."
+  },
+  {
+   "id": "c50",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS says to keep taking it until the course is finished."
+  },
+  {
+   "id": "c51",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/how-and-when-to-take-cefalexin/",
+   "action": "kept",
+   "newSentence": "Stopping early risks the infection coming back."
+  },
+  {
+   "id": "c52",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "kept",
+   "newSentence": "Cephalexin"
+  },
+  {
+   "id": "c53",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/about-cefalexin/",
+   "action": "kept",
+   "newSentence": "Cephalosporin antibiotic"
+  },
+  {
+   "id": "c54",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "edited",
+   "newSentence": "Bacterial infections"
+  },
+  {
+   "id": "c55",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/about-cefalexin/",
+   "action": "kept",
+   "newSentence": "Prescription only"
+  },
+  {
+   "id": "c56",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Feeling sick and diarrhoea"
+  },
+  {
+   "id": "c57",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/",
+   "action": "kept",
+   "newSentence": "Swollen throat or hard breathing: call 999"
+  },
+  {
+   "id": "c58",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c59",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c60",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/pregnancy-breastfeeding-and-fertility-while-taking-cefalexin/",
+   "action": "kept",
+   "newSentence": "The NHS says there is no evidence that it harms a baby in pregnancy."
+  },
+  {
+   "id": "c61",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/pregnancy-breastfeeding-and-fertility-while-taking-cefalexin/",
+   "action": "kept",
+   "newSentence": "It is generally considered acceptable during breastfeeding, although a few babies have had diarrhoea."
+  },
+  {
+   "id": "c62",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/pregnancy-breastfeeding-and-fertility-while-taking-cefalexin/",
+   "action": "kept",
+   "newSentence": "A doctor or pharmacist can give advice about a particular pregnancy or baby."
+  },
+  {
+   "id": "c63",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/taking-cefalexin-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "The NHS says to tell a doctor or pharmacist about probenecid, metformin and water tablets such as furosemide."
+  },
+  {
+   "id": "c64",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/taking-cefalexin-with-other-medicines-and-herbal-supplements/",
+   "action": "kept",
+   "newSentence": "Zinc supplements can also reduce how much cefalexin is in the body."
+  },
+  {
+   "id": "c65",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html",
+   "action": "edited",
+   "newSentence": "Cephalosporins are a group of antibiotics that includes cefalexin, the one covered on this site. Cefalexin is used to treat bacterial infections. It does not treat viral illnesses such as colds and flu. Feeling sick and diarrhoea are the common side effects of cefalexin. A past allergic reaction to it or a similar antibiotic is something to tell a doctor about. A serious allergic reaction needs 999."
+  },
+  {
+   "id": "c66",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/cefalexin/",
+   "action": "kept",
+   "newSentence": "Cefalexin works by killing bacteria. It is only available on prescription, as capsules, tablets or a liquid. Taking antibiotics often can lead bacteria to become less affected by them, known as antibiotic resistance."
+  }
+ ],
+ "notes": ""
+}
