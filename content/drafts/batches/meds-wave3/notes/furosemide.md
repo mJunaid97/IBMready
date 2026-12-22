@@ -1,0 +1,3 @@
+- No plain contradiction found. Existing cautions/sideEffects hold figures (2 kg over 3 days) not checked here.
+- Hearing changes: one search summary attributed them to the NHS side effects page, another said the NHS main page does not list them. Second pass should confirm (article section 3).
+- Routes for serious side effects (other than 999 for allergy, 111 for overdose) were not stated in retrieved text, so the article says only "urgent medical advice".
