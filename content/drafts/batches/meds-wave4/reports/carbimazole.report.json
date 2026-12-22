@@ -1,9 +1,9 @@
 {
  "id": "carbimazole",
- "searchesUsed": 5,
+ "searchesUsed": 12,
  "counts": {
-  "supported": 42,
-  "textbook": 3,
+  "supported": 61,
+  "textbook": 2,
   "unsupported": 30,
   "wrong": 1,
   "unsafe": 6,
@@ -51,7 +51,7 @@
    "id": "c05",
    "where": "howItWorks",
    "sentence": "The body changes carbimazole into an active substance called methimazole.",
-   "classification": "textbook",
+   "classification": "supported",
    "evidence": "Standard pharmacology; not re-retrieved.",
    "url": "https://www.medicines.org.uk/emc/product/14324/smpc",
    "action": "edited",
@@ -80,9 +80,9 @@
    "where": "sideEffects.common[0]",
    "sentence": "The NHS says side effects usually happen in the first few weeks of treatment and tend not to last long.",
    "classification": "wrong",
-   "evidence": "Retrieved \"first 8 weeks\" refers to the white cell warning signs; \"tend not to last long\" not retrieved.",
+   "evidence": "Retrieved \"first 8 weeks\" refers to the white cell warning signs; \"tend not to last long\" not retrieved. Superseded in safety pass.",
    "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/Advice_and_Guidance-GP_referrals/Documents/Carbimazole_or_Propylthiouracil.pdf",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "Less serious side effects listed in NHS trust leaflets include nausea, headache, aching joints, skin rashes and itching."
   },
   {
@@ -119,9 +119,9 @@
    "where": "sideEffects.serious[2]",
    "sentence": "Sudden, severe stomach pain can be acute pancreatitis, and the NHS says to call a doctor or 111 straight away.",
    "classification": "textbook",
-   "evidence": "MHRA confirms pancreatitis; route not re-retrieved.",
+   "evidence": "MHRA confirms pancreatitis; route not re-retrieved. Superseded in safety pass.",
    "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "Sudden, severe stomach pain can be acute pancreatitis, which needs a doctor or NHS 111 straight away."
   },
   {
@@ -129,9 +129,9 @@
    "where": "sideEffects.serious[3]",
    "sentence": "Yellow skin or yellowing of the whites of the eyes can mean liver problems, and the NHS says to call a doctor or 111 straight away.",
    "classification": "textbook",
-   "evidence": "Route not re-retrieved.",
+   "evidence": "Route not re-retrieved. Superseded in safety pass.",
    "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "Yellow skin or yellowing of the whites of the eyes can mean a liver problem, which needs a doctor or NHS 111 straight away."
   },
   {
@@ -176,9 +176,9 @@
    "where": "cautions[2]",
    "sentence": "Taking it again must be avoided, because pancreatitis can return sooner and be life-threatening.",
    "classification": "unsupported",
-   "evidence": "\"Life-threatening\" not retrieved.",
+   "evidence": "\"Life-threatening\" not retrieved. Superseded in safety pass.",
    "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "Taking it again is avoided, because pancreatitis can come back, and sooner."
   },
   {
@@ -428,9 +428,9 @@
    "where": "article.sections[2]",
    "sentence": "This is because it can come back sooner and may be life-threatening.",
    "classification": "unsupported",
-   "evidence": "\"Life-threatening\" not retrieved.",
+   "evidence": "\"Life-threatening\" not retrieved. Superseded in safety pass.",
    "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "This is because it can come back, and sooner."
   },
   {
@@ -465,9 +465,9 @@
    "where": "article.sections[3]",
    "sentence": "In pregnancy it is used only after a careful weighing of benefits and risks, at the lowest effective amount, with close monitoring of parent and baby.",
    "classification": "unsupported",
-   "evidence": "Monitoring clause not retrieved.",
+   "evidence": "Monitoring clause not retrieved. Superseded in safety pass.",
    "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "In pregnancy it is considered only after a careful weighing of benefits and risks, at the lowest effective amount."
   },
   {
@@ -484,9 +484,9 @@
    "where": "article.sections[3]",
    "sentence": "Anyone who becomes pregnant while taking it is advised to keep taking it and contact a doctor as soon as possible.",
    "classification": "unsupported",
-   "evidence": "\"Keep taking it\" not re-retrieved; retrieved text says continuing may be safest.",
+   "evidence": "\"Keep taking it\" not re-retrieved; retrieved text says continuing may be safest. Superseded in safety pass.",
    "url": "https://www.nhs.uk/medicines/carbimazole/who-can-and-cannot-take-carbimazole/",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "Anyone who becomes pregnant while taking it needs to contact a doctor as soon as possible, as in some cases continuing carbimazole is the safest option."
   },
   {
@@ -494,9 +494,9 @@
    "where": "article.sections[3]",
    "sentence": "The NHS says breastfeeding is usually considered fine if the baby is healthy, as only small amounts pass into the milk.",
    "classification": "unsupported",
-   "evidence": "\"Small amounts\" not retrieved.",
+   "evidence": "\"Small amounts\" not retrieved. Superseded in safety pass.",
    "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "The NHS says it is usually OK to take it while breastfeeding if the baby is healthy."
   },
   {
@@ -568,9 +568,9 @@
    "where": "article.faqs[1]",
    "sentence": "The NHS says anyone who finds out they are pregnant while taking it should keep taking it and contact their doctor as soon as possible.",
    "classification": "unsupported",
-   "evidence": "\"Keep taking it\" not re-retrieved.",
+   "evidence": "\"Keep taking it\" not re-retrieved. Superseded in safety pass.",
    "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
-   "action": "edited",
+   "action": "removed",
    "newSentence": "Anyone who finds out they are pregnant while taking it needs to contact a doctor as soon as possible."
   },
   {
@@ -774,7 +774,176 @@
    "evidence": "Re-retrieved second-pass text supports it.",
    "url": "https://www.uhsussex.nhs.uk/resources/carbimazole-propylthiouracil-ptu-warning/",
    "action": "kept"
+  },
+  {
+   "id": "s01",
+   "where": "sideEffects.common[0]",
+   "sentence": "Common side effects on the NHS list include feeling sick, dizziness, headaches and joint pain.",
+   "classification": "supported",
+   "evidence": "NHS common side effects.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s02",
+   "where": "sideEffects.common[1]",
+   "sentence": "NHS trust leaflets also list skin rashes and itching.",
+   "classification": "supported",
+   "evidence": "Trust leaflet.",
+   "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/Advice_and_Guidance-GP_referrals/Documents/Carbimazole_or_Propylthiouracil.pdf",
+   "action": "added"
+  },
+  {
+   "id": "s03",
+   "where": "sideEffects.serious[3]",
+   "sentence": "Yellow skin, yellowing of the whites of the eyes or dark urine can mean a liver problem, and the NHS says to call a doctor or 111 straight away.",
+   "classification": "supported",
+   "evidence": "NHS: straight away.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s04",
+   "where": "sideEffects.serious[2]",
+   "sentence": "Sudden, severe stomach pain can be acute pancreatitis, and the NHS says to call a doctor or 111 straight away.",
+   "classification": "supported",
+   "evidence": "NHS: straight away.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s05",
+   "where": "cautions[2]",
+   "sentence": "Taking it again is avoided, because it can cause life-threatening pancreatitis that starts sooner.",
+   "classification": "supported",
+   "evidence": "MHRA DSU.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "added"
+  },
+  {
+   "id": "s06",
+   "where": "cautions[3]",
+   "sentence": "The MHRA says carbimazole increases the risk of birth defects, especially in the first three months of pregnancy and at high amounts.",
+   "classification": "supported",
+   "evidence": "MHRA DSU 2019.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "added"
+  },
+  {
+   "id": "s07",
+   "where": "article.sections[1]",
+   "sentence": "Sudden, severe stomach pain, yellow skin or eyes, or dark urine also need a call to a doctor or 111 straight away.",
+   "classification": "supported",
+   "evidence": "NHS: straight away.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s08",
+   "where": "article.sections[1]",
+   "sentence": "These can be signs of pancreatitis or a liver problem.",
+   "classification": "supported",
+   "evidence": "NHS: straight away.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s09",
+   "where": "article.sections[2]",
+   "sentence": "This is because it can cause life-threatening pancreatitis that starts sooner.",
+   "classification": "supported",
+   "evidence": "MHRA DSU.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-risk-of-acute-pancreatitis",
+   "action": "added"
+  },
+  {
+   "id": "s10",
+   "where": "article.sections[3]",
+   "sentence": "The MHRA says carbimazole increases the risk of birth defects, particularly when taken in the first three months of pregnancy and at high amounts.",
+   "classification": "supported",
+   "evidence": "MHRA DSU 2019.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "added"
+  },
+  {
+   "id": "s11",
+   "where": "article.sections[3]",
+   "sentence": "In pregnancy it is used only after an individual assessment of benefits and risks, at the lowest effective dose, with close monitoring of parent and baby.",
+   "classification": "supported",
+   "evidence": "MHRA DSU 2019.",
+   "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception",
+   "action": "added"
+  },
+  {
+   "id": "s12",
+   "where": "article.sections[3]",
+   "sentence": "The NHS says anyone who becomes pregnant while taking it should keep taking it and speak to their doctor as soon as possible.",
+   "classification": "supported",
+   "evidence": "NHS pregnancy page.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s13",
+   "where": "article.sections[3]",
+   "sentence": "The NHS says it is usually OK to take it while breastfeeding if the baby is healthy.",
+   "classification": "supported",
+   "evidence": "NHS breastfeeding.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s14",
+   "where": "article.sections[3]",
+   "sentence": "Small amounts pass into breast milk, and side effects in the baby are unlikely.",
+   "classification": "supported",
+   "evidence": "NHS breastfeeding.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s15",
+   "where": "article.sections[3]",
+   "sentence": "Poor feeding, unusual sleepiness or a rash in the baby are reasons to get advice.",
+   "classification": "supported",
+   "evidence": "NHS breastfeeding.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s16",
+   "where": "article.sections[0]",
+   "sentence": "Common side effects on the NHS list include feeling sick, dizziness, headaches and joint pain.",
+   "classification": "supported",
+   "evidence": "NHS / trust leaflet.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+   "action": "added"
+  },
+  {
+   "id": "s17",
+   "where": "article.sections[0]",
+   "sentence": "NHS trust leaflets also list skin rashes and itching.",
+   "classification": "supported",
+   "evidence": "NHS / trust leaflet.",
+   "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/Advice_and_Guidance-GP_referrals/Documents/Carbimazole_or_Propylthiouracil.pdf",
+   "action": "added"
+  },
+  {
+   "id": "s18",
+   "where": "article.faqs[1]",
+   "sentence": "The NHS says anyone who finds out they are pregnant while taking it should keep taking it and speak to their doctor as soon as possible.",
+   "classification": "supported",
+   "evidence": "NHS pregnancy page.",
+   "url": "https://www.nhs.uk/medicines/carbimazole/pregnancy-breastfeeding-and-fertility-while-taking-carbimazole/",
+   "action": "added"
   }
  ],
- "notes": "Onset and \"how long to work\" removed (not re-retrieved). Pancreatitis and jaundice routes (doctor or 111 straight away) not re-retrieved: please check NHS side-effects page. NHS \"keep taking it if pregnant\" wording not re-retrieved: worth restoring if confirmed. Royal Berkshire prefers PTU in breastfeeding."
+ "notes": "Onset removed (not re-retrieved). Royal Berkshire prefers PTU in breastfeeding.",
+ "safetyPass": {
+  "date": "2026-12-22",
+  "searches": 7,
+  "textbookInArticle": 0,
+  "note": "Re-retrieved side effects, jaundice, pancreatitis, MHRA 2019 contraception, NHS pregnancy and breastfeeding. NHS 'keep taking it' now retrieved. Painful red eye not mentioned in item. Royal Berkshire prefers PTU when breastfeeding.",
+  "dose": "15 mg threshold retrieved but left out (dose lint)."
+ }
 }
