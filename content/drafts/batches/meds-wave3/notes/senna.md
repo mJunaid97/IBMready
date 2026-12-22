@@ -1,0 +1,3 @@
+- NHS pages disagree on the adult age threshold (12 vs 18 years), https://www.nhs.uk/medicines/senna/ vs .../who-can-and-cannot-take-senna/ . No ages stated in prose.
+- NHS senna: "should not be taken for more than 1 week unless prescribed" (not stated as a duration in prose).
+- New class stimulant-laxatives.

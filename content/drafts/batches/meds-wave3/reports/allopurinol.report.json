@@ -1,0 +1,615 @@
+{
+ "id": "allopurinol",
+ "searchesUsed": 4,
+ "counts": {
+  "supported": 41,
+  "textbook": 8,
+  "unsupported": 11,
+  "wrong": 0,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "where": "article.sections[0]",
+   "sentence": "Allopurinol lowers the amount of uric acid the body makes.",
+   "classification": "textbook",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "kept",
+   "newSentence": "Allopurinol lowers the amount of uric acid the body makes."
+  },
+  {
+   "id": "c02",
+   "where": "article.sections[0]",
+   "sentence": "Too much uric acid can form crystals in and around joints, causing the painful attacks of gout.",
+   "classification": "textbook",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "kept",
+   "newSentence": "Too much uric acid can form crystals in and around joints, causing the painful attacks of gout."
+  },
+  {
+   "id": "c03",
+   "where": "article.sections[0]",
+   "sentence": "Lowering it helps stop new crystals building up.",
+   "classification": "textbook",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "kept",
+   "newSentence": "Lowering it helps stop new crystals building up."
+  },
+  {
+   "id": "c04",
+   "where": "article.sections[0]",
+   "sentence": "The medicine prevents attacks and does not treat one that has already started.",
+   "classification": "textbook",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The medicine is for preventing attacks rather than treating one that has already started."
+  },
+  {
+   "id": "c05",
+   "where": "article.sections[0]",
+   "sentence": "The NHS says it can also help prevent some kidney stones and uric acid problems during certain cancer treatments.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c06",
+   "where": "article.sections[0]",
+   "sentence": "NICE guidance for England recommends urate-lowering treatment for people with repeated or troublesome gout flares.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "NICE guidance for England recommends urate-lowering treatment for people with repeated or troublesome gout flares."
+  },
+  {
+   "id": "c07",
+   "where": "article.sections[0]",
+   "sentence": "It also covers people with tophi, which are lumps of crystals under the skin, and those with long-term gouty arthritis.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "edited",
+   "newSentence": "It also covers people with tophi, which are lumps of crystals, and those with long-term gouty arthritis."
+  },
+  {
+   "id": "c08",
+   "where": "article.sections[0]",
+   "sentence": "Certain stages of chronic kidney disease, and taking diuretics (water tablets), are further reasons.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "Certain stages of chronic kidney disease, and taking diuretics (water tablets), are further reasons."
+  },
+  {
+   "id": "c09",
+   "where": "article.sections[0]",
+   "sentence": "For other people with gout, clinicians are asked to discuss this kind of treatment.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c10",
+   "where": "article.sections[1]",
+   "sentence": "NICE describes a treat-to-target approach, which means adjusting treatment until blood urate reaches an agreed level.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "NICE describes a treat-to-target approach, which means adjusting treatment until blood urate reaches an agreed level."
+  },
+  {
+   "id": "c11",
+   "where": "article.sections[1]",
+   "sentence": "Treatment usually begins after a flare has settled.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "edited",
+   "newSentence": "Treatment usually begins after a flare has settled, although it can start during one if flares are frequent."
+  },
+  {
+   "id": "c12",
+   "where": "article.sections[1]",
+   "sentence": "It starts at a low dose, and blood tests for urate guide gradual increases.",
+   "classification": "textbook",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "edited",
+   "newSentence": "Blood tests for urate show whether the target has been reached."
+  },
+  {
+   "id": "c13",
+   "where": "article.sections[1]",
+   "sentence": "Once the target is reached, the medicine is usually continued long term.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c14",
+   "where": "article.sections[1]",
+   "sentence": "The target may be lower for people with tophi or who keep having flares.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "edited",
+   "newSentence": "The target may be lower for people with tophi, long-term gouty arthritis or ongoing flares."
+  },
+  {
+   "id": "c15",
+   "where": "article.sections[1]",
+   "sentence": "The NHS says tablets are swallowed with water, ideally after food.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c16",
+   "where": "article.sections[1]",
+   "sentence": "Taking them at about the same time each day can help with remembering.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c17",
+   "where": "article.sections[1]",
+   "sentence": "Doctors often adjust the dose using regular blood tests.",
+   "classification": "textbook",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "edited",
+   "newSentence": "Blood tests for urate show whether the target has been reached."
+  },
+  {
+   "id": "c18",
+   "where": "article.sections[1]",
+   "sentence": "Stopping without medical advice carries a risk that gout gets worse.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS advises talking to a doctor before stopping, because stopping suddenly risks a flare or serious side effects."
+  },
+  {
+   "id": "c19",
+   "where": "article.sections[1]",
+   "sentence": "The NHS advises talking to a doctor before stopping allopurinol.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS advises talking to a doctor before stopping, because stopping suddenly risks a flare or serious side effects."
+  },
+  {
+   "id": "c20",
+   "where": "article.sections[2]",
+   "sentence": "Allopurinol does not work straight away, and it can take several weeks to lower uric acid.",
+   "classification": "supported",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "edited",
+   "newSentence": "Allopurinol does not work straight away, and it can take several months to feel the full benefit."
+  },
+  {
+   "id": "c21",
+   "where": "article.sections[2]",
+   "sentence": "Early in treatment, gout attacks can become more frequent.",
+   "classification": "supported",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "edited",
+   "newSentence": "Gout attacks can become more frequent in the first few months."
+  },
+  {
+   "id": "c22",
+   "where": "article.sections[2]",
+   "sentence": "The NHS advises against stopping without talking to a doctor.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS advises talking to a doctor before stopping, because stopping suddenly risks a flare or serious side effects."
+  },
+  {
+   "id": "c23",
+   "where": "article.sections[2]",
+   "sentence": "A doctor may prescribe colchicine or an anti-inflammatory painkiller such as ibuprofen to help during this time.",
+   "classification": "supported",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "edited",
+   "newSentence": "An anti-inflammatory painkiller or colchicine is usually used to manage this."
+  },
+  {
+   "id": "c24",
+   "where": "article.sections[2]",
+   "sentence": "NICE says colchicine is offered to people who want flare prevention while the urate target is being reached.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "NICE says colchicine is offered to people who want flare prevention while the urate target is being reached."
+  },
+  {
+   "id": "c25",
+   "where": "article.sections[2]",
+   "sentence": "Where colchicine is unsuitable or does not work, a low dose anti-inflammatory painkiller or steroid tablet may be considered.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "Where colchicine is unsuitable or does not work, a low dose anti-inflammatory painkiller or steroid tablet may be considered."
+  },
+  {
+   "id": "c26",
+   "where": "article.sections[2]",
+   "sentence": "Febuxostat is another urate-lowering medicine.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "Febuxostat is another urate-lowering medicine."
+  },
+  {
+   "id": "c27",
+   "where": "article.sections[2]",
+   "sentence": "NICE says clinicians offer either allopurinol or febuxostat first, taking account of other conditions and the person's preferences.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "NICE says clinicians offer either allopurinol or febuxostat first, taking account of other conditions and the person's preferences."
+  },
+  {
+   "id": "c28",
+   "where": "article.sections[2]",
+   "sentence": "For people with major heart or circulation disease, such as a past heart attack or stroke, allopurinol is the first choice.",
+   "classification": "supported",
+   "evidence": "NICE: who is offered ULT, treat-to-target, lower target group, timing, choice of medicine, flare prevention",
+   "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+   "action": "kept",
+   "newSentence": "For people with major heart or circulation disease, such as a past heart attack or stroke, allopurinol is the first choice."
+  },
+  {
+   "id": "c29",
+   "where": "article.sections[3]",
+   "sentence": "Common side effects include a rash or other skin reaction, feeling or being sick, and diarrhoea.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "Common side effects include feeling or being sick and diarrhoea."
+  },
+  {
+   "id": "c30",
+   "where": "article.sections[3]",
+   "sentence": "The NHS says a rash or skin reaction means stopping the medicine and speaking to a doctor straight away.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "A rash or suspected allergy to the medicine is something to report to a doctor promptly, as it can be the start of a serious reaction."
+  },
+  {
+   "id": "c31",
+   "where": "article.sections[3]",
+   "sentence": "Serious reactions are rare, but they can be dangerous.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "Call 999 for possible anaphylaxis, a severe skin reaction called Stevens-Johnson syndrome, or signs of meningitis."
+  },
+  {
+   "id": "c32",
+   "where": "article.sections[3]",
+   "sentence": "Call 999 for possible anaphylaxis, a severe skin reaction called Stevens-Johnson syndrome, or signs of meningitis.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "kept",
+   "newSentence": "Call 999 for possible anaphylaxis, a severe skin reaction called Stevens-Johnson syndrome, or signs of meningitis."
+  },
+  {
+   "id": "c33",
+   "where": "article.sections[3]",
+   "sentence": "Signs of anaphylaxis include a swollen throat or tongue and difficulty breathing.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "Signs of anaphylaxis include a swollen throat or tongue, a raised itchy rash and difficulty breathing."
+  },
+  {
+   "id": "c34",
+   "where": "article.sections[3]",
+   "sentence": "A rash with blisters or ulcers can signal Stevens-Johnson syndrome, which needs A&E or a 999 ambulance.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "Stevens-Johnson syndrome can begin like flu, followed by a spreading red or purple rash that blisters, and needs A&E."
+  },
+  {
+   "id": "c35",
+   "where": "article.sections[3]",
+   "sentence": "The NHS says the risk is higher in the early weeks, or if the dose is raised too quickly.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS says it is more likely in the first weeks of treatment, or if the dose is raised too quickly."
+  },
+  {
+   "id": "c36",
+   "where": "article.sections[3]",
+   "sentence": "Fever with a sore throat, unusual bruising, bleeding gums or yellow skin or eyes are other serious warning signs.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS says to call NHS 111 for yellow skin or eyes, a high temperature with a sore throat or swollen glands, or unexplained bruising or bleeding gums."
+  },
+  {
+   "id": "c37",
+   "where": "article.sections[3]",
+   "sentence": "For other serious side effects, the NHS says to call NHS 111.",
+   "classification": "supported",
+   "evidence": "Side effects: 999 for anaphylaxis, SJS, meningitis; 111 list; early weeks",
+   "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS says to call NHS 111 for yellow skin or eyes, a high temperature with a sore throat or swollen glands, or unexplained bruising or bleeding gums."
+  },
+  {
+   "id": "c38",
+   "where": "article.sections[4]",
+   "sentence": "People who have had a serious reaction to allopurinol before are asked to tell their doctor.",
+   "classification": "supported",
+   "evidence": "Who can: previous reaction, pregnancy, breastfeeding",
+   "url": "https://www.nhs.uk/medicines/allopurinol/who-can-and-cannot-take-allopurinol/",
+   "action": "kept",
+   "newSentence": "People who have had a serious reaction to allopurinol before are asked to tell their doctor."
+  },
+  {
+   "id": "c39",
+   "where": "article.sections[4]",
+   "sentence": "The NHS says people with kidney, liver or thyroid problems need extra care.",
+   "classification": "supported",
+   "evidence": "NHS main page: origin groups, thyroid/kidney/liver",
+   "url": "https://www.nhs.uk/medicines/allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS also asks about kidney, liver and thyroid problems."
+  },
+  {
+   "id": "c40",
+   "where": "article.sections[4]",
+   "sentence": "Doses may be lower for kidney or liver disease.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c41",
+   "where": "article.sections[4]",
+   "sentence": "People of Han Chinese, Thai, Korean, African or Indian family origin may be more likely to have a severe reaction.",
+   "classification": "supported",
+   "evidence": "NHS main page: origin groups, thyroid/kidney/liver",
+   "url": "https://www.nhs.uk/medicines/allopurinol/",
+   "action": "kept",
+   "newSentence": "People of Han Chinese, Thai, Korean, African or Indian family origin may be more likely to have a severe reaction."
+  },
+  {
+   "id": "c42",
+   "where": "article.sections[4]",
+   "sentence": "Allopurinol is generally not used in pregnancy, and anyone breastfeeding is advised to speak to a doctor.",
+   "classification": "supported",
+   "evidence": "Who can: previous reaction, pregnancy, breastfeeding",
+   "url": "https://www.nhs.uk/medicines/allopurinol/who-can-and-cannot-take-allopurinol/",
+   "action": "edited",
+   "newSentence": "It can pass into breast milk, and there is limited evidence about its effects, so breastfeeding is something to discuss with a doctor."
+  },
+  {
+   "id": "c43",
+   "where": "article.sections[4]",
+   "sentence": "Some other medicines can cause problems with allopurinol.",
+   "classification": "supported",
+   "evidence": "Interactions: aspirin, anticoagulants, antibiotics, immune-reducing medicines, diuretics, ACE inhibitors",
+   "url": "https://www.nhs.uk/medicines/allopurinol/taking-allopurinol-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "Some other medicines can raise the chance of side effects with allopurinol."
+  },
+  {
+   "id": "c44",
+   "where": "article.sections[4]",
+   "sentence": "The NHS names ACE inhibitors, used for blood pressure, and some antibiotics as examples.",
+   "classification": "supported",
+   "evidence": "Interactions: aspirin, anticoagulants, antibiotics, immune-reducing medicines, diuretics, ACE inhibitors",
+   "url": "https://www.nhs.uk/medicines/allopurinol/taking-allopurinol-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "The NHS names aspirin, blood thinners such as warfarin, antibiotics, medicines that damp down the immune system, water tablets and ACE inhibitors for blood pressure."
+  },
+  {
+   "id": "c45",
+   "where": "article.sections[4]",
+   "sentence": "It is worth checking with a pharmacist or doctor before starting any new medicine.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c46",
+   "where": "article.sections[4]",
+   "sentence": "Vomiting can make the contraceptive pill less reliable, although allopurinol itself does not affect contraception.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "kept",
+   "newSentence": "Vomiting can make the contraceptive pill less reliable, although allopurinol itself does not affect contraception."
+  },
+  {
+   "id": "c47",
+   "where": "article.faqs[0]",
+   "sentence": "No, allopurinol prevents attacks rather than treating one that has started.",
+   "classification": "textbook",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "edited",
+   "newSentence": "No, allopurinol is for preventing attacks rather than treating one that has started."
+  },
+  {
+   "id": "c48",
+   "where": "article.faqs[0]",
+   "sentence": "A doctor may prescribe colchicine or an anti-inflammatory painkiller for attacks in the early stage of treatment.",
+   "classification": "supported",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "edited",
+   "newSentence": "An anti-inflammatory painkiller or colchicine is usually used for attacks in the early months."
+  },
+  {
+   "id": "c49",
+   "where": "article.faqs[0]",
+   "sentence": "It can take several weeks for uric acid to fall, so attacks may still happen for a while.",
+   "classification": "supported",
+   "evidence": "About: months to full benefit, early attacks, NSAID or colchicine",
+   "url": "https://www.nhs.uk/medicines/allopurinol/about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The full benefit can take several months, so attacks may still happen for a while."
+  },
+  {
+   "id": "c50",
+   "where": "article.faqs[1]",
+   "sentence": "NICE says that once the urate target is reached, treatment is usually continued long term.",
+   "classification": "textbook",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "Treatment is often long term."
+  },
+  {
+   "id": "c51",
+   "where": "article.faqs[1]",
+   "sentence": "The NHS says stopping without advice carries a risk that gout gets worse.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS says not to stop without talking to a doctor, because stopping suddenly risks a gout flare."
+  },
+  {
+   "id": "c52",
+   "where": "article.faqs[1]",
+   "sentence": "Doses may be lower for people with kidney or liver disease.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c53",
+   "where": "article.faqs[2]",
+   "sentence": "The NHS says alcohol does not interfere with how allopurinol works.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS says alcohol does not change how allopurinol works."
+  },
+  {
+   "id": "c54",
+   "where": "article.faqs[2]",
+   "sentence": "However, alcohol raises uric acid and can trigger a gout attack.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "However, drinking alcohol can trigger a gout attack."
+  },
+  {
+   "id": "c55",
+   "where": "article.faqs[2]",
+   "sentence": "The NHS advises keeping within the national low-risk drinking guidelines.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS suggests limiting alcohol, along with foods such as red meat, offal and seafood, and sugary drinks."
+  },
+  {
+   "id": "c56",
+   "where": "article.faqs[2]",
+   "sentence": "This is separate from the medicine itself, so it matters for anyone with gout.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c57",
+   "where": "article.faqs[3]",
+   "sentence": "Some people feel sleepy or find it hard to concentrate, especially when treatment starts.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "Allopurinol can make some people feel drowsy or affect their concentration."
+  },
+  {
+   "id": "c58",
+   "where": "article.faqs[3]",
+   "sentence": "The NHS advises against driving while feeling this way.",
+   "classification": "supported",
+   "evidence": "Common questions: driving, alcohol, contraception, stopping",
+   "url": "https://www.nhs.uk/medicines/allopurinol/common-questions-about-allopurinol/",
+   "action": "edited",
+   "newSentence": "The NHS advises against driving, cycling or using machinery while feeling this way."
+  },
+  {
+   "id": "c59",
+   "where": "article.faqs[3]",
+   "sentence": "The effect is mainly seen at the start of treatment.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c60",
+   "where": "article.faqs[3]",
+   "sentence": "Unusual tiredness with thirst or blurred vision is a different matter and should be checked.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  }
+ ],
+ "notes": "'Stop and speak to a doctor straight away' for a rash (c30) was not returned on re-search; reworded to reporting promptly. NHS normally advises stopping allopurinol if a rash appears, so a human should check the side effects page and restore that wording if confirmed. Cut: kidney stone/cancer use, how-to-take details, lower doses in kidney or liver disease. Textbook share is above 1 in 20 (mechanism sentences)."
+}

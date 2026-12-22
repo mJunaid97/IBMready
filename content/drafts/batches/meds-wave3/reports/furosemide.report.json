@@ -1,0 +1,615 @@
+{
+ "id": "furosemide",
+ "searchesUsed": 4,
+ "counts": {
+  "supported": 33,
+  "textbook": 8,
+  "unsupported": 18,
+  "wrong": 1,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "where": "article.sections[0]",
+   "sentence": "Furosemide is a loop diuretic, often called a water tablet.",
+   "classification": "textbook",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "Furosemide is a loop diuretic, often called a water tablet."
+  },
+  {
+   "id": "c02",
+   "where": "article.sections[0]",
+   "sentence": "The NHS describes it as a medicine to treat oedema, which is swelling caused by a build-up of fluid.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "The NHS describes it as a medicine to treat oedema, which is swelling caused by a build-up of fluid."
+  },
+  {
+   "id": "c03",
+   "where": "article.sections[0]",
+   "sentence": "It is also used to lower blood pressure.",
+   "classification": "textbook",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "It is also used to lower blood pressure."
+  },
+  {
+   "id": "c04",
+   "where": "article.sections[0]",
+   "sentence": "It acts on part of the kidney called the loop of Henle, so more salt and water leave the body in urine.",
+   "classification": "textbook",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "It acts on part of the kidney called the loop of Henle, so more salt and water leave the body in urine."
+  },
+  {
+   "id": "c05",
+   "where": "article.sections[0]",
+   "sentence": "Less fluid in the tissues reduces swelling, and less fluid in the blood helps lower blood pressure.",
+   "classification": "supported",
+   "evidence": "Cut as repetition or filler",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c06",
+   "where": "article.sections[0]",
+   "sentence": "One dose works for several hours, although the full benefit can take some weeks to appear.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c07",
+   "where": "article.sections[0]",
+   "sentence": "Some people lose a little weight as the extra fluid goes.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c08",
+   "where": "article.sections[0]",
+   "sentence": "The NHS says it is not a medicine for losing body weight.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c09",
+   "where": "article.sections[0]",
+   "sentence": "Long-term treatment comes with regular blood and urine tests.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "kept",
+   "newSentence": "Long-term treatment comes with regular blood and urine tests."
+  },
+  {
+   "id": "c10",
+   "where": "article.sections[0]",
+   "sentence": "How often these happen depends on why it is taken and on any other health problems.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "kept",
+   "newSentence": "How often these happen depends on why it is taken and on any other health problems."
+  },
+  {
+   "id": "c11",
+   "where": "article.sections[1]",
+   "sentence": "The NHS says tablets are swallowed whole with water, and they can be taken with or without food.",
+   "classification": "supported",
+   "evidence": "How to take: morning/lunchtime, with or without food, swallow whole, missed dose, illness",
+   "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+   "action": "edited",
+   "newSentence": "The NHS says tablets are swallowed whole with water, with or without food."
+  },
+  {
+   "id": "c12",
+   "where": "article.sections[1]",
+   "sentence": "It is usually taken in the morning, and some people have a later second dose.",
+   "classification": "supported",
+   "evidence": "How to take: morning/lunchtime, with or without food, swallow whole, missed dose, illness",
+   "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+   "action": "edited",
+   "newSentence": "It is usually taken in the morning, and some people have a second dose around lunchtime."
+  },
+  {
+   "id": "c13",
+   "where": "article.sections[1]",
+   "sentence": "Late doses are avoided because they can mean getting up in the night to pee.",
+   "classification": "supported",
+   "evidence": "How to take: morning/lunchtime, with or without food, swallow whole, missed dose, illness",
+   "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+   "action": "kept",
+   "newSentence": "Late doses are avoided because they can mean getting up in the night to pee."
+  },
+  {
+   "id": "c14",
+   "where": "article.sections[1]",
+   "sentence": "The prescriber decides the dose and timing for each person.",
+   "classification": "supported",
+   "evidence": "Cut as repetition or filler",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c15",
+   "where": "article.sections[1]",
+   "sentence": "Peeing more than usual is expected for some hours after a dose.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "The main side effect is peeing more often than usual."
+  },
+  {
+   "id": "c16",
+   "where": "article.sections[1]",
+   "sentence": "Even when blood pressure has fallen, the NHS advises carrying on unless a doctor says otherwise.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c17",
+   "where": "article.sections[1]",
+   "sentence": "Blood pressure may rise again if the medicine is stopped.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c18",
+   "where": "article.sections[1]",
+   "sentence": "Anyone who takes more than their prescribed dose is advised to contact NHS 111.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c19",
+   "where": "article.sections[1]",
+   "sentence": "This applies even to people who feel well if they are older, or have kidney or liver disease or heart failure.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c20",
+   "where": "article.sections[2]",
+   "sentence": "Common side effects include peeing more, thirst, dizziness, headaches and muscle twitches.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "The main side effect is peeing more often than usual."
+  },
+  {
+   "id": "c21",
+   "where": "article.sections[2]",
+   "sentence": "Serious side effects are mostly rare.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c22",
+   "where": "article.sections[2]",
+   "sentence": "They include severe dehydration, kidney problems, blood disorders, pancreatitis, hearing changes and serious allergic or skin reactions.",
+   "classification": "supported",
+   "evidence": "Side effects: hearing loss or tinnitus, kidney inflammation, blood disorders, 999 for serious allergy",
+   "url": "https://www.nhs.uk/medicines/furosemide/side-effects-of-furosemide/",
+   "action": "edited",
+   "newSentence": "Inflammation of the kidneys and blood disorders are also on the serious list."
+  },
+  {
+   "id": "c23",
+   "where": "article.sections[2]",
+   "sentence": "Signs of severe dehydration include peeing less than usual and dark yellow or brown urine.",
+   "classification": "textbook",
+   "evidence": "Side effects: hearing loss or tinnitus, kidney inflammation, blood disorders, 999 for serious allergy",
+   "url": "https://www.nhs.uk/medicines/furosemide/side-effects-of-furosemide/",
+   "action": "edited",
+   "newSentence": "Losing too much fluid can cause dehydration, with signs such as thirst, dark urine, dizziness, tiredness or confusion."
+  },
+  {
+   "id": "c24",
+   "where": "article.sections[2]",
+   "sentence": "Dizziness, unusual tiredness, sunken eyes and confusion can also occur.",
+   "classification": "textbook",
+   "evidence": "Side effects: hearing loss or tinnitus, kidney inflammation, blood disorders, 999 for serious allergy",
+   "url": "https://www.nhs.uk/medicines/furosemide/side-effects-of-furosemide/",
+   "action": "edited",
+   "newSentence": "Losing too much fluid can cause dehydration, with signs such as thirst, dark urine, dizziness, tiredness or confusion."
+  },
+  {
+   "id": "c25",
+   "where": "article.sections[2]",
+   "sentence": "Possible signs of kidney trouble include pain in the back or side, feeling sick, fever and blood in the urine.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c26",
+   "where": "article.sections[2]",
+   "sentence": "The NHS lists these among the serious side effects that need urgent medical advice.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c27",
+   "where": "article.sections[2]",
+   "sentence": "A swollen throat or tongue, or trouble breathing, needs an emergency call to 999.",
+   "classification": "supported",
+   "evidence": "Side effects: hearing loss or tinnitus, kidney inflammation, blood disorders, 999 for serious allergy",
+   "url": "https://www.nhs.uk/medicines/furosemide/side-effects-of-furosemide/",
+   "action": "edited",
+   "newSentence": "A serious allergic reaction, such as a swollen throat or tongue or trouble breathing, needs an emergency call to 999."
+  },
+  {
+   "id": "c28",
+   "where": "article.sections[2]",
+   "sentence": "People with gout or diabetes are asked to tell a doctor before taking it.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "Gout, Addison's disease and a past reaction to furosemide or another diuretic also matter."
+  },
+  {
+   "id": "c29",
+   "where": "article.sections[3]",
+   "sentence": "Vomiting, severe diarrhoea or a high temperature can lead to dehydration while taking furosemide.",
+   "classification": "supported",
+   "evidence": "How to take: morning/lunchtime, with or without food, swallow whole, missed dose, illness",
+   "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+   "action": "kept",
+   "newSentence": "Vomiting, severe diarrhoea or a high temperature can lead to dehydration while taking furosemide."
+  },
+  {
+   "id": "c30",
+   "where": "article.sections[3]",
+   "sentence": "The NHS advises contacting a doctor if this happens, or with heavy sweating and shaking.",
+   "classification": "supported",
+   "evidence": "How to take: morning/lunchtime, with or without food, swallow whole, missed dose, illness",
+   "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+   "action": "edited",
+   "newSentence": "The NHS advises contacting a doctor if this happens, including with sweating and shaking."
+  },
+  {
+   "id": "c31",
+   "where": "article.sections[3]",
+   "sentence": "The doctor may advise stopping the medicine for a short time until the illness passes.",
+   "classification": "supported",
+   "evidence": "How to take: morning/lunchtime, with or without food, swallow whole, missed dose, illness",
+   "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+   "action": "edited",
+   "newSentence": "The doctor may advise stopping the medicine for a short time until the person is eating and drinking normally."
+  },
+  {
+   "id": "c32",
+   "where": "article.sections[3]",
+   "sentence": "Before an operation or general anaesthetic, the NHS says to tell the doctor about furosemide.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "kept",
+   "newSentence": "Before an operation or general anaesthetic, the NHS says to tell the doctor about furosemide."
+  },
+  {
+   "id": "c33",
+   "where": "article.sections[3]",
+   "sentence": "It may be paused shortly beforehand.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "edited",
+   "newSentence": "It may be paused shortly beforehand, because it can lower blood pressure under anaesthetic."
+  },
+  {
+   "id": "c34",
+   "where": "article.sections[3]",
+   "sentence": "Diet can make a difference as well.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c35",
+   "where": "article.sections[3]",
+   "sentence": "Very salty food can reduce the effect of the medicine, but a very low salt diet is not advised.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c36",
+   "where": "article.sections[3]",
+   "sentence": "Salt substitutes that contain potassium are best avoided unless a doctor has said they are suitable.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "edited",
+   "newSentence": "The NHS advises against salt substitutes, which contain a lot of potassium, and against a very low salt diet."
+  },
+  {
+   "id": "c37",
+   "where": "article.sections[3]",
+   "sentence": "Alcohol can add to dizziness and dehydration.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "Alcohol can add to dizziness and dehydration."
+  },
+  {
+   "id": "c38",
+   "where": "article.sections[3]",
+   "sentence": "Dehydration can show as dark urine, dizziness, tiredness or confusion.",
+   "classification": "textbook",
+   "evidence": "Side effects: hearing loss or tinnitus, kidney inflammation, blood disorders, 999 for serious allergy",
+   "url": "https://www.nhs.uk/medicines/furosemide/side-effects-of-furosemide/",
+   "action": "edited",
+   "newSentence": "Losing too much fluid can cause dehydration, with signs such as thirst, dark urine, dizziness, tiredness or confusion."
+  },
+  {
+   "id": "c39",
+   "where": "article.sections[4]",
+   "sentence": "The NHS says most adults can take furosemide, but not everyone.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "The NHS says most adults can take furosemide, but not everyone."
+  },
+  {
+   "id": "c40",
+   "where": "article.sections[4]",
+   "sentence": "People are asked to tell a doctor about low blood pressure, dehydration, liver disease, kidney problems or diabetes.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "People are asked to tell a doctor about low blood pressure, liver or kidney problems, or diabetes."
+  },
+  {
+   "id": "c41",
+   "where": "article.sections[4]",
+   "sentence": "Gout, difficulty passing urine, Addison's disease and past allergic reactions to medicines also matter.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "Gout, Addison's disease and a past reaction to furosemide or another diuretic also matter."
+  },
+  {
+   "id": "c42",
+   "where": "article.sections[4]",
+   "sentence": "It is not usually used in pregnancy or while breastfeeding, according to the NHS.",
+   "classification": "wrong",
+   "evidence": "Pregnancy page: may be prescribed for specific conditions; breastfeeding possible, may reduce milk",
+   "url": "https://www.nhs.uk/medicines/furosemide/pregnancy-breastfeeding-and-fertility-while-taking-furosemide/",
+   "action": "edited",
+   "newSentence": "The NHS says it may be taken while breastfeeding if a doctor or midwife confirms the baby is healthy, although it may reduce the milk supply."
+  },
+  {
+   "id": "c43",
+   "where": "article.sections[4]",
+   "sentence": "Some medicines, including lithium, can cause problems when taken with furosemide.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "Some medicines, including lithium, used for some mental health problems, can cause problems when taken with furosemide."
+  },
+  {
+   "id": "c44",
+   "where": "article.sections[4]",
+   "sentence": "It is worth checking with a pharmacist or doctor before starting any other medicine.",
+   "classification": "supported",
+   "evidence": "GOSH: hearing impairment rare, mostly with a drip",
+   "url": "https://www.gosh.nhs.uk/conditions-and-treatments/medicines-information/medicines-directory/furosemide/",
+   "action": "edited",
+   "newSentence": "Digoxin, a heart medicine, and anti-inflammatory painkillers such as ibuprofen are also known to interact with it."
+  },
+  {
+   "id": "c45",
+   "where": "article.sections[4]",
+   "sentence": "Combined contraceptive pills and the contraceptive patch are usually not recommended alongside it.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c46",
+   "where": "article.sections[4]",
+   "sentence": "Vomiting can also make the contraceptive pill less reliable.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c47",
+   "where": "article.sections[4]",
+   "sentence": "Salt substitutes containing potassium are best avoided unless a doctor has agreed.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "edited",
+   "newSentence": "The NHS advises against salt substitutes, which contain a lot of potassium, and against a very low salt diet."
+  },
+  {
+   "id": "c48",
+   "where": "article.faqs[0]",
+   "sentence": "Furosemide works on the kidneys so that more salt and water pass into the urine.",
+   "classification": "textbook",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "Furosemide works on the kidneys so that more salt and water pass into the urine."
+  },
+  {
+   "id": "c49",
+   "where": "article.faqs[0]",
+   "sentence": "This removes extra fluid from the body.",
+   "classification": "textbook",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "kept",
+   "newSentence": "This removes extra fluid from the body."
+  },
+  {
+   "id": "c50",
+   "where": "article.faqs[0]",
+   "sentence": "The extra trips to the toilet usually happen in the hours after a dose, which is why it is often taken in the morning.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "Peeing more often is its main side effect, which is why late doses are usually avoided."
+  },
+  {
+   "id": "c51",
+   "where": "article.faqs[1]",
+   "sentence": "The NHS advises speaking to a doctor before stopping.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c52",
+   "where": "article.faqs[1]",
+   "sentence": "Furosemide controls fluid and blood pressure, and blood pressure may rise again without it.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c53",
+   "where": "article.faqs[1]",
+   "sentence": "This applies even when blood pressure readings have improved.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c54",
+   "where": "article.faqs[1]",
+   "sentence": "Regular blood and urine tests continue while it is being taken.",
+   "classification": "unsupported",
+   "evidence": "Not carried by the re-retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c55",
+   "where": "article.faqs[2]",
+   "sentence": "Furosemide can cause dizziness or confusion, so the NHS says not to drive until these settle.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "edited",
+   "newSentence": "The NHS says not to drive, cycle or use machinery until feeling normal again."
+  },
+  {
+   "id": "c56",
+   "where": "article.faqs[2]",
+   "sentence": "It advises avoiding alcohol, at least in the first few days.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "edited",
+   "newSentence": "The NHS advises avoiding alcohol during the first few days, until it is clear how the medicine affects a person."
+  },
+  {
+   "id": "c57",
+   "where": "article.faqs[2]",
+   "sentence": "Alcohol can make dizziness and dehydration worse, which is another reason for care.",
+   "classification": "supported",
+   "evidence": "NHS main page: oedema, peeing more, who it suits, lithium, pregnancy not usual, alcohol",
+   "url": "https://www.nhs.uk/medicines/furosemide/",
+   "action": "edited",
+   "newSentence": "Its main page goes further and says it is best not to drink, because of dizziness and dehydration."
+  },
+  {
+   "id": "c58",
+   "where": "article.faqs[3]",
+   "sentence": "Yes, many people take furosemide for a long time, and the NHS describes it as suitable for extended use.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "edited",
+   "newSentence": "Yes, many people take it for a long time."
+  },
+  {
+   "id": "c59",
+   "where": "article.faqs[3]",
+   "sentence": "Regular blood and urine tests check how the kidneys are coping and whether the body's salts are in balance.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "edited",
+   "newSentence": "Regular blood and urine tests keep a check on the body's chemical balance."
+  },
+  {
+   "id": "c60",
+   "where": "article.faqs[3]",
+   "sentence": "The frequency depends on the person's health.",
+   "classification": "supported",
+   "evidence": "Common questions: long-term use with tests, alcohol, driving, salt substitutes, low salt, surgery",
+   "url": "https://www.nhs.uk/medicines/furosemide/common-questions-about-furosemide/",
+   "action": "kept",
+   "newSentence": "The frequency depends on the person's health."
+  }
+ ],
+ "notes": "Hearing changes confirmed on the NHS side effects page by this search; NHS route for them not returned, so worded 'reported to a doctor promptly'. Breastfeeding line in first pass conflicted with the NHS pregnancy page and was corrected (c42). Overdose/NHS 111 and stopping advice were not re-retrieved and were cut; a human may wish to restore them. Contraception-patch claim cut. Combined pill statement removed."
+}

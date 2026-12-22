@@ -1,0 +1,5 @@
+- No existing page. No NHS medicine page returned; sources are emc leaflets/SmPC, MedlinePlus, NHS and NHS inform.
+- UK status "prescription (POM)": from the WebSearch summary of emc SmPC 11523/dm+d; US OTC from MedlinePlus.
+- Leaflets disagree on kidney disease (do not take vs ask doctor); breastfeeding: UK leaflet says no, MedlinePlus says ask a doctor.
+- Summaries blend several leaflets (pil.11524, pil.100585): re-check attribution. Onset not retrieved, so the field is omitted.
+- New class h2-receptor-antagonists.
