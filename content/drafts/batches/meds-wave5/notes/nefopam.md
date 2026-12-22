@@ -1,0 +1,3 @@
+- Pregnancy: emc leaflet (https://www.medicines.org.uk/emc/product/11685/pil) says not to take it in pregnancy or breastfeeding; NHS (https://www.nhs.uk/medicines/nefopam/) says not usually used in pregnancy but may be recommended. Page states both.
+- NHS main page and side-effects page split 999/111 differently; page keeps the stronger route for each symptom.
+- Brand "Acupan" comes from a search summary of formulary documents; class (non-opioid) from formulary listings.

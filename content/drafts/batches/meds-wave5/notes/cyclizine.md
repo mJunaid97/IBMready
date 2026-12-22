@@ -1,0 +1,2 @@
+- Pregnancy: NHS says it can be used if needed; emc SmPC says not advised without human data. Page states both.
+- Breastfeeding: NHS "not usually used"; a leaflet says not to take it. Page follows NHS.
