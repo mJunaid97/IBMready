@@ -99,7 +99,7 @@
  },
  {
   "where": "sideEffects.serious[3]",
-  "sentence": "The NHS says to call a doctor or 111 for signs of high blood sugar, low potassium, pancreas problems, or adrenal problems such as vomiting, muscle weakness, mood changes or weight loss.",
+  "sentence": "The NHS says to call a doctor or 111 for signs of high blood sugar, low potassium, pancreas problems, or adrenal problems such as muscle weakness, mood changes or weight loss.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/"
@@ -213,7 +213,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[2]",
+  "where": "article.sections[1]",
   "sentence": "People taking these tablets may be given a steroid card, which shows their dose and hospital contact details.",
   "basis": "excerpt",
   "urls": [
@@ -222,7 +222,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[2]",
+  "where": "article.sections[1]",
   "sentence": "It is carried at all times and shown to any doctor, dentist or pharmacist.",
   "basis": "excerpt",
   "urls": [
@@ -231,17 +231,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[3]",
-  "sentence": "The body may need more steroid during illness.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
-   "https://www.leedsth.nhs.uk/patients/resources/high-dose-inhaled-corticosteroids-steroid-tablets-for-people-with-lung-disease/"
-  ],
-  "note": "matches retrieved text"
- },
- {
-  "where": "article.sections[3]",
+  "where": "article.sections[2]",
   "sentence": "Extra steroid is often needed during an illness with a fever, following the plan from the specialist team.",
   "basis": "excerpt",
   "urls": [
@@ -250,7 +240,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[3]",
+  "where": "article.sections[2]",
   "sentence": "For vomiting or diarrhoea, NHS hospital guidance says to get advice from NHS 111 if mild, and to call 999 or go to A&E if severe.",
   "basis": "excerpt",
   "urls": [
@@ -259,7 +249,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[3]",
+  "where": "article.sections[2]",
   "sentence": "Vomiting that carries on needs urgent medical help, usually with an emergency hydrocortisone injection.",
   "basis": "excerpt",
   "urls": [
@@ -268,7 +258,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[3]",
+  "where": "article.sections[2]",
   "sentence": "Adrenal crisis is a medical emergency in which the body does not have enough cortisol.",
   "basis": "excerpt",
   "urls": [
@@ -277,7 +267,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[3]",
+  "where": "article.sections[2]",
   "sentence": "Call 999 for severe vomiting or diarrhoea, dizziness or confusion, which may mean adrenal crisis.",
   "basis": "excerpt",
   "urls": [
@@ -286,7 +276,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[4]",
+  "where": "article.sections[3]",
   "sentence": "Common side effects are dizziness, headaches and feeling weak or tired.",
   "basis": "excerpt",
   "urls": [
@@ -295,8 +285,8 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[4]",
-  "sentence": "The NHS says to call a doctor or 111 for signs of infection, high blood sugar or adrenal problems such as vomiting, very bad dizziness or mood changes.",
+  "where": "article.sections[3]",
+  "sentence": "The NHS says to call a doctor or 111 for signs of infection, high blood sugar or adrenal problems such as muscle weakness or mood changes.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/"
@@ -304,7 +294,7 @@
   "note": "reworded to retrieved text"
  },
  {
-  "where": "article.sections[4]",
+  "where": "article.sections[3]",
   "sentence": "Call 999 for sudden swelling of the lips, mouth, throat or tongue, sudden confusion or drowsiness, or fainting and not waking.",
   "basis": "excerpt",
   "urls": [
@@ -413,7 +403,7 @@
   "note": "matches retrieved text"
  },
  {
-  "where": "article.sections[4]",
+  "where": "article.sections[3]",
   "sentence": "The NHS says the amount passing into breast milk is thought to be small. It can be taken while breastfeeding if a doctor or midwife says the baby is healthy.",
   "basis": "excerpt",
   "urls": [
@@ -440,7 +430,7 @@
   "note": "retrieved"
  },
  {
-  "where": "article.sections[3]",
+  "where": "article.sections[2]",
   "sentence": "The NHS says an emergency hydrocortisone injection is given straight away in an adrenal crisis, then 999 is called, saying it is an adrenal crisis.",
   "basis": "excerpt",
   "urls": [
@@ -449,10 +439,130 @@
   "note": "retrieved"
  },
  {
-  "where": "article.sections[4]",
+  "where": "article.sections[3]",
   "sentence": "If life is in immediate danger because of thoughts of self-harm, call 999; NHS 111 has a mental health option, and Samaritans are free on 116 123.",
   "basis": "excerpt",
   "urls": [],
   "note": "site crisis wording (authoring README)"
+ },
+ {
+  "where": "article.sections[1].body",
+  "sentence": "The NHS says not to stop hydrocortisone tablets without speaking to a doctor.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[1].body",
+  "sentence": "Stopping suddenly can bring symptoms back and cause withdrawal effects, such as severe tiredness and dizziness.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[1].body",
+  "sentence": "Adults may also need a red steroid emergency card, and children an adrenal insufficiency card.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[1].body",
+  "sentence": "The NHS says to show this card before medical or dental treatment, surgery or invasive procedures, so extra steroid can be given if needed.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "Hydrocortisone can make infections more likely.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "The NHS says to keep away from people with infectious illnesses, especially chickenpox, shingles or measles.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "After contact with someone who has one of these, the NHS says to tell a doctor straight away, as protective medicine may be possible.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "Anyone giving a vaccine needs to know about the steroid.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "Live vaccines, such as BCG and oral typhoid, are generally unsuitable while taking it.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "Non-live vaccines, such as those for flu, shingles and polio, can be given while taking it, according to the NHS.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "cautions",
+  "sentence": "The NHS says to tell a doctor straight away after contact with chickenpox, shingles or measles.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "cautions",
+  "sentence": "Live vaccines, such as BCG and oral typhoid, are generally unsuitable while taking these tablets.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/"
+  ],
+  "note": "topup",
+  "pass": "topup"
  }
 ]

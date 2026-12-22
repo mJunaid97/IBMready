@@ -3,8 +3,8 @@
  "searchesUsed": 5,
  "counts": {
   "supported": 25,
-  "textbook": 4,
-  "unsupported": 46,
+  "textbook": 2,
+  "unsupported": 48,
   "wrong": 0,
   "unsafe": 0,
   "unchecked": 0
@@ -52,7 +52,7 @@
   },
   {
    "id": "c06",
-   "classification": "textbook",
+   "classification": "unsupported",
    "evidence": "covered by the heart conditions item",
    "url": "",
    "action": "removed",
@@ -76,11 +76,11 @@
   },
   {
    "id": "c09",
-   "classification": "textbook",
+   "classification": "unsupported",
    "evidence": "textbook",
    "url": "",
-   "action": "edited",
-   "newSentence": "It acts on the heart and blood vessels."
+   "action": "removed",
+   "newSentence": ""
   },
   {
    "id": "c10",
@@ -633,6 +633,22 @@
    "url": "https://www.nhs.uk/medicines/atenolol/pregnancy-breastfeeding-and-fertility-while-taking-atenolol/",
    "action": "edited",
    "newSentence": "Pregnancy: Possible with extra checks, though labetalol is more common"
+  },
+  {
+   "id": "n90",
+   "classification": "supported",
+   "evidence": "NHS who can and cannot take page",
+   "url": "https://www.nhs.uk/medicines/atenolol/who-can-and-cannot-take-atenolol/",
+   "action": "added",
+   "newSentence": "Most adults can take atenolol, and it is sometimes prescribed for babies and children."
+  },
+  {
+   "id": "n91",
+   "classification": "supported",
+   "evidence": "NHS common questions page",
+   "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+   "action": "added",
+   "newSentence": "If a doctor advises stopping it, the dose is usually reduced gradually."
   }
  ],
  "notes": "Second pass from search summaries; page text not fetched. Sentences whose support was not re-retrieved within budget were cut. NHS pages may differ on pregnancy (one summary said the pregnancy page says not usually taken); a human should read it. Angina/arrhythmia kept as textbook."

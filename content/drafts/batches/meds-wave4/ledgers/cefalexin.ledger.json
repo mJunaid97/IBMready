@@ -144,7 +144,7 @@
  },
  {
   "where": "article.sections[0]",
-  "sentence": "MedlinePlus, a United States service, says it treats certain infections caused by bacteria.",
+  "sentence": "MedlinePlus, a United States service, spells the name cephalexin and says it treats certain infections caused by bacteria.",
   "basis": "excerpt",
   "urls": [
    "https://medlineplus.gov/druginfo/meds/a682733.html"
@@ -173,15 +173,6 @@
  {
   "where": "article.sections[0]",
   "sentence": "It does not help colds, flu or other illnesses caused by viruses.",
-  "basis": "excerpt",
-  "urls": [
-   "https://medlineplus.gov/druginfo/meds/a682733.html"
-  ],
-  "note": "matches retrieved text"
- },
- {
-  "where": "article.sections[0]",
-  "sentence": "MedlinePlus, a United States service, spells the name cephalexin.",
   "basis": "excerpt",
   "urls": [
    "https://medlineplus.gov/druginfo/meds/a682733.html"
@@ -260,13 +251,6 @@
    "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/"
   ],
   "note": "reworded to retrieved text"
- },
- {
-  "where": "article.sections[2]",
-  "sentence": "Yellow skin or eyes needs prompt advice from a doctor or NHS 111.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "jaundice needs medical advice; liver signs not retrieved"
  },
  {
   "where": "article.sections[2]",
@@ -541,5 +525,45 @@
    "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/"
   ],
   "note": "retrieved"
+ },
+ {
+  "where": "article.sections[2].body",
+  "sentence": "The NHS says to call a doctor or 111 now for yellow skin or eyes, or pale poo with dark pee, which may mean liver problems.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[2].body",
+  "sentence": "The same applies to unexplained bruising.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[2].body",
+  "sentence": "A serious allergic reaction may also bring a rash that is swollen, raised, itchy, blistered or peeling.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/"
+  ],
+  "note": "topup",
+  "pass": "topup"
+ },
+ {
+  "where": "sideEffects.serious",
+  "sentence": "Call a doctor or 111 now for yellow skin or eyes, pale poo with dark pee, or unexplained bruising.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/cefalexin/side-effects-of-cefalexin/"
+  ],
+  "note": "topup",
+  "pass": "topup"
  }
 ]

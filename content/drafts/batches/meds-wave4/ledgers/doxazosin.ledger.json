@@ -47,9 +47,11 @@
  {
   "where": "howItWorks",
   "sentence": "Doxazosin is an alpha blocker.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4075/smpc"
+  ],
+  "note": "emc SmPC / MHRA report: alpha-1 blocker"
  },
  {
   "where": "howItWorks",
@@ -320,9 +322,11 @@
  {
   "where": "article.sections[1]",
   "sentence": "Doxazosin belongs to a group called alpha blockers.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/4075/smpc"
+  ],
+  "note": "emc SmPC / MHRA report: alpha-1 blocker"
  },
  {
   "where": "article.sections[1]",
@@ -371,7 +375,7 @@
  },
  {
   "where": "article.sections[2]",
-  "sentence": "They include dizziness, headaches, swollen ankles or legs, tummy pain, and feeling or being sick.",
+  "sentence": "Common side effects include dizziness, headaches, swollen ankles or legs, tummy pain, and feeling or being sick.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/doxazosin/side-effects-of-doxazosin/"
@@ -471,9 +475,11 @@
  {
   "where": "article.faqs[0]",
   "sentence": "Doxazosin lowers blood pressure.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "textbook"
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/"
+  ],
+  "note": "NHS: medicine to treat high blood pressure"
  },
  {
   "where": "article.faqs[0]",
@@ -600,5 +606,165 @@
    "https://www.nhs.uk/medicines/doxazosin/pregnancy-breastfeeding-and-fertility-while-taking-doxazosin/"
   ],
   "note": "NHS pregnancy and breastfeeding page"
+ },
+ {
+  "where": "article.sections[0].body",
+  "sentence": "The NHS says a specialist may give it to children for high blood pressure or bladder problems.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/who-can-and-cannot-take-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[1].body",
+  "sentence": "It widens blood vessels, which lowers blood pressure.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/common-questions-about-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[1].body",
+  "sentence": "It also relaxes the muscle around the bladder and prostate, which makes it easier to pee.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/common-questions-about-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[1].body",
+  "sentence": "The NHS says doxazosin can generally be taken long term, and works best that way.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/common-questions-about-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[2].body",
+  "sentence": "Other common side effects include a spinning feeling and cold or flu-like symptoms.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/side-effects-of-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[2].body",
+  "sentence": "Alcohol can make dizziness worse.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/side-effects-of-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[2].body",
+  "sentence": "If side effects are a problem, a doctor may be able to prescribe a different medicine.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/side-effects-of-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "The NHS says it is not suitable for people who have had an allergic reaction to doxazosin or similar medicines.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/who-can-and-cannot-take-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "These similar medicines include alfuzosin, prazosin, tamsulosin and terazosin.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/who-can-and-cannot-take-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "It is also unsuitable for people with low blood pressure that causes dizziness on standing.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/who-can-and-cannot-take-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "Problems such as not feeling the urge to pee, or not producing urine, are on the list too.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/who-can-and-cannot-take-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "With an enlarged prostate, low blood pressure, bladder stones, a urinary blockage or infection also matter.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/who-can-and-cannot-take-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.sections[4].body",
+  "sentence": "Clarithromycin, antifungals, HIV medicines and some other blood pressure medicines may not mix well with it.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/who-can-and-cannot-take-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.faqs[4].a",
+  "sentence": "The NHS says there is no need to stop sport while taking doxazosin.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/common-questions-about-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.faqs[4].a",
+  "sentence": "Eating normally is fine.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/common-questions-about-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
+ },
+ {
+  "where": "article.faqs[4].a",
+  "sentence": "It does not affect contraception, although combined hormonal methods are often not recommended with high blood pressure.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/doxazosin/common-questions-about-doxazosin/"
+  ],
+  "note": "NHS page excerpt",
+  "pass": "topup"
  }
 ]
