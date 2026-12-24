@@ -1,0 +1,807 @@
+{
+ "id": "nefopam",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 42,
+  "textbook": 3,
+  "unsupported": 52,
+  "wrong": 0,
+  "unsafe": 2,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c001",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "edited",
+   "newSentence": "Nefopam is a prescription painkiller for moderate pain that is not an opioid."
+  },
+  {
+   "id": "c002",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says to call 999 for a seizure, sudden confusion, fainting or signs of a serious allergic reaction."
+  },
+  {
+   "id": "c003",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "Non-opioid painkiller"
+  },
+  {
+   "id": "c004",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "edited",
+   "newSentence": "Moderate pain, for example after an operation, dental pain, joint pain or muscle pain."
+  },
+  {
+   "id": "c005",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "edited",
+   "newSentence": "Pain from a serious injury or from cancer."
+  },
+  {
+   "id": "c006",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c007",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "Nefopam is a painkiller that is not an opioid."
+  },
+  {
+   "id": "c008",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "It is used to relieve both short-term and long-lasting pain."
+  },
+  {
+   "id": "c009",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c010",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "kept",
+   "newSentence": "Feeling or being sick."
+  },
+  {
+   "id": "c011",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "kept",
+   "newSentence": "Dizziness or drowsiness."
+  },
+  {
+   "id": "c012",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c013",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c014",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "Rarely, pink pee, which the NHS says is harmless and does not last long."
+  },
+  {
+   "id": "c015",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "edited",
+   "newSentence": "Swelling of the lips, mouth, throat or tongue, a tight throat, or struggling to breathe: the NHS says to call 999."
+  },
+  {
+   "id": "c016",
+   "classification": "unsafe",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "A seizure, sudden confusion, fainting or being unconscious: the NHS says to call 999."
+  },
+  {
+   "id": "c017",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "kept",
+   "newSentence": "Seeing things that are not there, or a fast heartbeat: the NHS says to stop taking nefopam and call a doctor or 111 straight away."
+  },
+  {
+   "id": "c018",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c019",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "edited",
+   "newSentence": "Liver or kidney problems, difficulty peeing and angle closure glaucoma are also reasons it may not be suitable."
+  },
+  {
+   "id": "c020",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.medicines.org.uk/emc/product/11685/pil",
+   "action": "kept",
+   "newSentence": "The leaflet says not to take it with MAOI antidepressants."
+  },
+  {
+   "id": "c021",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c022",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "It is generally not recommended for older people because of the risk of confusion and hallucinations."
+  },
+  {
+   "id": "c023",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.medicines.org.uk/emc/product/11685/pil",
+   "action": "edited",
+   "newSentence": "A patient leaflet says it should not be taken in pregnancy or while breastfeeding."
+  },
+  {
+   "id": "c024",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "kept",
+   "newSentence": "Long-term use can rarely lead to addiction."
+  },
+  {
+   "id": "c025",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c026",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "Nefopam is a painkiller available on prescription only."
+  },
+  {
+   "id": "c027",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "The NHS describes it as a treatment for moderate pain, such as pain after surgery, dental pain, joint pain or cancer pain."
+  },
+  {
+   "id": "c028",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c029",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "edited",
+   "newSentence": "It is used to relieve both short-term and long-lasting pain."
+  },
+  {
+   "id": "c030",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "edited",
+   "newSentence": "It is not for the pain of a heart attack."
+  },
+  {
+   "id": "c031",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c032",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c033",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c034",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.medicines.org.uk/emc/product/11685/pil",
+   "action": "kept",
+   "newSentence": "Nefopam comes as tablets."
+  },
+  {
+   "id": "c035",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c036",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c037",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c038",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c039",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says the aim is the lowest dose for the shortest time that controls symptoms."
+  },
+  {
+   "id": "c040",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/how-and-when-to-take-nefopam/",
+   "action": "kept",
+   "newSentence": "If a dose is missed, the NHS says to take it on remembering, unless the next one is nearly due."
+  },
+  {
+   "id": "c041",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/how-and-when-to-take-nefopam/",
+   "action": "kept",
+   "newSentence": "It says not to take two doses to make up for a missed one."
+  },
+  {
+   "id": "c042",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "edited",
+   "newSentence": "Common side effects include feeling sick and dizziness."
+  },
+  {
+   "id": "c043",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c044",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "edited",
+   "newSentence": "Drowsiness can also happen, and rarely pee may turn pink, which is harmless and passes."
+  },
+  {
+   "id": "c045",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "kept",
+   "newSentence": "The NHS says not to drive or use machinery while drowsy or dizzy."
+  },
+  {
+   "id": "c046",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 if the lips, mouth, throat or tongue suddenly swell, or breathing is difficult."
+  },
+  {
+   "id": "c047",
+   "classification": "unsafe",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "It also says to call 999 for a seizure, sudden confusion, fainting or being unconscious."
+  },
+  {
+   "id": "c048",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "kept",
+   "newSentence": "For hallucinations or a fast heartbeat, the NHS says to stop taking nefopam and call a doctor or 111 straight away."
+  },
+  {
+   "id": "c049",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "kept",
+   "newSentence": "For any other serious side effect, it says to call 111."
+  },
+  {
+   "id": "c050",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "kept",
+   "newSentence": "Most adults and children aged 12 and over can take it."
+  },
+  {
+   "id": "c051",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "edited",
+   "newSentence": "It may not suit anyone who has had an allergic reaction to it, or who has epilepsy or has had a seizure."
+  },
+  {
+   "id": "c052",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "edited",
+   "newSentence": "Liver or kidney problems, difficulty peeing and angle closure glaucoma are also reasons it may not be suitable."
+  },
+  {
+   "id": "c053",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.medicines.org.uk/emc/product/11685/pil",
+   "action": "kept",
+   "newSentence": "Leaflets say people taking MAOI antidepressants should not take it."
+  },
+  {
+   "id": "c054",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c055",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.medicines.org.uk/emc/product/11685/pil",
+   "action": "edited",
+   "newSentence": "A patient leaflet says it should not be taken during pregnancy or while breastfeeding."
+  },
+  {
+   "id": "c056",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/pregnancy-breastfeeding-and-fertility-while-taking-nefopam/",
+   "action": "edited",
+   "newSentence": "In pregnancy, the NHS pregnancy page says it is not usually recommended, while the main NHS page says a doctor may recommend it if the benefits outweigh the risks."
+  },
+  {
+   "id": "c057",
+   "classification": "textbook",
+   "evidence": "plain undisputed fact, not re-retrieved",
+   "url": "",
+   "action": "kept",
+   "newSentence": "A doctor or pharmacist can advise on an individual case."
+  },
+  {
+   "id": "c058",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/how-and-when-to-take-nefopam/",
+   "action": "edited",
+   "newSentence": "Too much nefopam can be dangerous."
+  },
+  {
+   "id": "c059",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "An overdose can cause hallucinations and a very fast heartbeat."
+  },
+  {
+   "id": "c060",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "kept",
+   "newSentence": "Anyone who has taken too much and feels unwell is told to call 999 or go to A&E."
+  },
+  {
+   "id": "c061",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c062",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "kept",
+   "newSentence": "Long-term use can rarely lead to addiction."
+  },
+  {
+   "id": "c063",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says to talk to a doctor before stopping, who may reduce the amount gradually to prevent withdrawal symptoms."
+  },
+  {
+   "id": "c064",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c065",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c066",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "No."
+  },
+  {
+   "id": "c067",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c068",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "kept",
+   "newSentence": "It is still a prescription medicine with its own risks, including dizziness, sickness and, rarely, dependence."
+  },
+  {
+   "id": "c069",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c070",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says nefopam can rarely colour the pee pink."
+  },
+  {
+   "id": "c071",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "kept",
+   "newSentence": "This is harmless and does not last long."
+  },
+  {
+   "id": "c072",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/side-effects-of-nefopam/",
+   "action": "edited",
+   "newSentence": "Common side effects include feeling sick and dizziness."
+  },
+  {
+   "id": "c073",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c074",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c075",
+   "classification": "textbook",
+   "evidence": "plain undisputed fact, not re-retrieved",
+   "url": "",
+   "action": "kept",
+   "newSentence": "A pharmacist or doctor can say whether to combine them for a particular person."
+  },
+  {
+   "id": "c076",
+   "classification": "textbook",
+   "evidence": "plain undisputed fact, not re-retrieved",
+   "url": "",
+   "action": "kept",
+   "newSentence": "It helps to tell them about every medicine, herbal remedy and supplement being taken."
+  },
+  {
+   "id": "c077",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c078",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c079",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c080",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "Non-opioid painkiller"
+  },
+  {
+   "id": "c081",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "Prescription only in the UK"
+  },
+  {
+   "id": "c082",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "kept",
+   "newSentence": "Acupan"
+  },
+  {
+   "id": "c083",
+   "classification": "unsupported",
+   "evidence": "not supported as written by second-pass retrieval",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c084",
+   "classification": "supported",
+   "evidence": "second-pass search result text; summaries blend pages, so URL attribution is the best match",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "kept",
+   "newSentence": "Most adults and children aged 12 and over"
+  },
+  {
+   "id": "c085",
+   "classification": "unsupported",
+   "evidence": "reworded to the retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "Swelling, breathing difficulty, seizure, fainting or sudden confusion: the NHS says to call 999"
+  },
+  {
+   "id": "c086",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "Long-term pain when weaker painkillers no longer work."
+  },
+  {
+   "id": "c087",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says people who have epilepsy, or have ever had a seizure, may not be able to take nefopam."
+  },
+  {
+   "id": "c088",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says it is not for pain caused by a heart attack."
+  },
+  {
+   "id": "c089",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "The main NHS page says it is not recommended while breastfeeding."
+  },
+  {
+   "id": "c090",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says it is best used at the lowest dose for the shortest time that controls symptoms."
+  },
+  {
+   "id": "c091",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/common-questions-about-nefopam/",
+   "action": "edited",
+   "newSentence": "It can also be used for long-term pain when weaker painkillers no longer work."
+  },
+  {
+   "id": "c092",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/who-can-and-cannot-take-nefopam/",
+   "action": "edited",
+   "newSentence": "Liver or kidney problems, angle closure glaucoma and difficulty peeing also need checking."
+  },
+  {
+   "id": "c093",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/pregnancy-breastfeeding-and-fertility-while-taking-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS pregnancy page says there is little information about effects on the baby, so it is not usually recommended in pregnancy."
+  },
+  {
+   "id": "c094",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "The main NHS page says a doctor may recommend it if the benefits outweigh the risks."
+  },
+  {
+   "id": "c095",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "NHS pages also differ on breastfeeding."
+  },
+  {
+   "id": "c096",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "The main page says it is not recommended, while the pregnancy page says it can be taken if a doctor says it is needed."
+  },
+  {
+   "id": "c097",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS says to contact 111 for advice now after taking more than prescribed, even without symptoms."
+  },
+  {
+   "id": "c098",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.lancashireandsouthcumbriaformulary.nhs.uk/docs/files/Nefopam%20New%20Medicine%20Assessment%20QC.pdf",
+   "action": "edited",
+   "newSentence": "A formulary assessment notes that cases of dependence and misuse have been reported."
+  },
+  {
+   "id": "c099",
+   "classification": "supported",
+   "evidence": "added by second pass from retrieved text",
+   "url": "https://www.nhs.uk/medicines/nefopam/about-nefopam/",
+   "action": "edited",
+   "newSentence": "The NHS describes it as a non-opioid painkiller."
+  }
+ ],
+ "notes": "NHS pages disagree on pregnancy and breastfeeding; stated. Cut unretrieved: onset, numbness/shaking/blurred vision, tricyclic/anticholinergic cautions, NICE chronic pain statements. 999 extended to fainting/unconscious (main NHS page). Acupan from search summary only."
+}

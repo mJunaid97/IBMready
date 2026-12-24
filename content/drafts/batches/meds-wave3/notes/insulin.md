@@ -1,0 +1,4 @@
+- No plain contradiction found. NHS insulin page (summary) also lists lower-leg swelling and diabetic retinopathy, absent from existing side effects.
+- Existing common side effect text holds "15-20 g" and cautions hold "4 weeks" (pre-existing).
+- Pump and some injection-device sentences came from blended results (NHS page plus trust pages) but are cited to nhs.uk/medicines/insulin/; second pass must confirm. Same for driving and injection-site sentences.
+- 999 glucagon advice is cited to NHS 111 Wales.

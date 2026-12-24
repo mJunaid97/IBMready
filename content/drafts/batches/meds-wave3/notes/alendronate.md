@@ -1,0 +1,4 @@
+- Existing fields say review is "usually 5 years" (onset, cautions). NHS side effects page (https://www.nhs.uk/medicines/alendronic-acid/side-effects-of-alendronic-acid/), as summarised: "Your doctor reviews the balance of benefits and risks after 3 to 5 years." Not changed (article gives no number).
+- Same page (summary) mentions rare bone damage in the ear with use over 2 years; existing side effects omit it. Article mentions it; the second pass should confirm.
+- Existing monitoring "Bone density scan every 3-5 years": not found in retrieved text.
+- Existing howItWorks/regimenNote hold doses and figures (pre-existing).

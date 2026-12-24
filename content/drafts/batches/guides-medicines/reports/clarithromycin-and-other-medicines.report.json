@@ -1,0 +1,363 @@
+{
+ "id": "clarithromycin-and-other-medicines",
+ "searchesUsed": 7,
+ "counts": {
+  "supported": 25,
+  "textbook": 2,
+  "unsupported": 16,
+  "wrong": 3,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "supported",
+   "evidence": "NHS SE/patient pages: nausea, stomach cramps, diarrhoea most common; NHS interactions page lists statins and warfarin.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+   "action": "kept"
+  },
+  {
+   "id": "c02",
+   "classification": "unsupported",
+   "evidence": "About-page list (pneumonia, cellulitis) not re-retrieved; Pharmacy First PGD titles cover sore throat, sinusitis, otitis media, impetigo, insect bites; NHS-area H. pylori guidance includes clarithromycin.",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-7c.-acute-otitis-media-clarithromycin-patient-group-direction-pharmacy-first.pdf",
+   "action": "edited",
+   "newSentence": "NHS England pharmacy documents cover clarithromycin for infections such as sore throat, sinusitis, ear infections and impetigo, and it is also used to treat H. pylori."
+  },
+  {
+   "id": "c03",
+   "classification": "unsupported",
+   "evidence": "NHS common effects confirmed; MedlinePlus taste not re-retrieved. Pharmacy First PGDs list 'Taste altered' among SPC/BNF very common or common effects.",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-7c.-acute-otitis-media-clarithromycin-patient-group-direction-pharmacy-first.pdf",
+   "action": "edited",
+   "newSentence": "The NHS lists feeling or being sick, stomach cramps and diarrhoea among common side effects; UK clinical documents also list altered taste."
+  },
+  {
+   "id": "c04",
+   "classification": "wrong",
+   "evidence": "NHS interactions excerpt names epilepsy medicines (carbamazepine, phenytoin), warfarin or ticagrelor, statins; 'some heart medicines' is not on the NHS list (they come from the SmPC).",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "The NHS lists medicines that can cause problems with clarithromycin, including statins such as simvastatin or atorvastatin, warfarin, and epilepsy medicines."
+  },
+  {
+   "id": "c05",
+   "classification": "supported",
+   "evidence": "Who can and cannot take: heart rhythm problems, low potassium or magnesium.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/who-can-and-cannot-take-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c06",
+   "classification": "supported",
+   "evidence": "SE: contact a doctor or call 111 for faster or irregular heartbeat; 999 for anaphylaxis signs. INT: tell your doctor or pharmacist.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "edited",
+   "newSentence": "A pharmacist or GP can advise on side effects and other medicines; the NHS says contact a doctor or NHS 111 for a racing heartbeat and call 999 for signs of a serious allergic reaction."
+  },
+  {
+   "id": "c07",
+   "classification": "supported",
+   "evidence": "Pharmacy First PGDs treat macrolide allergy as an exclusion for clarithromycin (classifying it as a macrolide).",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-7c.-acute-otitis-media-clarithromycin-patient-group-direction-pharmacy-first.pdf",
+   "action": "edited",
+   "newSentence": "Clarithromycin belongs to a group of antibiotics called macrolides."
+  },
+  {
+   "id": "c08",
+   "classification": "unsupported",
+   "evidence": "Mechanism (stopping bacterial growth) not in any second-pass excerpt.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/common-questions-about-clarithromycin/",
+   "action": "removed"
+  },
+  {
+   "id": "c09",
+   "classification": "textbook",
+   "evidence": "Plain undisputed fact.",
+   "url": "",
+   "action": "kept"
+  },
+  {
+   "id": "c10",
+   "classification": "unsupported",
+   "evidence": "Azithromycin/erythromycin working the same way not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/common-questions-about-clarithromycin/",
+   "action": "removed"
+  },
+  {
+   "id": "c11",
+   "classification": "unsupported",
+   "evidence": "Macrolides for chest/skin infections and STIs not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/common-questions-about-clarithromycin/",
+   "action": "removed"
+  },
+  {
+   "id": "c12",
+   "classification": "unsupported",
+   "evidence": "About-page indications not re-retrieved; PGD titles name sore throat, sinusitis, acute otitis media, impetigo, infected insect bites.",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-7c.-acute-otitis-media-clarithromycin-patient-group-direction-pharmacy-first.pdf",
+   "action": "edited",
+   "newSentence": "NHS England Pharmacy First documents cover clarithromycin for conditions including sore throat, sinusitis, ear infections, impetigo and infected insect bites."
+  },
+  {
+   "id": "c13",
+   "classification": "unsupported",
+   "evidence": "Not re-retrieved; Pharmacy First PGDs allow supply without a GP prescription, so the claim is at best incomplete.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/about-clarithromycin/",
+   "action": "removed"
+  },
+  {
+   "id": "c14",
+   "classification": "supported",
+   "evidence": "PGDs suggest clarithromycin mainly when penicillin-type drugs are unsuitable; GM guideline recommends clarithromycin for penicillin allergy.",
+   "url": "https://gmmmg.nhs.uk/wp-content/uploads/2026/10/GM_Antimicrobial_Guideline_v17_FINAL_Oct-2026.pdf",
+   "action": "edited",
+   "newSentence": "NHS guidance mainly suggests clarithromycin when penicillin-type antibiotics are not suitable, for example because of a penicillin allergy."
+  },
+  {
+   "id": "c15",
+   "classification": "supported",
+   "evidence": "Nottinghamshire NHS H. pylori eradication guideline includes clarithromycin; 'can cause stomach ulcers' not in retrieved text, so dropped.",
+   "url": "https://www.nottsapc.nhs.uk/media/ywedjlbg/eradication-of-helicobacter-pylori.pdf",
+   "action": "edited",
+   "newSentence": "Clarithromycin is also used to treat Helicobacter pylori (H. pylori), a type of bacteria that can infect the stomach."
+  },
+  {
+   "id": "c16",
+   "classification": "supported",
+   "evidence": "NHS sources: PPI plus two antibiotics (triple therapy). NHS stomach-ulcer page itself not returned, so attribution moved to NHS guidance.",
+   "url": "https://www.nottsapc.nhs.uk/media/ywedjlbg/eradication-of-helicobacter-pylori.pdf",
+   "action": "edited",
+   "newSentence": "NHS guidance describes treatment as a proton pump inhibitor, often shortened to PPI, taken together with two antibiotics."
+  },
+  {
+   "id": "c17",
+   "classification": "textbook",
+   "evidence": "Plain definition of a PPI.",
+   "url": "",
+   "action": "kept"
+  },
+  {
+   "id": "c18",
+   "classification": "unsupported",
+   "evidence": "'Most often used' not stated; Notts guideline: PPI + amoxicillin + clarithromycin first line, metronidazole substituted for amoxicillin in penicillin allergy.",
+   "url": "https://www.nottsapc.nhs.uk/media/ywedjlbg/eradication-of-helicobacter-pylori.pdf",
+   "action": "edited",
+   "newSentence": "Local NHS guidance names amoxicillin and clarithromycin as a usual first pairing, with metronidazole used instead of amoxicillin for people allergic to penicillin."
+  },
+  {
+   "id": "c19",
+   "classification": "unsupported",
+   "evidence": "Re-testing not in excerpt; guideline describes a second-line regimen if symptoms persist, swapping the antibiotic.",
+   "url": "https://www.nottsapc.nhs.uk/media/ywedjlbg/eradication-of-helicobacter-pylori.pdf",
+   "action": "edited",
+   "newSentence": "If the first treatment does not work, the guidance describes a second combination that uses a different antibiotic."
+  },
+  {
+   "id": "c20",
+   "classification": "supported",
+   "evidence": "SE: common side effects include feeling or being sick, stomach cramps, diarrhoea.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "edited",
+   "newSentence": "The NHS lists feeling or being sick, stomach cramps and diarrhoea among the common side effects of clarithromycin."
+  },
+  {
+   "id": "c21",
+   "classification": "supported",
+   "evidence": "SE page carries headache advice under common side effects (rest, drink fluids, see a doctor if severe or persistent); PGD also lists headache.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c22",
+   "classification": "unsupported",
+   "evidence": "MedlinePlus not re-retrieved. NHS patient pages do not list taste changes; Pharmacy First PGDs list 'Taste altered' from SPC/BNF.",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-7c.-acute-otitis-media-clarithromycin-patient-group-direction-pharmacy-first.pdf",
+   "action": "edited",
+   "newSentence": "NHS England documents for pharmacists, drawing on the product information, also list altered taste among the common side effects."
+  },
+  {
+   "id": "c23",
+   "classification": "supported",
+   "evidence": "SE: dizziness is common; do not drive, ride a bike or operate machinery until it stops.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "edited",
+   "newSentence": "The NHS says clarithromycin can make some people dizzy, and that people affected should not drive, ride a bike or use machinery until it passes."
+  },
+  {
+   "id": "c24",
+   "classification": "supported",
+   "evidence": "SE: bloody or mucus-containing diarrhoea is serious; contact a doctor or call 111.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "edited",
+   "newSentence": "Diarrhoea with blood or mucus in it is listed as a serious side effect that needs a doctor or NHS 111."
+  },
+  {
+   "id": "c25",
+   "classification": "unsupported",
+   "evidence": "'Up to two months after' not in any second-pass excerpt (MedlinePlus/About not re-retrieved).",
+   "url": "https://medlineplus.gov/druginfo/meds/a692005.html",
+   "action": "removed"
+  },
+  {
+   "id": "c26",
+   "classification": "supported",
+   "evidence": "CQ: vomiting, or diarrhoea lasting more than 24 hours, may stop the combined or progestogen-only pill from protecting (time threshold omitted).",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/common-questions-about-clarithromycin/",
+   "action": "edited",
+   "newSentence": "The NHS also says that being sick or long-lasting diarrhoea can stop the combined or progestogen-only pill from protecting against pregnancy."
+  },
+  {
+   "id": "c27",
+   "classification": "supported",
+   "evidence": "INT page lists medicines that can cause problems.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "The NHS has a page on taking clarithromycin with other medicines and lists a number that can cause problems."
+  },
+  {
+   "id": "c28",
+   "classification": "supported",
+   "evidence": "INT: warfarin or ticagrelor, used to help prevent blood clots; a statin to lower cholesterol such as simvastatin or atorvastatin.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+   "action": "kept"
+  },
+  {
+   "id": "c29",
+   "classification": "wrong",
+   "evidence": "NHS INT excerpt names only epilepsy medicines (carbamazepine, phenytoin), anticoagulants and statins; ivabradine, ranolazine, colchicine, domperidone, oral midazolam (contraindicated) and digoxin, theophylline (monitoring) come from emc SmPC excerpts, not the NHS list.",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": "The NHS list also includes epilepsy medicines such as carbamazepine or phenytoin, and it says the list is not complete: the leaflet in the medicine packet gives the full list. UK product information for clarithromycin names further medicines, including ivabradine, ranolazine, colchicine, domperidone, some forms of midazolam, digoxin and theophylline."
+  },
+  {
+   "id": "c30",
+   "classification": "supported",
+   "evidence": "SmPC: contraindicated with simvastatin and lovastatin (myopathy, rhabdomyolysis).",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": "It says clarithromycin must not be used together with simvastatin, so simvastatin is suspended if a course of clarithromycin cannot be avoided."
+  },
+  {
+   "id": "c31",
+   "classification": "wrong",
+   "evidence": "SmPC: suspension applies to simvastatin/lovastatin; for other statins it suggests considering a statin not dependent on CYP3A (e.g. fluvastatin), not a pause. Merged into the simvastatin sentence.",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": "It says clarithromycin must not be used together with simvastatin, so simvastatin is suspended if a course of clarithromycin cannot be avoided."
+  },
+  {
+   "id": "c32",
+   "classification": "supported",
+   "evidence": "SmPC: risk of serious haemorrhage and significant INR elevations with warfarin; INR monitored frequently.",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": "It also says clarithromycin can raise the INR, a blood test result that shows how long blood takes to clot, which brings a risk of serious bleeding in people taking warfarin, so the INR is checked often."
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "evidence": "INT: may not mix well with herbal remedies, St John's wort named. SmPC 4359: St John's wort as CYP3A inducer may give sub-therapeutic clarithromycin levels and reduced efficacy.",
+   "url": "https://www.medicines.org.uk/emc/product/4359/smpc",
+   "action": "edited",
+   "newSentence": "The NHS says clarithromycin may not mix well with some herbal remedies, naming St John's wort, and UK product information says St John's wort can make clarithromycin less effective."
+  },
+  {
+   "id": "c34",
+   "classification": "supported",
+   "evidence": "INT: tell your doctor or pharmacist about other medicines, herbal remedies, vitamins or supplements.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "A pharmacist or GP can check other medicines, including herbal remedies, vitamins and supplements, against clarithromycin."
+  },
+  {
+   "id": "c35",
+   "classification": "supported",
+   "evidence": "WHO: heart rhythm problems.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/who-can-and-cannot-take-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c36",
+   "classification": "unsupported",
+   "evidence": "WHO lists low potassium/magnesium and myasthenia gravis, but 'which clarithromycin can make worse' not in excerpt.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/who-can-and-cannot-take-clarithromycin/",
+   "action": "edited",
+   "newSentence": "It also lists low levels of potassium or magnesium in the blood, and myasthenia gravis, a condition that causes muscle weakness."
+  },
+  {
+   "id": "c37",
+   "classification": "unsupported",
+   "evidence": "PGD QT text not re-retrieved; SmPC excerpt: domperidone contraindicated as co-use may cause QT prolongation and cardiac arrhythmias.",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": "UK product information says using clarithromycin with some medicines, such as domperidone, can lead to a change in the heart's electrical activity called QT prolongation and to heart rhythm problems."
+  },
+  {
+   "id": "c38",
+   "classification": "unsupported",
+   "evidence": "PGD exclusions for QT history not re-retrieved.",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2023/11/PRN01010-7c.-acute-otitis-media-clarithromycin-patient-group-direction-pharmacy-first.pdf",
+   "action": "removed"
+  },
+  {
+   "id": "c39",
+   "classification": "supported",
+   "evidence": "SE: faster or irregular heartbeat, contact a doctor or 111.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c40",
+   "classification": "unsupported",
+   "evidence": "WHO excerpt: allergy, pregnancy, breastfeeding, liver or kidney problems, phenylketonuria (aspartame in some liquids); past antibiotic-associated diarrhoea not in excerpt.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/who-can-and-cannot-take-clarithromycin/",
+   "action": "edited",
+   "newSentence": "Other situations the NHS lists include liver or kidney problems, pregnancy or breastfeeding, a past allergic reaction, and phenylketonuria, because some liquid brands contain the sweetener aspartame."
+  },
+  {
+   "id": "c41",
+   "classification": "supported",
+   "evidence": "SE: serious side effects rare (less than 1 in 1,000).",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c42",
+   "classification": "supported",
+   "evidence": "SE: contact a doctor or call 111 for faster/irregular heartbeat, pale poo, yellowing of eyes or skin.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c43",
+   "classification": "supported",
+   "evidence": "SE: severe stomach or back pain (possible pancreatitis).",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c44",
+   "classification": "supported",
+   "evidence": "SE: call 999 for swelling of lips, mouth, throat or tongue, difficult breathing, tight throat.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "kept"
+  },
+  {
+   "id": "c45",
+   "classification": "unsupported",
+   "evidence": "'Do not drive yourself to A&E' not in second-pass excerpt.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/side-effects-of-clarithromycin/",
+   "action": "removed"
+  },
+  {
+   "id": "c46",
+   "classification": "supported",
+   "evidence": "INT: tell your doctor or pharmacist.",
+   "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+   "action": "kept"
+  }
+ ],
+ "notes": "Second pass, 7 searches. Taste changes: NHS patient pages (side effects, about) did not list taste changes in any second-pass excerpt; a search summary said explicitly that taste changes appear only in NHS England Pharmacy First PGDs ('Taste altered', from SPC/BNF). So the site's own claim that the NHS lists taste changes is not supported for the NHS patient pages; the post attributes altered taste to NHS England pharmacist documents. Headache: supported weakly by a summary saying the NHS SE page carries headache advice; also in PGD list. Dizziness confirmed as common on NHS SE page. Interacting-medicines list: only epilepsy medicines (carbamazepine, phenytoin), warfarin/ticagrelor and statins are on the NHS page excerpt; the other named drugs come from emc SmPC excerpts and are now attributed to UK product information. Statin 'pause for other statins' was wrong (pause/suspension applies to simvastatin/lovastatin). Added (new, supported) sentences: thrush (NHS SE), NHS list incomplete/leaflet (INT). Removed MedlinePlus, About page and NHS stomach-ulcer page references (not re-retrieved); added PGD, GM guideline, Notts H. pylori guideline and SmPC 4359. Links: removed azithromycin, pneumonia and peptic-ulcer (no longer in text). Final body 694 words. Doubts: H. pylori details rest on one local NHS formulary (Notts); GM and Notts hosts may be unknown to the compiler (build note only)."
+}

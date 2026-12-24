@@ -1,0 +1,3 @@
+- NHS pages differ on the route for self-harm thoughts (999/A&E vs "call NHS 111" on one page, per search summary). Page uses NHS antidepressants wording: doctor straight away; 999/A&E if in danger.
+- Pregnancy: https://www.nhs.uk/medicines/paroxetine/ says can be used if needed; a formulary summary says NICE advises stopping when planning pregnancy. Human review needed.
+- "How SSRIs work" sentence cites the NHS escitalopram common-questions page (class statement).

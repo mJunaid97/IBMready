@@ -1,0 +1,3 @@
+- OTC/prescription status rests on a local NHS formulary (BSW) summary; recheck.
+- UK brand Stexerol from the who-can search summary (formulary/NHS blend).
+- Class id 'vitamin-d-supplements' is new.

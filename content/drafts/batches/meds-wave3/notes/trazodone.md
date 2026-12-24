@@ -1,0 +1,5 @@
+- New drug class serotonin-antagonist-and-reuptake-inhibitors is in items/trazodone.json.
+- Main NHS page lists priapism without a time limit; the side-effects page gives a duration threshold (omitted: no cut-offs; wording "long-lasting").
+- Route for jaundice/bruising/infections/heartbeat/urination ("doctor or NHS 111") is inferred from a blended summary: second pass should re-check https://www.nhs.uk/medicines/trazodone/side-effects-of-trazodone/.
+- Monitoring sentence rests on a formulary result of uncertain attribution.
+- StatPearls chapters differ on how much reuptake inhibition matters.

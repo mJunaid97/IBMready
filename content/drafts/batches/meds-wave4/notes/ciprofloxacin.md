@@ -1,0 +1,4 @@
+- New class `fluoroquinolones`; check no other task (e.g. levofloxacin) adds it.
+- MHRA restriction sentence quoted exactly (GOV.UK Drug Safety Update, January 2024). Includes the MHRA's "older than 60" caution (an age figure; second pass to decide).
+- Crisis line sentence (999 / NHS 111 mental health option / Samaritans 116 123) is the site's required wording, not from a search excerpt.
+- "Stop and contact a doctor immediately" for tendon/nerve symptoms: second pass should confirm the exact strength. Meningococcal-prevention use rests on an NHS Scotland leaflet.

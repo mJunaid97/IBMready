@@ -1,0 +1,428 @@
+{
+ "id": "clopidogrel-and-antiplatelet-medicines",
+ "searchesUsed": 7,
+ "counts": {
+  "supported": 30,
+  "textbook": 2,
+  "unsupported": 23,
+  "wrong": 0,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "supported",
+   "evidence": "NHS Common questions: makes platelets less sticky; taken daily stops them clumping into clots.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c02",
+   "classification": "unsupported",
+   "evidence": "'Works on clotting proteins' not in retrieved text; NHS Anticoagulant medicines/MedlinePlus only say anticoagulants slow clotting (blood takes longer to clot), separate from antiplatelets.",
+   "url": "https://www.nhs.uk/medicines/anticoagulants/",
+   "action": "edited",
+   "newSentence": "Warfarin, an anticoagulant, prevents clots in a different way."
+  },
+  {
+   "id": "c03",
+   "classification": "unsupported",
+   "evidence": "Retrieved: antiplatelets make platelets less sticky (BHF); anticoagulants: blood takes longer to clot; NHS lists low-dose aspirin as another clot-preventing medicine. 'Proteins that make blood clot' not retrieved.",
+   "url": "https://www.bhf.org.uk/informationsupport/treatments/medicine/antiplatelets",
+   "action": "edited",
+   "newSentence": "Antiplatelet medicines such as clopidogrel and low-dose aspirin make platelets less sticky, while anticoagulants such as warfarin slow down clotting in a different way."
+  },
+  {
+   "id": "c04",
+   "classification": "unsupported",
+   "evidence": "About clopidogrel list retrieved: heart attack, unstable angina, stroke or TIA, peripheral arterial disease, atrial fibrillation. Coronary stent and heart surgery not in retrieved text.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS lists uses after a heart attack or unstable angina, a stroke or mini-stroke (TIA), and in peripheral arterial disease and atrial fibrillation."
+  },
+  {
+   "id": "c05",
+   "classification": "unsupported",
+   "evidence": "NHS Side effects: nosebleeds, bruising more easily, heavier periods, bleeding that takes longer to stop. Bleeding gums not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS says bleeding more easily is the main side effect, such as nosebleeds, bruising more easily or heavier periods."
+  },
+  {
+   "id": "c06",
+   "classification": "supported",
+   "evidence": "NHS other medicines page: do not take aspirin for pain relief or ibuprofen unless a doctor says it's OK; paracetamol can be taken together with clopidogrel.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/",
+   "action": "kept"
+  },
+  {
+   "id": "c07",
+   "classification": "supported",
+   "evidence": "NHS: blood clots at previous rate usually within about a week of stopping; check with doctor or dentist before stopping for surgery/dental work.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c08",
+   "classification": "unsupported",
+   "evidence": "NHS Common questions: platelets are blood cells that clump into clots. 'Seal a break' not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "Platelets are tiny blood cells that clump together to form clots."
+  },
+  {
+   "id": "c09",
+   "classification": "unsupported",
+   "evidence": "Narrowed-vessel clot blocking flow to heart or brain not in any retrieved text this pass.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "removed"
+  },
+  {
+   "id": "c10",
+   "classification": "supported",
+   "evidence": "NHS Common questions: makes platelets less sticky. 'Slows the clotting process' not retrieved; dropped.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "Clopidogrel makes platelets less sticky, so they are less likely to clump together."
+  },
+  {
+   "id": "c11",
+   "classification": "supported",
+   "evidence": "NHS Common questions: taken daily, stops platelets clumping into unwanted clots, helping prevent heart attacks and strokes.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c12",
+   "classification": "unsupported",
+   "evidence": "NHS 111 Wales and BHF class it as an antiplatelet; 'only on prescription' not retrieved this pass.",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/a/article/antiplatelets,clopidogrel?print=1",
+   "action": "edited",
+   "newSentence": "Clopidogrel is a type of medicine called an antiplatelet."
+  },
+  {
+   "id": "c13",
+   "classification": "supported",
+   "evidence": "NHS Common questions (search summary): starts acting within an hour of a dose; you may not feel any different. Conflicts with site medications.json clopidogrel onset ('within hours of a loading dose, or over several days at the usual daily dose'); see notes.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c14",
+   "classification": "textbook",
+   "evidence": "Plain classification fact; NHS lists warfarin with other clot-preventing medicines and DOACs (other medicines page).",
+   "url": "https://www.nhs.uk/medicines/anticoagulants/",
+   "action": "kept"
+  },
+  {
+   "id": "c15",
+   "classification": "unsupported",
+   "evidence": "'Reduce the blood's ability to clot' not retrieved this pass; NHS anticoagulants point merged into c19 sentence.",
+   "url": "https://www.nhs.uk/medicines/anticoagulants/",
+   "action": "removed"
+  },
+  {
+   "id": "c16",
+   "classification": "unsupported",
+   "evidence": "'Act on clotting factors' not retrieved; summary only said 'interfere with different points in the clotting cascade' from an unnamed source.",
+   "url": "https://medlineplus.gov/bloodthinners.html",
+   "action": "removed"
+  },
+  {
+   "id": "c17",
+   "classification": "unsupported",
+   "evidence": "Warfarin/vitamin K mechanism not in retrieved text.",
+   "url": "https://www.nhs.uk/medicines/anticoagulants/",
+   "action": "removed"
+  },
+  {
+   "id": "c18",
+   "classification": "unsupported",
+   "evidence": "NHS pages list other medicines to prevent blood clots such as low-dose aspirin, warfarin and DOACs. Named DOACs list not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "The NHS names low-dose aspirin and anticoagulants such as warfarin among the other medicines that help prevent blood clots."
+  },
+  {
+   "id": "c19",
+   "classification": "supported",
+   "evidence": "NHS Anticoagulant medicines: often called blood-thinning medicines but don't actually make the blood thinner.",
+   "url": "https://www.nhs.uk/medicines/anticoagulants/",
+   "action": "edited",
+   "newSentence": "The NHS says anticoagulants are often called blood-thinning medicines, although they do not actually make the blood thinner."
+  },
+  {
+   "id": "c20",
+   "classification": "unsupported",
+   "evidence": "BHF antiplatelets page: antiplatelets do not thin your blood; make platelets less sticky. BHF clopidogrel page not retrieved this pass.",
+   "url": "https://www.bhf.org.uk/informationsupport/treatments/medicine/antiplatelets",
+   "action": "edited",
+   "newSentence": "The British Heart Foundation (BHF) says antiplatelets do not thin the blood either; they make platelets less sticky."
+  },
+  {
+   "id": "c21",
+   "classification": "supported",
+   "evidence": "MedlinePlus Blood Thinners: prevent clots forming; do not break up clots you already have but can stop them getting bigger.",
+   "url": "https://medlineplus.gov/bloodthinners.html",
+   "action": "edited",
+   "newSentence": "MedlinePlus, a US health information service, says these medicines stop clots forming but do not break up clots that are already there, although they can stop them getting bigger."
+  },
+  {
+   "id": "c22",
+   "classification": "unsupported",
+   "evidence": "'Not every one suits everyone, ask doctor or pharmacist why chosen' not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "removed"
+  },
+  {
+   "id": "c23",
+   "classification": "supported",
+   "evidence": "About clopidogrel: heart attack, unstable angina; NHS inform: acute coronary syndrome (minor heart attack or unstable angina). Original gloss not retrieved.",
+   "url": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS says clopidogrel may be prescribed after a heart attack or for unstable angina, which NHS inform groups together as acute coronary syndrome."
+  },
+  {
+   "id": "c24",
+   "classification": "unsupported",
+   "evidence": "Stroke/TIA retrieved; coronary stent not retrieved this pass.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "It is also used after a stroke or a transient ischaemic attack (TIA, sometimes called a mini-stroke)."
+  },
+  {
+   "id": "c25",
+   "classification": "unsupported",
+   "evidence": "PAD retrieved in NHS list; open heart and vascular surgery not retrieved. Gloss is plain definition.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS also lists peripheral arterial disease, where narrowed arteries reduce blood flow, usually to the legs."
+  },
+  {
+   "id": "c26",
+   "classification": "supported",
+   "evidence": "About clopidogrel list retrieved verbatim in summary: '... peripheral arterial disease · atrial fibrillation'. Only NHS source; other results do not mention it.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "It also lists atrial fibrillation, a type of irregular heartbeat, among its uses."
+  },
+  {
+   "id": "c27",
+   "classification": "unsupported",
+   "evidence": "'With or instead of low-dose aspirin' not retrieved; only a trust leaflet on combining with aspirin.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "removed"
+  },
+  {
+   "id": "c28",
+   "classification": "supported",
+   "evidence": "NHS: generally OK to take for a long time; works best if taken for many months or even years.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS describes clopidogrel as suitable for long-term use and says it works best when taken for many months or even years."
+  },
+  {
+   "id": "c29",
+   "classification": "supported",
+   "evidence": "NHS How and when to take clopidogrel: treatment may last a few weeks or months or be lifelong; doctor sets duration. Author's trust-leaflet basis replaced.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/how-and-when-to-take-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS says treatment may last a few weeks or months, or may be lifelong, and the doctor decides how long."
+  },
+  {
+   "id": "c30",
+   "classification": "supported",
+   "evidence": "NHS: main side effect is bleeding more easily.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c31",
+   "classification": "unsupported",
+   "evidence": "NHS Side effects: nosebleeds, bruising more easily, heavier periods, bleeding that takes longer to stop. Gums not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "edited",
+   "newSentence": "This can show as nosebleeds, bruising more easily, heavier periods, or cuts that take longer to stop bleeding."
+  },
+  {
+   "id": "c32",
+   "classification": "unsupported",
+   "evidence": "Retrieved: diarrhoea, stomach pain, indigestion; dizziness. Headaches, feeling sick, constipation not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "edited",
+   "newSentence": "Other side effects it lists include diarrhoea, stomach pain, indigestion and feeling dizzy."
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "evidence": "NHS Side effects: coughing or vomiting blood and a nosebleed that won't stop need A&E. 'Coffee grounds' not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS says to go to A&E for signs of serious bleeding, such as coughing up blood, vomiting blood, or a nosebleed that will not stop."
+  },
+  {
+   "id": "c34",
+   "classification": "unsupported",
+   "evidence": "Retrieved: sudden bad headache or head injury listed as warning signs that can raise risk of bleeding in the brain. A&E routing for headache and the confusion/slurred speech detail not retrieved.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "edited",
+   "newSentence": "It also lists a sudden bad headache or a head injury among serious problems, because clopidogrel can raise the risk of bleeding in the brain."
+  },
+  {
+   "id": "c35",
+   "classification": "supported",
+   "evidence": "Head injury supported but merged into c34 sentence.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "removed"
+  },
+  {
+   "id": "c36",
+   "classification": "supported",
+   "evidence": "NHS Side effects: call 999 for rapid swelling of lips, mouth or throat or trouble breathing (serious allergic reaction).",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c37",
+   "classification": "unsupported",
+   "evidence": "Retrieved: rare serious effects (<1 in 1,000) incl. blood in urine or stools, yellowing; 'need urgent care'. NHS inform 111 line not retrieved this pass.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS describes these serious side effects, such as blood in urine or stools or yellowing of the skin or eyes, as rare and as needing urgent medical advice."
+  },
+  {
+   "id": "c38",
+   "classification": "supported",
+   "evidence": "NHS: some medicines increase the chance of bleeding with clopidogrel.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/",
+   "action": "kept"
+  },
+  {
+   "id": "c39",
+   "classification": "supported",
+   "evidence": "NHS: no aspirin for pain relief or ibuprofen unless doctor says OK; paracetamol OK.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/",
+   "action": "kept"
+  },
+  {
+   "id": "c40",
+   "classification": "unsupported",
+   "evidence": "emc SmPC 5207: caution with heparin, NSAIDs incl. COX-2 inhibitors, SSRIs. Which PIL lists SSRIs is unclear (summary: 'a separate PIL version'), so cited the SmPC; NHS other medicines page also lists SSRIs such as citalopram.",
+   "url": "https://www.medicines.org.uk/emc/product/5207/smpc",
+   "action": "edited",
+   "newSentence": "UK product information for clopidogrel also advises caution with heparin, other anti-inflammatory painkillers (NSAIDs) and a group of antidepressants called SSRIs."
+  },
+  {
+   "id": "c41",
+   "classification": "supported",
+   "evidence": "SPS: avoid combined use with omeprazole or esomeprazole; lansoprazole, pantoprazole or rabeprazole preferred.",
+   "url": "https://sps.nhs.uk/articles/using-clopidogrel-with-proton-pump-inhibitors-ppis/",
+   "action": "kept"
+  },
+  {
+   "id": "c42",
+   "classification": "supported",
+   "evidence": "NHS: St John's wort can raise clopidogrel levels and bleeding risk; not enough information to say other remedies are safe.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/",
+   "action": "kept"
+  },
+  {
+   "id": "c43",
+   "classification": "supported",
+   "evidence": "NHS: grapefruit juice decreases effect, may not work as well.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c44",
+   "classification": "supported",
+   "evidence": "NHS other medicines page: tell doctor or pharmacist about every medicine, herbal remedy, vitamin or supplement.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "The NHS advises telling a doctor or pharmacist about every medicine, herbal remedy, vitamin or supplement being taken."
+  },
+  {
+   "id": "c45",
+   "classification": "supported",
+   "evidence": "Merged into c46.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "removed"
+  },
+  {
+   "id": "c46",
+   "classification": "supported",
+   "evidence": "NHS: may need to stop briefly before surgery or dental work; main side effect easier bleeding.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "The NHS says clopidogrel may need to be stopped for a short time before surgery or dental work, because of the bleeding risk."
+  },
+  {
+   "id": "c47",
+   "classification": "supported",
+   "evidence": "NHS: check with your doctor or dentist first.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "edited",
+   "newSentence": "It says to check with the doctor or dentist first, who will say whether a pause is needed."
+  },
+  {
+   "id": "c48",
+   "classification": "supported",
+   "evidence": "NHS warns stopping without medical advice raises heart attack/stroke risk (next sentence).",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c49",
+   "classification": "supported",
+   "evidence": "NHS: clotting returns to previous rate usually within about a week; raises risk of heart attacks or strokes.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c50",
+   "classification": "supported",
+   "evidence": "NHS: don't stop without talking to your doctor.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c51",
+   "classification": "unsupported",
+   "evidence": "No BHF clopidogrel text retrieved this pass.",
+   "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/medical/drug-cabinet/clopidogrel",
+   "action": "removed"
+  },
+  {
+   "id": "c52",
+   "classification": "supported",
+   "evidence": "NHS pages: tell/ask doctor or pharmacist.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "For questions about clopidogrel, its side effects or other medicines, the NHS points people to a doctor or pharmacist."
+  },
+  {
+   "id": "c53",
+   "classification": "textbook",
+   "evidence": "NHS inform 111 line not retrieved this pass; kept as plain service fact (route to care).",
+   "url": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/clopidogrel/",
+   "action": "edited",
+   "newSentence": "NHS 111 can give urgent medical advice, including when the GP practice is closed."
+  },
+  {
+   "id": "c54",
+   "classification": "supported",
+   "evidence": "NHS Side effects (confirmed): A&E for coughing/vomiting blood or nosebleed that won't stop (10-15 min); call 999 for serious allergic reaction signs.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/side-effects-of-clopidogrel/",
+   "action": "kept"
+  },
+  {
+   "id": "c55",
+   "classification": "unsupported",
+   "evidence": "Not in any retrieved text; generic.",
+   "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/",
+   "action": "removed"
+  }
+ ],
+ "notes": "7 searches used (budget 7). Onset: NHS Common questions (retrieved summary) says clopidogrel starts acting within an hour of a dose; the site's content/medications.json clopidogrel 'onset' says 'within hours of a loading dose, or over several days at the usual daily dose'. Kept the attributed NHS sentence; maintainer should reconcile the site record. Routes confirmed against NHS Side effects of clopidogrel: A&E for coughing/vomiting blood or a nosebleed that won't stop (10-15 min), 999 for swelling of lips/mouth/throat or breathing difficulty. A&E routing for sudden headache and NHS inform's 111 line were not retrieved; headache sentence reworded, 111 kept only as a textbook route. Atrial fibrillation: retrieved About clopidogrel list includes it, but no second source; kept. Duration now sourced to How and when to take clopidogrel (weeks, months or lifelong; doctor decides). Heparin/NSAIDs/SSRIs re-cited to emc SmPC 5207 since the PIL carrying SSRIs was unclear. 'Do not make blood thinner' re-attributed to NHS Anticoagulants; 'do not break up existing clots' to MedlinePlus. BHF clopidogrel page not retrieved, so its sentences were removed and reference dropped. Coronary stent and heart surgery uses not retrieved; removed (procedures link kept). One claim per first-pass ledger sentence."
+}

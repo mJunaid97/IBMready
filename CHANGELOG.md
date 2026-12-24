@@ -1,7 +1,153 @@
 # Changelog
 
-## Unreleased
+## v1.12.0 — 2026-12-22
 
+24 more medicines: 122 in all.
+
+- Blood pressure and heart: indapamide, bendroflumethiazide, doxazosin, atenolol, isosorbide mononitrate.
+- Infection and steroids: phenoxymethylpenicillin, cefalexin, ciprofloxacin, hydrocortisone.
+- Diabetes, thyroid, lungs: sitagliptin, linagliptin, carbimazole, tiotropium.
+- Supplements and contraception: ferrous fumarate, folic acid, colecalciferol, desogestrel.
+- Bladder, eye, gut, sleep, pain and sickness: oxybutynin, mirabegron, latanoprost, hyoscine butylbromide, melatonin, nefopam, cyclizine.
+- Every page went through the two-pass source check against search summaries. Source-verified, not clinically reviewed.
+- For review: where NHS pages disagree on 999 or 111, or on pregnancy and breastfeeding, the pages give the more urgent route or state both.
+
+## v1.11.0 — 2026-12-22
+
+More medicines and more depth.
+
+- 11 new medicine pages (rivaroxaban, edoxaban, dabigatran, candesartan, escitalopram, paroxetine, trazodone, famotidine, senna, macrogol, mebeverine), with four new drug classes: 98 medicines in all.
+- In-depth articles added to 12 medicine pages that had none (alendronate, allopurinol, azithromycin, beclometasone, clarithromycin, clopidogrel, furosemide, glyceryl trinitrate, inhaled corticosteroids, insulin, metoprolol, rosuvastatin).
+- 13 new medicine guides, including prednisolone, omeprazole, beta blockers, clopidogrel, GTN spray, furosemide, insulin, alendronic acid, allopurinol, clarithromycin, HRT, the flu vaccine and testosterone.
+- Every new page and article went through the two-pass source check. It is source-verified, not clinically reviewed.
+- About 200 reference links that had moved now point at their final addresses; two dead ones are gone.
+- For review: the apixaban and warfarin pages give NHS 111 for a head injury, while the new anticoagulant pages give A&E or 999 (NHS trust guidance). Attribution rests on search summaries, not full page text.
+
+## v1.10.5 — 2026-11-05
+
+Found by checking v1.10.4 against the deployed pages, page by page.
+
+- Seven test pages (blood glucose, urine protein, hormone tests, pregnancy test, Holter monitor, pulse oximetry, spirometry) use the older page layout, which had no place for guideline thresholds. v1.10.4 wrote their
+  sourced threshold records and cleared the review queue, but a reader saw none of them. The layout now has a *Guideline thresholds* section with each threshold, its country and its source, and urine protein shows
+  its three ACR bands. The other five of the twelve (kidney function tests, CRP, ECG, echocardiogram, ESR) and the earlier tests already showed theirs.
+- Smoke test: the spirometry, urine protein and blood glucose pages must show their thresholds table, and urine protein its bands.
+- Evidence trail: the news-mhra batch report keeps the follow-up session's addendum (two dropped briefs, aficamten and Inqlexzo, still awaiting a date check).
+
+## v1.10.4 — 2026-11-03
+
+Every actionable item left in the review queues is cleared, the shoulder joint is written, and the visuals that were not built before are in.
+
+- Shoulder Anatomy: the shoulder-girdle page covers the shoulder (glenohumeral) joint, the rotator cuff, the deltoid and the upper humerus as well as the clavicle and scapula (10 sections, about 1,800 words;
+  "shoulder anatomy" is searched about 39,000 times a month and the old page answered only "shoulder bones"). Written from retrieved NHS, StatPearls and OpenStax text, checked in three passes (the third
+  corrected four sentences, three of them urgent-care wording that named no route); the 3D page now highlights the humeri and the four rotator cuff muscles on each side.
+- Test cut-offs: the twelve test pages that quoted numbers without a sourced record now carry 47 sourced threshold records between them (UK guidance first, each with its country and source). Figures no
+  retrieved page gave were put into words: the 5.6 mmol/L impaired-fasting-glucose bound was the American value (WHO gives 6.1, NICE 5.5) and the page now says so; "double every two days", "20-25 IU/L", the 5-20 mg/L
+  "mildly raised" CRP band and the ESR "over 100" are gone as numbers. The COPD condition page says "post-bronchodilator" like the spirometry page.
+- UK availability notes for ten medicines (naproxen, esomeprazole, fexofenadine, sumatriptan, loperamide, lactulose, sildenafil, tadalafil, aciclovir, fluconazole): each record says what is sold without a prescription
+  and what is not. MHRA moved Nexium Control tablets to general sale in 2015, so esomeprazole gains an over-the-counter record.
+- Review queues: possible_active_ingredient_error, class_mapping_conflict, test_reference_range_risk, regulatory_status_conflict and sparse_public_page are empty (the combined pill is marked a combination product; amoxicillin's class text names
+  the penicillins). What remains needs a clinician (688 pages not yet clinically reviewed, the quarantined amlodipine record, the CPR and choking re-check) or is a backlog (catalogued test concepts without a page).
+- Ten thin drug-class pages deepened (triptans, 5-HT3 antagonists, dopamine-antagonist antiemetics, antimotility agents, osmotic laxatives, benzodiazepines, Z-drugs, nitroimidazoles, alpha blockers, 5-alpha reductase inhibitors):
+  summary, mechanism, class effects and cautions written from retrieved NHS, MedlinePlus, StatPearls and NICE text and checked in two passes (33 sentences reworded to what the sources say); four to twelve references each;
+  the protected safety fields (interactions, warnings, duplication rule) are unchanged.
+- First aid: the CPR and choking notices say what the 2025 Resuscitation Council UK edition changes (call 999 for any unresponsive person without first confirming abnormal breathing; updated choking advice). The sequences are untouched.
+- Anatomy snippets: 21 organ pages whose first sentence was too long for the answer-first rule (knee, foot, skull and pelvis among them) have a hand-written search description (`metaDescription`, checked by the compiler), and so
+  does Shoulder.
+- Visuals: **threshold bands** (the sourced thresholds of NT-proBNP, HbA1c, eGFR, CRP and urine ACR as one strip in order of value, above the table that holds their sources); **step flow** (the numbered steps of procedures
+  and first aid are joined by a line); **"Use this 3D preview on your site"** on every modelled organ page (HTML with a link back and the CC BY 4.0 credit the 3D data requires, with a copy button). Tables of four or more
+  columns keep their words whole and scroll inside their wrapper on a phone instead of being cut into letters.
+- Smoke test: threshold bands on the NT-proBNP page, the preview box on the heart page.
+
+## v1.10.3 — 2026-11-03
+
+SEO and speed: a page-by-page audit of the production build (836 pages, Lighthouse on seven templates, structured data, sitemaps, headers, internal links, Ahrefs)
+and what it found. The audit and its numbers are in `docs/seo/audit-2026-11-03.md`.
+
+- Head tags on every page: `<html lang="en-GB">` (it was `en`) and `inLanguage` `en-GB`, `og:locale` `en_GB`, robots `index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1`
+  (large previews allowed: the 3D preview image is the reason to click), and the RSS feed announced on every page of a production build, not only the blog. The 3D explorer has the
+  same rules and a `WebApplication` node.
+- `blog/post.html`, the query-URL template of the blog, was shipped as a page with no canonical, no h1 and no content; the other templates were removed at build time and
+  this one was missing from the list. It is removed and the smoke test fails if any template page is served.
+- Speed: the 3D preview image, the largest thing above the fold on every article page, loads eagerly at high priority instead of lazily; the home hero is WebP, 80 KB instead of 176 KB, with the
+  JPEG as fallback. A font preload was tried and left out: it made no difference with a compressing server and delayed the largest contentful paint by up to 1.4 s on a throttled phone without one.
+- Internal links: every blog post ends with *More guides and news* (the next and previous post on the same subject, then the posts that share the most linked pages), so no post is linked
+  from the hub alone (50 news briefs had two links in; the smoke test now requires three); the home page links the twelve conditions and twelve medicines in the hubs' "Start here" lists,
+  which were re-chosen from UK search volume (Ahrefs) weighted by how realistic a first-page result is for a new site (lupus, sinusitis, fibroids, slipped disc, hernia, thrush, IBS and peptic
+  ulcer rather than only the heavy head terms).
+- Titles written for what people type: hubs read *Health Conditions A–Z: Symptoms & Treatment*, *Medicines A–Z: Uses, Side Effects & Interactions* and so on instead of "[Name]: A–Z Guide";
+  the medicine title ends *Uses, Side Effects & How It Works* (the title builder drops trailing words first, and "[drug] side effects" is searched about a hundred times as often as
+  "[drug] mechanism of action"); Lupus, ACL injury and Diverticulitis lead with the phrase searched, the old names stay as aliases. The medicines hub description no longer ends "doses.".
+- The anatomy articles that went live in v1.10.1 are titled the same way: *Foot Skeleton Anatomy* is *Foot Anatomy* (searched 50,000 times a month; "foot bones" 40,000 is the first topic),
+  *Gallbladder & Bile Ducts Anatomy* (the title builder cut it to "…Anatomy: Gallbladder") is *Gallbladder Anatomy*, *Ligaments of the Uterus & Ovary Anatomy* (cut to "…Anatomy: Broad") is
+  *Uterine Ligaments Anatomy*, *Ureters Anatomy* is *Ureter Anatomy* like the other paired organs, and the prostate and pituitary titles lead with zones and hormones instead of "Position" and "Lobes".
+  The shoulder-girdle article does not cover the shoulder joint or rotator cuff, so it keeps its honest title; the shoulder joint is the largest anatomy search still unanswered (`docs/seo/keyword-research.md`).
+- A structured-data headline is at most 110 characters (one WHO brief had 111; the compiler now rejects a longer one).
+- Server rules: a `.git` directory in the web root (the pull script creates one) is never served; Markdown and JSON files carry `X-Robots-Tag: noindex`; `.webp` has its media type and cache lifetime.
+- Smoke test: `lang="en-GB"`, large-preview robots value, `og:locale`, feed link and headline length on every sitemap URL; every blog post linked from three pages;
+  no template page served.
+
+## v1.10.2 — 2026-11-03
+
+- Hubs: a prerendered section hub now fetches its filter data as soon as the browser is idle, so the first keystroke or
+  facet change filters immediately instead of waiting for the type, atlas and vocabulary files to download
+- QA: the smoke test waits for a hub or search filter to react rather than pausing a fixed 400 ms, and a sitemap URL
+  that does not answer within 45 s is retried once and recorded as a failure instead of ending the run (both found by
+  the live check of v1.10.1, which failed on timing, not on content)
+
+## v1.10.1 — 2026-11-03
+
+Second pass on the 146 pages deepened in October (CLINICAL.md 5.5), and the last eleven anatomy articles.
+
+- Verification: every sentence added to the 28 conditions, 16 tests, 7 imaging studies, 6 biomarkers, 13 procedures, 16
+  medicines, 16 drug classes, 4 first-aid topics, 30 physiology pages and 10 anatomy articles was re-checked against a
+  retrieved page from its cited publisher. 107 edits: 78 pages accepted as written, 68 with removals or rewordings, none
+  rejected. Removed or corrected, among others: a lamotrigine skin-reaction risk list that had been pasted into the
+  xanthine-oxidase inhibitors page; an andexanet alfa statement wider than NICE TA697; a GTN spray instruction that
+  conflicted with the NHS page; an allopurinol taper and a titration frequency that no source gave; a warfarin missed-dose
+  instruction; sertraline onset claims that contradicted the page's own figures; CT and PET dose comparisons, timing and
+  prevalence figures and superlatives not in any source; cerebellar, laryngeal, oesophageal, bronchial and lingual
+  anatomy statements corrected against the cited StatPearls chapters; "nausea" dropped from the adult stroke signs
+- Anatomy: full articles for the gallbladder, spleen, ureters, prostate, penis, uterine ligaments, pituitary, thymus,
+  rib cage, shoulder girdle and foot (five to six sections, key facts, atlas structures and sources each). Every one of
+  the 48 organ pages is now an indexable article
+- Review status is unchanged (source-verified: facts checked against the cited sources, not clinically reviewed)
+
+## v1.10.0 — 2026-11-03
+
+Health blog and news (221 posts), 64 new condition pages for the most-searched diseases, 46 new medicines, 28 new drug classes, and in-depth articles on 52 existing pages. Every claim was checked in two passes against its sources; nothing is clinically reviewed.
+
+<!-- blog-and-batches -->
+- Blog and health news: a new `blog` content type (one file per post under `content/blog/`, kind `guide` or `news`). The hub `/blog/`
+  groups posts by month and filters by kind and topic; a post page has key points, a dated byline, its sources (a news brief always
+  lists the announcement it summarises first, in a source box) and the condition, medicine and test pages it concerns, which in turn
+  list it under "Guides and news". `Article` / `NewsArticle` schema, an RSS feed (`/feed.xml`, written by the packager for production
+  builds), the `learning` sitemap, navigation, footer and a "Latest" block on the home page. The compiler derives and validates each
+  post's search snippet (70 to 160 characters). The smoke test checks the blog pages, the feed and every feed link against the sitemap;
+  the reference checker also reads the posts. 146 guides and 75 news briefs are published (MHRA 23, World Health Organization 19, US Food and Drug Administration 15, NICE 8, GOV.UK (Department of Health and Social Care) 2, NHS England 2, US National Institutes of Health 2, UK Health Security Agency 2, US Centers for Disease Control and Prevention 1, Department of Health and Social Care 1); US agency briefs say they are US decisions.
+- Optional `article` block on any page (sections, questions and answers, key facts), rendered under the structured fields; every
+  detail page gains "Connected pages in detail": one line per linked test, medicine, condition or symptom, taken from that page's own lead
+  (derived text only, from `clinical.json` blurbs).
+- Content wave from author sessions, each with its own search budget, under the two-pass evidence protocol (`docs/authoring/`,
+  CLINICAL.md 5.6): 64 new conditions (114 in all; the new ones carry 800 to 1,200 words of article on top of the structured fields), 46 new medicines (87 in all) with
+  28 new drug classes mapped into the therapeutic-area taxonomy, 32 existing conditions and 20 existing medicines deepened with an in-depth article. The second pass classified 19,255 first-pass sentences in 37 batches and removed 6,097
+  (31 per cent) as unsupported, wrong or unsafe before merging. Everything is `source-verified`; nothing is clinically reviewed. Ledgers and reports are in `content/drafts/batches/`;
+  `docs/verification/README.md` lists what a clinician should confirm first.
+- Tools: `tools/verification/check_batch.py` (validate a batch against the real compiler in a scratch copy), `merge_batches.py` (fetch, validate and merge the batches
+  that sessions push; waits for a final report), `lint_new_content.py` (doses, instructions, absolute claims, US spellings, urgency without a route),
+  `post_merge_fixups.py` (reference redirects, prose and links the maintainer repairs after a merge), `map_taxonomy.py` (point taxonomy classes at drug-class pages).
+  The medication taxonomy builder crashed on a drug class outside the taxonomy; fixed. Interaction records that named a now-existing medicine as a plain substance
+  point at its page (simvastatin, methotrexate) or are split into a pair record and a group record (ondansetron, spironolactone).
+- References: the Reference links check ran twice on the content wave (7 dead and 165 redirecting URLs, then 12 dead and 143 redirecting among the newer posts).
+  Redirecting URLs now point at their final address (NHS medicine and condition sub-pages are merged into one page; Arthritis UK, Eczema UK, Miscarriage UK and Liver UK
+  have rebranded; PubMed Central moved host; NICE renamed chapters), and references that became duplicates are merged into one entry whose "section" lists the original
+  sub-pages. Dead URLs are repointed where the publisher's new address is known (hydroxychloroquine at Arthritis UK, the Liver UK blood tests page, the FDA loperamide
+  notice, NHS pre-eclampsia, a NICE leaflet chapter to its guideline) and otherwise no longer cited: hospital leaflets that moved, a Food Standards Agency study and label
+  page, a Right Decisions PDF, a South West London tirzepatide sheet, an NHS 111 Wales page, and a WHO commentary and a Met Office pollen page whose replacements, found by
+  search, were dead as well. The sentences that named a dropped source are removed (hay fever season dates, the antibiotic-course nuance, a tirzepatide dehydration warning, an
+  NHS 111 Wales contact warning). All of it is recorded in `tools/verification/post_merge_fixups.py`, which can be re-run safely.
+- Conditions hub: the filter chips and the category tag on every card had 30 of 114 conditions (ADHD, depression, acne, eczema, flu and more) under one
+  catch-all, "Blood, infection & other". Three groups are added (Mental health & neurodevelopment 8, Skin, allergy & eyes 7, Infections 10) and the catch-all
+  is now "Blood, immune system & other" (5). A condition's `category` is the only thing that changes; URLs do not.
 - Body figure ("where in the body"): every organ page shows a schematic front view of the body with the organ drawn at its
   real position and shape, beside the 3D preview, with a one-line description and X-ray, exploded and cross-section
   shortcuts into the explorer; system pages draw every organ of the system as a link; condition, test, procedure and

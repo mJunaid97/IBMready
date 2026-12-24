@@ -1,0 +1,3 @@
+- Patches existing class osmotic-laxatives (summary said lactulose is the one covered; members/medications now include macrogol).
+- "Do not use two laxatives of the same type together" came from a blended summary; attributed to NHS Laxatives. Re-check.
+- Class classEffects/cautions not touched.

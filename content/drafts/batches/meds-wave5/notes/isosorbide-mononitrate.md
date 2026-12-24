@@ -1,0 +1,1 @@
+- Pregnancy: one NHS summary says "not usually used"; the NHS pregnancy page says carry on until specialist review. Page follows the pregnancy page; second pass should confirm.

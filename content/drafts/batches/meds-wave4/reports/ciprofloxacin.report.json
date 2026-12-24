@@ -1,0 +1,535 @@
+{
+ "id": "ciprofloxacin",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 38,
+  "textbook": 2,
+  "unsupported": 23,
+  "wrong": 2,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/about-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Ciprofloxacin is a fluoroquinolone antibiotic that can cause serious, long-lasting side effects, so its use is restricted."
+  },
+  {
+   "id": "c02",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Call 999 for signs of a serious allergic reaction, a seizure, or sudden severe pain in the stomach, chest or back."
+  },
+  {
+   "id": "c03",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Bacterial infections when other commonly recommended antibiotics are not suitable."
+  },
+  {
+   "id": "c04",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/taking-or-using-ciprofloxacin-with-other-medicines-and-herbal-supplements/",
+   "action": "kept",
+   "newSentence": "Some eye and ear infections, as drops."
+  },
+  {
+   "id": "c05",
+   "classification": "unsupported",
+   "evidence": "meningococcal use not re-retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c06",
+   "classification": "unsupported",
+   "evidence": "\"broad-spectrum\" not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c07",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "edited",
+   "newSentence": "Ciprofloxacin is an antibiotic for bacterial infections, in a group called fluoroquinolones."
+  },
+  {
+   "id": "c08",
+   "classification": "textbook",
+   "evidence": "plain undisputed fact, not retrieved",
+   "url": "",
+   "action": "kept",
+   "newSentence": "Feeling sick, being sick, headache and diarrhoea are common with tablets and liquid."
+  },
+  {
+   "id": "c09",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c10",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Call 999 for suspected anaphylaxis, a seizure, or a split in the main blood vessel from the heart (aortic dissection)."
+  },
+  {
+   "id": "c11",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "For sudden, severe pain in the stomach, chest or back, the NHS says to call 999 or go to A&E."
+  },
+  {
+   "id": "c12",
+   "classification": "unsupported",
+   "evidence": "sheet: stop and contact doctor immediately",
+   "url": "https://assets.publishing.service.gov.uk/media/65f45d4b50397e0011c75599/FQ_Patient_Information_Sheet_-_TO_PUBLISH.pdf",
+   "action": "edited",
+   "newSentence": "For tendon pain or swelling, or nerve symptoms such as pins and needles or numbness, MHRA advice is that the medicine is stopped and a doctor contacted immediately."
+  },
+  {
+   "id": "c13",
+   "classification": "wrong",
+   "evidence": "NHS says call 111 for mood changes; MHRA sheet covers suicidal thoughts",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "For changes in mood or behaviour, the NHS says to call 111 now. For thoughts of suicide, MHRA advice is to take no more doses and speak to a doctor immediately."
+  },
+  {
+   "id": "c14",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "The NHS says to call 111 for other serious side effects, including severe diarrhoea with blood or mucus, an irregular heartbeat, sudden breathlessness, swelling, or hearing or vision changes."
+  },
+  {
+   "id": "c15",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Systemic fluoroquinolones must now only be prescribed when other commonly recommended antibiotics are inappropriate."
+  },
+  {
+   "id": "c16",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "It is not suitable after an allergic reaction or serious side effect with it or a similar antibiotic."
+  },
+  {
+   "id": "c17",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "A doctor needs to know about mental health conditions, epilepsy, heart problems, kidney disease, diabetes, rheumatoid arthritis, tendon problems or an aortic aneurysm."
+  },
+  {
+   "id": "c18",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "The MHRA advises special caution in people older than 60, with kidney impairment or with a solid-organ transplant, because tendon injury is more likely."
+  },
+  {
+   "id": "c19",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "The MHRA advises avoiding its use together with corticosteroids."
+  },
+  {
+   "id": "c20",
+   "classification": "textbook",
+   "evidence": "well-established interactions; NHS interaction page not retrieved (methotrexate on NHS methotrexate page)",
+   "url": "",
+   "action": "edited",
+   "newSentence": "Interacting medicines include warfarin, theophylline, tizanidine and methotrexate."
+  },
+  {
+   "id": "c21",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "The NHS says it may not be suitable in pregnancy, when trying to get pregnant or while breastfeeding, so a doctor needs to know."
+  },
+  {
+   "id": "c22",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "The MHRA says treatment is stopped at the first sign of a serious reaction, such as one affecting tendons, muscles, joints or nerves."
+  },
+  {
+   "id": "c23",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/about-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Ciprofloxacin belongs to the fluoroquinolone group of antibiotics."
+  },
+  {
+   "id": "c24",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "In January 2024, the Medicines and Healthcare products Regulatory Agency (MHRA) tightened the rules for fluoroquinolones taken by mouth, injection or inhaler."
+  },
+  {
+   "id": "c25",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Systemic fluoroquinolones must now only be prescribed when other commonly recommended antibiotics are inappropriate."
+  },
+  {
+   "id": "c26",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "This is because of the risk of disabling and potentially long-lasting or irreversible side effects."
+  },
+  {
+   "id": "c27",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Another antibiotic may count as inappropriate when bacteria are resistant to it, or it cannot be taken by that person."
+  },
+  {
+   "id": "c28",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "It may also count when side effects stopped an earlier antibiotic, or the first treatment failed."
+  },
+  {
+   "id": "c29",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "The NHS says tendon problems can happen in the first 2 days of taking it, or several months after stopping."
+  },
+  {
+   "id": "c30",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://assets.publishing.service.gov.uk/media/65f45d4b50397e0011c75599/FQ_Patient_Information_Sheet_-_TO_PUBLISH.pdf",
+   "action": "edited",
+   "newSentence": "MHRA advice is to stop ciprofloxacin and contact a doctor immediately at the first sign of tendon pain or swelling, and rest the painful area."
+  },
+  {
+   "id": "c31",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "edited",
+   "newSentence": "MHRA also says to stop at the first signs of other serious reactions, such as those affecting muscles, joints or nerves."
+  },
+  {
+   "id": "c32",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Mood and mental health changes can include confusion, anxiety, depression and thoughts of suicide."
+  },
+  {
+   "id": "c34",
+   "classification": "wrong",
+   "evidence": "as above",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "For changes in mood or behaviour, the NHS says to call 111 now. For thoughts of suicide, MHRA advice is to take no more doses and speak to a doctor immediately."
+  },
+  {
+   "id": "c35",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "If life is in immediate danger, call 999; NHS 111 has a mental health option, and Samaritans are free on 116 123."
+  },
+  {
+   "id": "c36",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Call 999 for suspected anaphylaxis, a seizure or aortic dissection."
+  },
+  {
+   "id": "c37",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Anaphylaxis can cause swelling of the lips, mouth, throat or tongue, a tight throat and struggling to breathe."
+  },
+  {
+   "id": "c38",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Aortic dissection is a split in the main blood vessel leaving the heart."
+  },
+  {
+   "id": "c39",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "For sudden, severe pain in the stomach, chest or back, the NHS says to call 999 or go to A&E, and not to drive yourself."
+  },
+  {
+   "id": "c40",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Common, usually milder effects are feeling sick, being sick, headache and diarrhoea."
+  },
+  {
+   "id": "c41",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c42",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/about-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "The NHS advises not taking tablets or liquid together with dairy products such as milk, cheese and yoghurt, or products with added calcium."
+  },
+  {
+   "id": "c43",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.cntw.nhs.uk/wp-content/uploads/2017/09/IPC-PGN-23-App3-Cipr-advice-patients-V04-Feb-18.pdf",
+   "action": "edited",
+   "newSentence": "NHS hospital guidance also says to space it from antacids and iron or mineral supplements."
+  },
+  {
+   "id": "c44",
+   "classification": "unsupported",
+   "evidence": "NHS methotrexate page and trust duloxetine leaflet list ciprofloxacin",
+   "url": "https://www.nhs.uk/medicines/methotrexate/",
+   "action": "edited",
+   "newSentence": "A doctor or pharmacist needs to know about methotrexate and duloxetine."
+  },
+  {
+   "id": "c45",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "edited",
+   "newSentence": "The MHRA advises avoiding its use with corticosteroids."
+  },
+  {
+   "id": "c46",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c47",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Yes, but only in limited situations."
+  },
+  {
+   "id": "c48",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Systemic fluoroquinolones must now only be prescribed when other commonly recommended antibiotics are inappropriate."
+  },
+  {
+   "id": "c49",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Yes. Tendon problems can be delayed for several months and appear after treatment has stopped."
+  },
+  {
+   "id": "c50",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c51",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "The MHRA names people older than 60, people with kidney impairment and people who have had a solid-organ transplant."
+  },
+  {
+   "id": "c52",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "It also advises avoiding corticosteroids alongside fluoroquinolones."
+  },
+  {
+   "id": "c53",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/about-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Fluoroquinolone antibiotic"
+  },
+  {
+   "id": "c54",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Only when other commonly recommended antibiotics are inappropriate"
+  },
+  {
+   "id": "c55",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/about-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Prescription only"
+  },
+  {
+   "id": "c56",
+   "classification": "supported",
+   "evidence": "sheet",
+   "url": "https://assets.publishing.service.gov.uk/media/65f45d4b50397e0011c75599/FQ_Patient_Information_Sheet_-_TO_PUBLISH.pdf",
+   "action": "kept",
+   "newSentence": "Tendon, joint or nerve symptoms"
+  },
+  {
+   "id": "c57",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/side-effects-of-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "Swollen throat, seizure or sudden severe chest, back or stomach pain: call 999"
+  },
+  {
+   "id": "c58",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "The NHS says it is not suitable for anyone who has had an allergic reaction or a serious side effect with it or a similar antibiotic."
+  },
+  {
+   "id": "c59",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "A doctor needs to know about mental health conditions, epilepsy, heart problems, kidney disease, diabetes, tendon problems or an abdominal aortic aneurysm, a swelling of the main blood vessel."
+  },
+  {
+   "id": "c60",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "It is not usually used while breastfeeding, because small amounts pass into breast milk."
+  },
+  {
+   "id": "c61",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "kept",
+   "newSentence": "A doctor may still recommend it if the benefits outweigh the risks."
+  },
+  {
+   "id": "c62",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/who-can-and-cannot-take-or-use-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "The NHS says it may also not be suitable in pregnancy or when trying to get pregnant."
+  },
+  {
+   "id": "c63",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c64",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate",
+   "action": "kept",
+   "newSentence": "Fluoroquinolones are a group of antibiotics that includes ciprofloxacin. Systemic fluoroquinolones must now only be prescribed when other commonly recommended antibiotics are inappropriate. This is because of the risk of disabling and potentially long-lasting or irreversible side effects."
+  },
+  {
+   "id": "c65",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/ciprofloxacin/about-ciprofloxacin/",
+   "action": "edited",
+   "newSentence": "Ciprofloxacin, the fluoroquinolone covered on this site, is used for bacterial infections."
+  }
+ ],
+ "notes": "Tendon wording follows MHRA \"contact doctor immediately\" (NHS: doctor or 111). Age threshold attributed to MHRA. Warfarin, theophylline, tizanidine list is textbook. Sun sensitivity, driving, alcohol, meningococcal use cut or absent."
+}

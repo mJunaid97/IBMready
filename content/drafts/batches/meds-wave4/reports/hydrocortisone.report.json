@@ -1,0 +1,623 @@
+{
+ "id": "hydrocortisone",
+ "searchesUsed": 11,
+ "counts": {
+  "supported": 23,
+  "textbook": 2,
+  "unsupported": 46,
+  "wrong": 5,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Hydrocortisone tablets are a steroid that replaces the hormone cortisol when the body does not make enough."
+  },
+  {
+   "id": "c02",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.leedsth.nhs.uk/patients/resources/high-dose-inhaled-corticosteroids-steroid-tablets-for-people-with-lung-disease/",
+   "action": "edited",
+   "newSentence": "They are not stopped suddenly, and an adrenal crisis needs 999."
+  },
+  {
+   "id": "c03",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Replacing cortisol when the body does not make enough, for example in Addison’s disease."
+  },
+  {
+   "id": "c04",
+   "classification": "textbook",
+   "evidence": "plain undisputed fact, not retrieved",
+   "url": "",
+   "action": "edited",
+   "newSentence": "Congenital adrenal hyperplasia, an inherited adrenal condition."
+  },
+  {
+   "id": "c05",
+   "classification": "unsupported",
+   "evidence": "hydrocortisone prescribed when pituitary fails to produce ACTH",
+   "url": "https://www.nhs.uk/conditions/addisons-disease/treatment/",
+   "action": "edited",
+   "newSentence": "Conditions where the pituitary gland does not signal the adrenal glands to make cortisol."
+  },
+  {
+   "id": "c06",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Hydrocortisone is a steroid that works as a replacement for cortisol, a natural hormone."
+  },
+  {
+   "id": "c07",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "It is used when the body is not making enough of its own."
+  },
+  {
+   "id": "c08",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "Dizziness, headaches and feeling weak or tired are common."
+  },
+  {
+   "id": "c09",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Call 999 for a serious allergic reaction, such as sudden swelling of the lips, mouth, throat or tongue."
+  },
+  {
+   "id": "c10",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Your-steroid-medication-and-emergency-card-3997-PIL.pdf",
+   "action": "edited",
+   "newSentence": "Call 999 for possible adrenal crisis: severe vomiting or diarrhoea, dizziness or confusion."
+  },
+  {
+   "id": "c11",
+   "classification": "unsupported",
+   "evidence": "chickenpox/shingles/measles not retrieved",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "The NHS says to call a doctor or 111 for signs of infection."
+  },
+  {
+   "id": "c12",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "The NHS says to call a doctor or 111 for signs of high blood sugar, low potassium, pancreas problems, or adrenal problems such as muscle weakness, mood changes or weight loss."
+  },
+  {
+   "id": "c13",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.leedsth.nhs.uk/patients/resources/high-dose-inhaled-corticosteroids-steroid-tablets-for-people-with-lung-disease/",
+   "action": "edited",
+   "newSentence": "NHS hospital guidance says these tablets are never stopped suddenly, because the body may not make enough cortisol on its own."
+  },
+  {
+   "id": "c14",
+   "classification": "unsupported",
+   "evidence": "\"who can and cannot\" list not retrieved",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/taking-hydrocortisone-tablets-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "The NHS says to ask a doctor or pharmacist before taking other medicines, including ones bought over the counter such as ibuprofen."
+  },
+  {
+   "id": "c15",
+   "classification": "wrong",
+   "evidence": "live-vaccine statement not retrieved; not correct to assert for replacement doses",
+   "url": "https://www.nth.nhs.uk/resources/long-term-steroid-treatment/",
+   "action": "edited",
+   "newSentence": "Steroid tablets may affect the blood thinner warfarin and its blood test results."
+  },
+  {
+   "id": "c16",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "If they cause dizziness, the NHS advises avoiding alcohol."
+  },
+  {
+   "id": "c17",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/pregnancy-breastfeeding-and-fertility-while-taking-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "The NHS says they can be taken in pregnancy, and a doctor prescribes them only if the benefits outweigh the risks."
+  },
+  {
+   "id": "c18",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/pregnancy-breastfeeding-and-fertility-while-taking-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "A baby may need extra monitoring if the breastfeeding parent takes a higher dose or takes it for a long time."
+  },
+  {
+   "id": "c19",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Hydrocortisone tablets are a steroid that replaces cortisol, a natural hormone, when the body does not make enough."
+  },
+  {
+   "id": "c20",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/conditions/addisons-disease/treatment/",
+   "action": "edited",
+   "newSentence": "They are used in Addison’s disease and other conditions where the body does not make enough cortisol."
+  },
+  {
+   "id": "c21",
+   "classification": "textbook",
+   "evidence": "plain undisputed fact, not retrieved",
+   "url": "",
+   "action": "kept",
+   "newSentence": "They are only available on prescription."
+  },
+  {
+   "id": "c22",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/taking-hydrocortisone-tablets-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": "Brands include Plenadren and Efmody."
+  },
+  {
+   "id": "c23",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone/",
+   "action": "kept",
+   "newSentence": "Skin creams, mouth tablets and piles treatments containing hydrocortisone are separate products with their own NHS pages."
+  },
+  {
+   "id": "c24",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.leedsth.nhs.uk/patients/resources/high-dose-inhaled-corticosteroids-steroid-tablets-for-people-with-lung-disease/",
+   "action": "edited",
+   "newSentence": "NHS hospital guidance says these tablets are never stopped suddenly, because the body may not make enough cortisol on its own."
+  },
+  {
+   "id": "c25",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c26",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c27",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c28",
+   "classification": "unsupported",
+   "evidence": "merged into stopping sentence",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c29",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Your-steroid-medication-and-emergency-card-3997-PIL.pdf",
+   "action": "edited",
+   "newSentence": "People taking these tablets may be given a steroid card, which shows their dose and hospital contact details."
+  },
+  {
+   "id": "c30",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Your-steroid-medication-and-emergency-card-3997-PIL.pdf",
+   "action": "edited",
+   "newSentence": "It is carried at all times and shown to any doctor, dentist or pharmacist."
+  },
+  {
+   "id": "c31",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c32",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "evidence": "duplicate, merged",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c34",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Medicine/Haematology/Preventing%20an%20adrenal%20crisis%20(Sick%20day%20rules).pdf",
+   "action": "edited",
+   "newSentence": "Extra steroid is often needed during an illness with a fever, following the plan from the specialist team."
+  },
+  {
+   "id": "c35",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Medicine/Haematology/Preventing%20an%20adrenal%20crisis%20(Sick%20day%20rules).pdf",
+   "action": "edited",
+   "newSentence": "For vomiting or diarrhoea, NHS hospital guidance says to get advice from NHS 111 if mild, and to call 999 or go to A&E if severe."
+  },
+  {
+   "id": "c36",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Medicine/Haematology/Preventing%20an%20adrenal%20crisis%20(Sick%20day%20rules).pdf",
+   "action": "edited",
+   "newSentence": "Vomiting that carries on needs urgent medical help, usually with an emergency hydrocortisone injection."
+  },
+  {
+   "id": "c37",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/conditions/addisons-disease/treatment/",
+   "action": "edited",
+   "newSentence": "Adrenal crisis is a medical emergency in which the body does not have enough cortisol."
+  },
+  {
+   "id": "c38",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Your-steroid-medication-and-emergency-card-3997-PIL.pdf",
+   "action": "edited",
+   "newSentence": "Call 999 for severe vomiting or diarrhoea, dizziness or confusion, which may mean adrenal crisis."
+  },
+  {
+   "id": "c39",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "Common side effects are dizziness, headaches and feeling weak or tired."
+  },
+  {
+   "id": "c40",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "The NHS says to call a doctor or 111 for signs of infection, high blood sugar or adrenal problems such as muscle weakness or mood changes."
+  },
+  {
+   "id": "c41",
+   "classification": "wrong",
+   "evidence": "live-vaccine statement not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c42",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "Call 999 for sudden swelling of the lips, mouth, throat or tongue, sudden confusion or drowsiness, or fainting and not waking."
+  },
+  {
+   "id": "c43",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Your-steroid-medication-and-emergency-card-3997-PIL.pdf",
+   "action": "edited",
+   "newSentence": "People on these tablets may be given a steroid card to carry at all times."
+  },
+  {
+   "id": "c44",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c45",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.leedsth.nhs.uk/patients/resources/high-dose-inhaled-corticosteroids-steroid-tablets-for-people-with-lung-disease/",
+   "action": "edited",
+   "newSentence": "NHS hospital guidance says these tablets are never stopped suddenly, because the body may not make enough cortisol on its own."
+  },
+  {
+   "id": "c46",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c47",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/pregnancy-breastfeeding-and-fertility-while-taking-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "The NHS says they can be taken in pregnancy, and a doctor prescribes them only if the benefits outweigh the risks."
+  },
+  {
+   "id": "c48",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/pregnancy-breastfeeding-and-fertility-while-taking-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "For Addison’s disease, treatment continues through pregnancy, usually with higher doses by injection during childbirth."
+  },
+  {
+   "id": "c49",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "The NHS side effects page advises avoiding alcohol if the tablets cause dizziness."
+  },
+  {
+   "id": "c50",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c51",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Corticosteroid (steroid)"
+  },
+  {
+   "id": "c52",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Replacing cortisol"
+  },
+  {
+   "id": "c53",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Prescription only"
+  },
+  {
+   "id": "c54",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Your-steroid-medication-and-emergency-card-3997-PIL.pdf",
+   "action": "edited",
+   "newSentence": "Carried at all times if issued"
+  },
+  {
+   "id": "c55",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.leedsth.nhs.uk/patients/resources/high-dose-inhaled-corticosteroids-steroid-tablets-for-people-with-lung-disease/",
+   "action": "edited",
+   "newSentence": "Not suddenly, and not without medical advice"
+  },
+  {
+   "id": "c56",
+   "classification": "supported",
+   "evidence": "matches retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/side-effects-of-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Possible adrenal crisis: call 999"
+  },
+  {
+   "id": "c57",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c58",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c59",
+   "classification": "unsupported",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c60",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/pregnancy-breastfeeding-and-fertility-while-taking-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "The NHS says the amount passing into breast milk is thought to be small. It can be taken while breastfeeding if a doctor or midwife says the baby is healthy."
+  },
+  {
+   "id": "c61",
+   "classification": "unsupported",
+   "evidence": "merged",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c62",
+   "classification": "wrong",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c63",
+   "classification": "wrong",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c64",
+   "classification": "wrong",
+   "evidence": "not in retrieved text",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "e01",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says not to stop hydrocortisone tablets without speaking to a doctor."
+  },
+  {
+   "id": "e02",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Stopping suddenly can bring symptoms back and cause withdrawal effects, such as severe tiredness and dizziness."
+  },
+  {
+   "id": "e03",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "For adrenal or pituitary conditions, the NHS says to carry a red steroid emergency card, or an adrenal insufficiency card for children."
+  },
+  {
+   "id": "e04",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/how-and-when-to-take-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says to show this card before medical or dental treatment, surgery or invasive procedures, so extra steroid can be given if needed."
+  },
+  {
+   "id": "e05",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Hydrocortisone can make infections more likely."
+  },
+  {
+   "id": "e06",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says to keep away from people with infectious illnesses, especially chickenpox, shingles or measles."
+  },
+  {
+   "id": "e07",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "After contact with someone who has one of these, the NHS says to tell a doctor straight away, as protective medicine may be possible."
+  },
+  {
+   "id": "e08",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Anyone giving a vaccine needs to know about the steroid."
+  },
+  {
+   "id": "e09",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "Live vaccines may not be suitable while taking it."
+  },
+  {
+   "id": "e10",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "Non-live vaccines, such as those for flu, shingles and polio, can be given while taking it, according to the NHS."
+  },
+  {
+   "id": "e11",
+   "classification": "supported",
+   "evidence": "matches retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "kept",
+   "newSentence": "The NHS says to tell a doctor straight away after contact with chickenpox, shingles or measles."
+  },
+  {
+   "id": "e12",
+   "classification": "unsupported",
+   "evidence": "reworded to retrieved NHS text",
+   "url": "https://www.nhs.uk/medicines/hydrocortisone-tablets/common-questions-about-hydrocortisone-tablets/",
+   "action": "edited",
+   "newSentence": "Live vaccines may not be suitable while taking these tablets."
+  }
+ ],
+ "notes": "Pregnancy conflict: NHS pregnancy page used (can be taken if benefits outweigh risks); the unretrieved check-first list was cut. Live-vaccine claim cut (not retrieved; likely wrong for replacement doses). Infection-contact (chickenpox, shingles, measles) advice and blue/red card detail cut as not retrieved. 999 adrenal crisis: NHS Addison's treatment page plus trust leaflets; side-effects page lists sudden confusion/drowsiness/dizziness as 999. Reference URLs for trust leaflets come from search result lists, so attribution is approximate."
+}

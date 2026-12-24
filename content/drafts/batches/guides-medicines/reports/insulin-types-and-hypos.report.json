@@ -1,0 +1,545 @@
+{
+ "id": "insulin-types-and-hypos",
+ "searchesUsed": 7,
+ "counts": {
+  "supported": 22,
+  "textbook": 3,
+  "unsupported": 22,
+  "wrong": 1,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "supported",
+   "evidence": "Hub groups and onset/duration per group",
+   "url": "https://www.nhs.uk/medicines/insulin/",
+   "action": "kept"
+  },
+  {
+   "id": "c02",
+   "classification": "supported",
+   "evidence": "Hypo usually caused by diabetes treatment such as insulin; listed as insulin side effect",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "kept"
+  },
+  {
+   "id": "c03",
+   "classification": "supported",
+   "evidence": "Type 2 half supported (need insulin if other treatments not lowering glucose enough); type 1 half not re-retrieved",
+   "url": "https://www.nhs.uk/medicines/insulin/insulin-for-type-2-diabetes/",
+   "action": "edited",
+   "newSentence": "The NHS says people with type 2 diabetes need insulin when other treatments are not lowering blood glucose enough, and it is often used alongside other medicines."
+  },
+  {
+   "id": "c04",
+   "classification": "supported",
+   "evidence": "Hub lists five groups with brands; 'most type 1 use long plus rapid' not re-retrieved",
+   "url": "https://www.nhs.uk/medicines/insulin/",
+   "action": "edited",
+   "newSentence": "The NHS groups insulin into rapid-acting, short-acting, intermediate-acting, long-acting and biphasic (mixed) types, with named brands in each group."
+  },
+  {
+   "id": "c05",
+   "classification": "unsupported",
+   "evidence": "Pen as usual route not re-retrieved; biphasic page: cannot be used in pump, pump users take only rapid-acting",
+   "url": "https://www.nhs.uk/medicines/insulin/biphasic-insulin/common-questions-about-biphasic-insulin/",
+   "action": "edited",
+   "newSentence": "Biphasic (mixed) insulin cannot be used in an insulin pump, and the NHS says people who use a pump take only a rapid-acting insulin."
+  },
+  {
+   "id": "c06",
+   "classification": "supported",
+   "evidence": "Symptoms supported; 999 wording on nhs.uk is about glucagon unavailable/unknown, 'not responding normally or unconscious' from NHS 111 Wales; 'cannot be woken' not the nhs.uk wording",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "edited",
+   "newSentence": "Signs of a hypo listed by the NHS include hunger, sweating, shaking, dizziness, palpitations and confusion; NHS guidance says to call 999 if someone is unconscious or not responding normally and glucagon is not available."
+  },
+  {
+   "id": "c07",
+   "classification": "unsupported",
+   "evidence": "GP/diabetes team for frequent, severe or night hypos not re-retrieved; lumps supported",
+   "url": "https://www.nhs.uk/medicines/insulin/long-acting-insulin/side-effects-of-long-acting-insulin/",
+   "action": "edited",
+   "newSentence": "The NHS says injecting repeatedly into the same small area of the body can cause lumps under the skin."
+  },
+  {
+   "id": "c08",
+   "classification": "textbook",
+   "evidence": "Not retrieved; plain textbook physiology, but textbook quota used elsewhere",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c09",
+   "classification": "unsupported",
+   "evidence": "Not retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c10",
+   "classification": "textbook",
+   "evidence": "Not re-retrieved; plain undisputed fact",
+   "url": "",
+   "action": "edited",
+   "newSentence": "In type 1 diabetes the pancreas no longer makes insulin, so it has to be injected."
+  },
+  {
+   "id": "c11",
+   "classification": "supported",
+   "evidence": "NHS: need insulin if other treatments not reducing blood glucose enough",
+   "url": "https://www.nhs.uk/medicines/insulin/insulin-for-type-2-diabetes/",
+   "action": "edited",
+   "newSentence": "For type 2 diabetes, the NHS says insulin is needed when other diabetes treatments are not lowering blood glucose enough."
+  },
+  {
+   "id": "c12",
+   "classification": "unsupported",
+   "evidence": "Not retrieved; retrieved NHS text says once started it is likely to be needed for life",
+   "url": "https://www.nhs.uk/medicines/insulin/insulin-for-type-2-diabetes/",
+   "action": "removed"
+  },
+  {
+   "id": "c13",
+   "classification": "supported",
+   "evidence": "NHS: often used alongside other medicines; metformin not tied to insulin in retrieved text",
+   "url": "https://www.nhs.uk/medicines/insulin/insulin-for-type-2-diabetes/",
+   "action": "edited",
+   "newSentence": "The NHS adds that insulin is often used alongside other diabetes medicines."
+  },
+  {
+   "id": "c14",
+   "classification": "supported",
+   "evidence": "Hub groups with onset and duration",
+   "url": "https://www.nhs.uk/medicines/insulin/",
+   "action": "kept"
+  },
+  {
+   "id": "c15",
+   "classification": "supported",
+   "evidence": "Taken before meals to stop glucose going too high with carbohydrates; 'mealtime or bolus' not retrieved",
+   "url": "https://www.nhs.uk/medicines/insulin/rapid-acting-insulin/common-questions-about-rapid-acting-insulin/",
+   "action": "edited",
+   "newSentence": "Rapid-acting insulin is taken before meals to stop blood glucose rising too high when carbohydrates are eaten."
+  },
+  {
+   "id": "c16",
+   "classification": "unsupported",
+   "evidence": "Long-acting description not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c17",
+   "classification": "supported",
+   "evidence": "Hub: short-acting also known as soluble; intermediate-acting also known as isophane",
+   "url": "https://www.nhs.uk/medicines/insulin/",
+   "action": "kept"
+  },
+  {
+   "id": "c18",
+   "classification": "unsupported",
+   "evidence": "'In the same pen' not retrieved; biphasic = fixed-ratio mix of fast/short and intermediate-acting",
+   "url": "https://www.nhs.uk/medicines/insulin/biphasic-insulin/common-questions-about-biphasic-insulin/",
+   "action": "edited",
+   "newSentence": "Biphasic, or mixed, insulin is a fixed mix of a fast- or short-acting insulin with an intermediate-acting insulin."
+  },
+  {
+   "id": "c19",
+   "classification": "supported",
+   "evidence": "Brands per group supported; 'different pens or pumps' not retrieved",
+   "url": "https://www.nhs.uk/medicines/insulin/",
+   "action": "edited",
+   "newSentence": "Each group includes several named forms and brands."
+  },
+  {
+   "id": "c20",
+   "classification": "unsupported",
+   "evidence": "Type 1 regimen not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c21",
+   "classification": "unsupported",
+   "evidence": "Basal bolus not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c22",
+   "classification": "unsupported",
+   "evidence": "Type 2 regimen options not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c23",
+   "classification": "unsupported",
+   "evidence": "Not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c24",
+   "classification": "unsupported",
+   "evidence": "Not re-retrieved from NHS; only a local guideline on who initiates insulin",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c25",
+   "classification": "unsupported",
+   "evidence": "Pen description not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c26",
+   "classification": "unsupported",
+   "evidence": "Pen types not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c27",
+   "classification": "supported",
+   "evidence": "Biphasic page refers to people who switch to a pump",
+   "url": "https://www.nhs.uk/medicines/insulin/biphasic-insulin/common-questions-about-biphasic-insulin/",
+   "action": "edited",
+   "newSentence": "Some people use an insulin pump instead of injections."
+  },
+  {
+   "id": "c28",
+   "classification": "supported",
+   "evidence": "Pump users take only rapid-acting insulin; 'small amounts throughout the day' not retrieved",
+   "url": "https://www.nhs.uk/medicines/insulin/biphasic-insulin/common-questions-about-biphasic-insulin/",
+   "action": "edited",
+   "newSentence": "The NHS says people who use a pump take only a rapid-acting insulin, and that biphasic insulin cannot be used in a pump."
+  },
+  {
+   "id": "c29",
+   "classification": "unsupported",
+   "evidence": "Blended; not retrieved from an NHS page",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c30",
+   "classification": "supported",
+   "evidence": "NHS definition",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "kept"
+  },
+  {
+   "id": "c31",
+   "classification": "unsupported",
+   "evidence": "Diabetes UK not retrieved; NHS: usually caused by diabetes treatment such as insulin",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "edited",
+   "newSentence": "The NHS says low blood sugar is usually caused by diabetes treatment such as insulin, and its insulin side-effect pages list hypos."
+  },
+  {
+   "id": "c32",
+   "classification": "unsupported",
+   "evidence": "'More insulin than needed' not retrieved",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "removed"
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "evidence": "Alcohol especially without food, missed or delayed meals supported; exercise not retrieved",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "edited",
+   "newSentence": "Drinking alcohol, especially without food, and missed or delayed meals are also common triggers."
+  },
+  {
+   "id": "c34",
+   "classification": "supported",
+   "evidence": "NHS list (palpitations)",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "edited",
+   "newSentence": "Signs the NHS lists include hunger, sweating, shaking, dizziness, tingling lips, palpitations, tiredness, blurred vision, irritability and confusion."
+  },
+  {
+   "id": "c35",
+   "classification": "supported",
+   "evidence": "NHS sleep symptoms",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "kept"
+  },
+  {
+   "id": "c36",
+   "classification": "supported",
+   "evidence": "NHS severe: seizure or unconscious",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "kept"
+  },
+  {
+   "id": "c37",
+   "classification": "supported",
+   "evidence": "NHS self-treatment",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "kept"
+  },
+  {
+   "id": "c38",
+   "classification": "supported",
+   "evidence": "Unconscious: no food or drink, could choke ('drowsy' not retrieved)",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "edited",
+   "newSentence": "It warns never to put food or drink into the mouth of someone who is unconscious, because they could choke."
+  },
+  {
+   "id": "c39",
+   "classification": "wrong",
+   "evidence": "nhs.uk 999 trigger is glucagon unavailable or not known how to use; 'not responding normally or unconscious' is NHS 111 Wales wording; 'cannot be woken' relates to not waking after glucagon on the type 1 page",
+   "url": "https://111.wales.nhs.uk/Hypoglycaemia/",
+   "action": "edited",
+   "newSentence": "NHS guidance says to call 999 if someone is unconscious or not responding normally and a glucagon injection is not available or nobody knows how to use it."
+  },
+  {
+   "id": "c40",
+   "classification": "supported",
+   "evidence": "Not recovered after glucagon; drinking alcohol",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "kept"
+  },
+  {
+   "id": "c41",
+   "classification": "unsupported",
+   "evidence": "GP for frequent/severe/night hypos not re-retrieved",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "removed"
+  },
+  {
+   "id": "c42",
+   "classification": "unsupported",
+   "evidence": "'Several hypos a week' not re-retrieved (also a count)",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "removed"
+  },
+  {
+   "id": "c43",
+   "classification": "supported",
+   "evidence": "Long-acting side effects: lumps from same small area",
+   "url": "https://www.nhs.uk/medicines/insulin/long-acting-insulin/side-effects-of-long-acting-insulin/",
+   "action": "edited",
+   "newSentence": "The NHS says that injecting repeatedly into the same small area can cause lumps under the skin."
+  },
+  {
+   "id": "c44",
+   "classification": "unsupported",
+   "evidence": "Unsightly/absorption not re-retrieved",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c45",
+   "classification": "unsupported",
+   "evidence": "Diabetes UK not retrieved",
+   "url": "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/insulin/side-effects",
+   "action": "removed"
+  },
+  {
+   "id": "c46",
+   "classification": "unsupported",
+   "evidence": "Notification depends on licence and treatment supported; 'hypos are the main safety concern' not stated",
+   "url": "https://www.gov.uk/diabetes-driving",
+   "action": "edited",
+   "newSentence": "For driving, GOV.UK says people treated with insulin may need to tell the DVLA, depending on their licence type and treatment, and its rules also cover severe hypos."
+  },
+  {
+   "id": "c47",
+   "classification": "unsupported",
+   "evidence": "No retrieved text; signposting folded into the textbook sentence",
+   "url": "",
+   "action": "removed"
+  },
+  {
+   "id": "c48",
+   "classification": "textbook",
+   "evidence": "General NHS signposting; not retrieved",
+   "url": "",
+   "action": "edited",
+   "newSentence": "A GP, the diabetes care team or a pharmacist can answer questions about insulin, and NHS 111 gives urgent advice when it is not an emergency."
+  },
+  {
+   "id": "e01",
+   "classification": "unsupported",
+   "evidence": "Symptom list not re-retrieved in this pass; no retrieved text mentions anxious or weak.",
+   "url": "",
+   "action": "removed",
+   "originalSentence": "Some people also feel anxious or weak during a hypo."
+  },
+  {
+   "id": "e02",
+   "classification": "supported",
+   "evidence": "NHS low blood sugar page: 'it can also happen with some other diabetes medicines, such as gliclazide and glimepiride'. 'Too much insulin' wording not re-retrieved.",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "edited",
+   "originalSentence": "The NHS lists taking too much insulin as a cause, and says some diabetes tablets, such as gliclazide and glimepiride, can also make blood sugar go too low.",
+   "newSentence": "The NHS says hypos can also happen with some other diabetes medicines, such as gliclazide and glimepiride."
+  },
+  {
+   "id": "e03",
+   "classification": "unsupported",
+   "evidence": "'Eating less carbohydrate than planned' not in retrieved text.",
+   "url": "",
+   "action": "removed",
+   "originalSentence": "Eating less carbohydrate than planned can also raise the risk."
+  },
+  {
+   "id": "e04",
+   "classification": "supported",
+   "evidence": "NHS lists 'doing a lot of exercise without eating more carbohydrate or reducing your insulin dose' as a cause. Alcohol 'many hours after' not re-retrieved.",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "action": "edited",
+   "originalSentence": "Doing a lot of exercise without eating more carbohydrate or changing the insulin dose is another listed cause, and alcohol can cause a hypo many hours after drinking.",
+   "newSentence": "Doing a lot of exercise without eating more carbohydrate or reducing the insulin dose is another cause the NHS lists."
+  },
+  {
+   "id": "e05",
+   "classification": "supported",
+   "evidence": "NHS 111 Wales hypoglycaemia page: 'sometimes it's not clear why it happens'.",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/h/article/hypoglycaemia/",
+   "action": "edited",
+   "originalSentence": "The NHS adds that sometimes it is not clear why a hypo happens.",
+   "newSentence": "NHS 111 Wales adds that sometimes it is not clear why a hypo happens."
+  },
+  {
+   "id": "e06",
+   "classification": "unsupported",
+   "evidence": "No national NHS/Diabetes UK text on repeated hypos and contacting the team retrieved; only a regional NHS Tayside leaflet.",
+   "url": "",
+   "action": "removed",
+   "originalSentence": "NHS guidance says people who have repeated hypos should contact their diabetes care team, who can look for the underlying cause."
+  },
+  {
+   "id": "e07",
+   "classification": "unsupported",
+   "evidence": "Not retrieved (warning signs harder to recognise / more frequent hypos).",
+   "url": "",
+   "action": "removed",
+   "originalSentence": "Guidance also says to tell the team if hypos start happening more often or the warning signs become harder to recognise."
+  },
+  {
+   "id": "e08",
+   "classification": "unsupported",
+   "evidence": "No national text on night hypos and dose change; only a regional leaflet telling patients to reduce insulin dose (individual dosing instruction, not used).",
+   "url": "",
+   "action": "removed",
+   "originalSentence": "If checks show hypos during the night, the NHS says the insulin dose may need to change."
+  },
+  {
+   "id": "e09",
+   "classification": "unsupported",
+   "evidence": "Site list (tummy, thighs, buttocks) not retrieved; rotation advice only in regional trust leaflets.",
+   "url": "",
+   "action": "removed",
+   "originalSentence": "The NHS suggests changing the injection site each time, using areas such as the tummy, the sides of the thighs or the buttocks."
+  },
+  {
+   "id": "e10",
+   "classification": "supported",
+   "evidence": "NHS diabetes service leaflet (Bath): insulin injected into lipo sites may be absorbed erratically, giving unpredictable glucose with hypos and hypers. Removed: not a national NHS/Diabetes UK page and reference cap of 6.",
+   "url": "https://bathdiabetes.ruh.nhs.uk/index2a323.html?section_id=43",
+   "action": "removed",
+   "originalSentence": "Fatty lumps under the skin can change how insulin is absorbed, and injecting into them can lead to unexpected high or low blood glucose."
+  },
+  {
+   "id": "e11",
+   "classification": "supported",
+   "evidence": "Regional NHS formulary: lipohypertrophy can develop if needles are reused. HRA research summary not used; no national NHS/Diabetes UK page retrieved, so removed per brief.",
+   "url": "https://www.covwarkformulary.nhs.uk/docs/chapter06/RD047-Needles%20for%20Diabetes%20Medicines.pdf",
+   "action": "removed",
+   "originalSentence": "Reusing the same disposable needle is also named as a risk factor for these lumps."
+  },
+  {
+   "id": "e12",
+   "classification": "unsupported",
+   "evidence": "Mirror/fingertip check found only in unattributed NHS trust material; no Diabetes UK page retrieved, so attribution unsupported.",
+   "url": "",
+   "action": "removed",
+   "originalSentence": "Diabetes UK describes checking injection areas by looking in a mirror and feeling the skin with the fingertips, and talking to the diabetes team about any changes."
+  },
+  {
+   "id": "e13",
+   "classification": "supported",
+   "evidence": "Regional NHS storage guidance: spare insulin in the fridge, must not be frozen, not against the freezer compartment. 'Thrown away' not re-retrieved.",
+   "url": "https://thamesvalley.icb.nhs.uk/legacy/frimley/Insulin-storage.pdf",
+   "action": "edited",
+   "originalSentence": "The NHS says unused insulin pens and cartridges are kept in the fridge, away from the freezer section, because insulin that freezes has to be thrown away.",
+   "newSentence": "NHS advice is that spare insulin is kept in the fridge but must not freeze, so it is kept away from the freezer compartment."
+  },
+  {
+   "id": "e14",
+   "classification": "supported",
+   "evidence": "NHS guidance: the pen in use can stay at room temperature; limits vary by product (durations omitted).",
+   "url": "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/",
+   "action": "edited",
+   "originalSentence": "Once a pen or cartridge is in use it can be kept at room temperature, for a length of time that depends on the brand.",
+   "newSentence": "A pen or cartridge in use can be kept at room temperature, and how long depends on the product."
+  },
+  {
+   "id": "e15",
+   "classification": "supported",
+   "evidence": "NHS trust leaflet: keep away from direct sunlight or heat sources such as a radiator. 'May not work properly' not re-retrieved.",
+   "url": "https://www.nnuh.nhs.uk/departments/diabetes-and-endocrinology/diabetes/living-with-diabetes/medications/insulin/",
+   "action": "edited",
+   "originalSentence": "Insulin is kept out of direct sunlight and away from radiators, as the NHS warns that insulin that gets too warm may not work properly.",
+   "newSentence": "Insulin in use is kept away from direct sunlight and heat sources such as radiators."
+  },
+  {
+   "id": "e16",
+   "classification": "supported",
+   "evidence": "NHS: injecting cold insulin straight from the fridge can be painful, so it's best to let it warm up to room temperature before use ('sting' not in retrieved text).",
+   "url": "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/",
+   "action": "edited",
+   "originalSentence": "Cold insulin can sting, so the NHS says it is best to let it warm to room temperature before use.",
+   "newSentence": "The NHS notes that injecting cold insulin straight from the fridge can be painful, so it is best to let it warm up to room temperature first."
+  },
+  {
+   "id": "e17",
+   "classification": "supported",
+   "evidence": "NHS: keep it in a cool bag while travelling, but not next to an ice block so that it does not freeze.",
+   "url": "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/",
+   "action": "edited",
+   "originalSentence": "When travelling, a cool bag can be used, as long as the insulin is not put next to an ice block where it could freeze.",
+   "newSentence": "When travelling, insulin can go in a cool bag, but not next to an ice block, where it could freeze."
+  },
+  {
+   "id": "e18",
+   "classification": "supported",
+   "evidence": "NHS: if going on holiday, take a letter from your GP or diabetes care team.",
+   "url": "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/",
+   "action": "edited",
+   "originalSentence": "The NHS also suggests taking a letter from a GP or diabetes team when going on holiday.",
+   "newSentence": "The NHS also advises taking a letter from a GP or diabetes care team when going on holiday."
+  },
+  {
+   "id": "e19",
+   "classification": "supported",
+   "evidence": "NHS search text: time out of fridge varies by product; check with diabetes nurse, doctor or pharmacist.",
+   "url": "https://www.nhs.uk/medicines/insulin/long-acting-insulin/storing-and-travelling-with-long-acting-insulin/",
+   "action": "edited",
+   "originalSentence": "The medicine leaflet or a pharmacist can give storage details for a particular brand.",
+   "newSentence": "A diabetes nurse, doctor or pharmacist can say how long a particular brand can be kept out of the fridge."
+  }
+ ],
+ "notes": "48 first-pass sentences. Second pass did not retrieve the NHS type 1 insulin page, the main type 2 page text, rapid-acting pen details or Diabetes UK, so regimen, pen and Diabetes UK sentences were removed and the Diabetes UK and type 1 references dropped. 999 wording corrected: nhs.uk triggers are glucagon unavailable or not known how to use, after glucagon without recovery, and alcohol; 'not responding normally or unconscious' is NHS 111 Wales wording. GP/diabetes-team advice for frequent or night hypos was not re-retrieved and was removed; signposting now rests on one textbook sentence. Type 2 'need insulin when other treatments are not lowering glucose enough' came from a blended summary, page attribution uncertain. Final body 436 words, well under 650; not padded. 6 sections. Textbook: 2 of 48. EXTENSION (19 added sentences, 4 searches; nhs.uk and diabetes.org.uk not fetchable, search snippets only): 12 supported, 7 unsupported. Removed all three body[4] diabetes-team sentences (no national text; only a regional leaflet advising dose reduction). Removed fatty-lump absorption, needle-reuse (HRA source dropped; only regional NHS formulary support) and the Diabetes UK mirror check (no Diabetes UK page retrieved), and the site list; body[6] is now storage/travel only and renamed. 'Cold insulin can sting' reworded to 'painful'; 'thrown away' and 'may not work properly' dropped. Fridge/sunlight sentences rest on regional NHS documents plus the national storage page. References: added NHS storing and travelling with long-acting insulin; dropped the two least-used: GOV.UK diabetes and driving (1 use; body[5] driving sentence now has no listed reference, ledger keeps its url) and NHS insulin for type 2 diabetes (keyPoints[0]/body[0]; ledger keeps url). All 6 references are now NHS (nhs.uk and NHS 111 Wales).",
+ "extension": {
+  "searchesUsed": 4,
+  "counts": {
+   "supported": 12,
+   "textbook": 0,
+   "unsupported": 7,
+   "wrong": 0,
+   "unsafe": 0,
+   "unchecked": 0
+  }
+ }
+}

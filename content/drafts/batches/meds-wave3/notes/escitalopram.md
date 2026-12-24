@@ -1,0 +1,4 @@
+- No field contradictions. ssris class lists escitalopram; its `medications` array does not link it (maintainer may add).
+- https://www.nhs.uk/medicines/escitalopram/who-can-and-cannot-take-escitalopram/ returned an older version listing pregnancy as "may not be suitable"; the current main page says it can be used if needed. Current wording used.
+- QT sentences rest on NHS formulary bulletin (2012) from a blended result: second pass should re-check.
+- content/medications.json fluconazole text already names escitalopram as an interaction.

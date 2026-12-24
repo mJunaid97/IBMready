@@ -1,0 +1,5 @@
+- Alias 'ferrous sulfate' was requested but check_batch rejects it (a different ingredient, rule 79). It is a class member of iron-salts and is explained in the article instead.
+- Regulatory: only 'prescription' recorded (NHS who-can page). Pharmacy/OTC status was not retrieved; a reviewer should confirm.
+- NHS age wording differs between pages (who-can page vs overview: 12 and over). No ages stated.
+- Overdose 'contact 111' came from a blended search summary of fumarate pages; a later search only showed it on the ferrous sulfate page. Recheck.
+- Some URLs (who-can, pregnancy, other medicines, how-and-when) were attributed from blended summaries.

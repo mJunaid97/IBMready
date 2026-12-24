@@ -28,6 +28,7 @@ One canonical, lowercase, hyphenated, trailing-slash URL per entity, flat under 
 | Anatomy (organs) | `/anatomy/heart/` | canonical entity page; `/organs/` is a browse hub, `/organs/<id>/` 301s here |
 | Body systems | `/systems/heart/` | the atlas systems (ids are stable deep-link keys of the explorer) |
 | Physiology … Health | `/physiology/cardiac-cycle/`, `/symptoms/chest-pain/`, `/conditions/hypertension/`, `/tests/complete-blood-count/`, `/imaging/x-ray/`, `/procedures/angioplasty/`, `/medications/amlodipine/`, `/drug-classes/statins/`, `/first-aid/cpr/`, `/health/sleep/` | |
+| Blog and health news | `/blog/`, `/blog/who-child-obesity-guidelines/`, `/feed.xml` | guides and news briefs, one URL per post; the hub is indexable, the RSS feed is written by `tools/package-site.py` for production builds |
 | Medical terms | `/medical-terms/#distal` | one substantial glossary page; per-term pages are deliberately not published while entries are short |
 | Hubs | `/anatomy/`, `/organs/`, `/systems/`, `/conditions/` … `/medical-terms/`, `/study/`, `/explorer/` | |
 | Policies | `/about/`, `/editorial-policy/`, `/medical-review-policy/`, `/references-policy/`, `/corrections-policy/`, `/disclaimer/`, `/contact/` | linked from every footer |
@@ -65,7 +66,9 @@ slash → with slash, `/organs/<id>/` → `/anatomy/<id>/`, `/learn/terminology.
 ## 4. Metadata and structured data (`site/seo.js`)
 
 * Title pattern `[Entity]: [Descriptor] | Anatomy Nexus`, descriptor per type (conditions: *Causes, Symptoms &
-  Treatment*; tests: *Purpose, Procedure & Results*; medications: *Uses, Mechanism & Side Effects*; anatomy
+  Treatment*; tests: *Purpose, Procedure & Results*; medications: *Uses, Side Effects & How It Works* (people search
+  "[drug] side effects" about a hundred times more often than "[drug] mechanism of action", and the builder drops trailing topics first,
+  so the searched words come first); anatomy
   articles carry their own, e.g. *Heart Anatomy: Chambers, Valves, Blood Supply & Function*). A title is at most
   65 characters: a longer descriptor is cut back to its leading topics (*Purpose, Procedure & Results* becomes
   *Purpose, Procedure*) and dropped only when even one topic does not fit. Every title and description is unique
@@ -73,7 +76,7 @@ slash → with slash, `/organs/<id>/` → `/anatomy/<id>/`, `/learn/terminology.
 * Organ pages (`anatomy/anatomy.js`): the descriptor is prefixed with *3D Model* when the atlas holds the organ, so the title
   reads *Hand Bones Anatomy: 3D Model, Carpals | Anatomy Nexus* (the searched phrase first, then what sets the page apart
   from flat diagrams), and the description is the article's opening whole sentence(s) plus *Explore it in 3D*; when no
-  whole sentence fits in 138 characters the page falls back to a template. The page's 3D preview is named in
+  whole sentence fits in 138 characters the page falls back to a template. An article may carry its own `metaDescription` (70 to 160 characters, a complete statement written from the article's text, checked by the compiler), which wins over both; the 21 pages whose first sentence is too long have one. The page's 3D preview is named in
   `og:image:alt`, `twitter:image:alt` and `primaryImageOfPage` of the `MedicalWebPage` node. The keyword research behind
   this (what people search, which page answers it, which articles are missing) is in `docs/seo/keyword-research.md`.
 * Meta description from the entity's lead paragraph: whole sentences up to 160 characters, then the next sentence's
@@ -89,8 +92,21 @@ slash → with slash, `/organs/<id>/` → `/anatomy/<id>/`, `/learn/terminology.
   `MedicalWebPage` (author organisation, `dateModified`, structured `citation` list; `lastReviewed` only once a
   review has happened) and the entity node: `AnatomicalStructure`, `AnatomicalSystem`, `MedicalCondition`,
   `MedicalSignOrSymptom`, `MedicalTest`, `ImagingTest`, `MedicalProcedure`, `Drug` (with `DrugClass`),
-  `DrugClass`, `HowTo` (first aid), `DefinedTermSet` (terminology), `CollectionPage` + `ItemList` (hubs).
+  `DrugClass`, `HowTo` (first aid), `DefinedTermSet` (terminology), `CollectionPage` + `ItemList` (hubs). A blog post is a
+  `WebPage` whose entity node is an `Article` (a guide) or a `NewsArticle` (a news brief), with `datePublished`,
+  `dateModified`, the site image, the editorial team as author and, for a news brief, `isBasedOn` naming the announcement
+  and its publisher; `about` lists the conditions the post links to.
   Schema is generated from the same data the page shows; nothing is added that is not visible.
+
+* **Head rules on every page** (`applyMeta`): `<html lang="en-GB">` and `inLanguage` `en-GB` (the content is British English), `og:locale`
+  `en_GB`, a robots value of `index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1` on indexable pages (the 3D
+  preview is the reason to click, so large previews are allowed; a `noindex` page keeps its directive as given) and the RSS feed announced
+  with `<link rel="alternate" type="application/rss+xml">` on every page of a production build. The explorer app has the same rules in its static head and a
+  `WebApplication` node. The smoke test asserts all of this on every sitemap URL.
+* **Hub titles** are written for what people type, not "[Name]: A–Z Guide": *Health Conditions A–Z: Symptoms & Treatment*, *Medicines A–Z: Uses,
+  Side Effects & Interactions*, *Medical Tests A–Z: What They Show & Results*, *Symptoms A–Z: Causes & When to Get Help* (`HUB_SEO` in `site/entity.js`).
+  Their descriptions are complete sentences that carry the page count and never start with a digit.
+* An `Article` or `NewsArticle` headline is at most 110 characters (Google cuts it there); the compiler rejects a longer one.
 
 ## 5. Breadcrumbs, internal linking, related topics
 
@@ -101,6 +117,14 @@ computed backlinks): the *Related topics* block groups them by type in a fixed o
 organs, systems and atlas structures; hubs link every entity (A–Z groups, categories, "start here"
 priority pages, body systems, other sections). Every page is reachable within three clicks of the home page
 and the smoke test fails on any broken or redirecting internal link.
+
+* **Blog posts link to each other.** Under every post, *More guides and news* lists the next and previous post on the same subject (posts are
+  ordered by kind, then by the first page they link to) and the posts that share the most linked pages, so every post has at least three links in
+  (the hub and its neighbours) and none depends on the hub alone; the smoke test fails on a post with fewer than three.
+* **The pages people look up most are linked from the home page** (*Popular conditions*, *Popular medicines*: the first twelve of each hub's
+  "Start here" list, `_priority` in `content/conditions.json` and `content/medications.json`). The lists were chosen from UK search volume
+  (Ahrefs, 3 November 2026) weighted by how realistic a first-page result is for a new site: lupus, sinusitis, fibroids, slipped disc, hernia, thrush,
+  irritable bowel syndrome and peptic ulcer (difficulty 1 to 42, 11,000 to 123,000 searches a month) rather than the heavy head terms.
 
 ## 6. Credibility (YMYL)
 
@@ -135,7 +159,7 @@ requires. `tools/package-site.py` assigns every URL to exactly one group through
 | `/sitemaps/anatomy.xml` | the `/anatomy/`, `/systems/` and `/organs/` hubs, every organ article and body system | 31 |
 | `/sitemaps/clinical.xml` | physiology, symptoms, conditions, tests, the test-category hub and its indexable categories, biomarkers, imaging, procedures, first aid, health, comparisons | 245 |
 | `/sitemaps/medications.xml` | medications, the class hub, drug classes, drug targets | 92 |
-| `/sitemaps/learning.xml` | `/medical-terms/`, `/study/` | 2 |
+| `/sitemaps/learning.xml` | `/medical-terms/`, `/study/`, the `/blog/` hub and every indexable post | 2 + the posts |
 
 Every entry carries only `<loc>` and a meaningful `<lastmod>`; `<changefreq>` and `<priority>` are never
 emitted, because Google does not use them (specification section 8). One function decides membership —
@@ -155,6 +179,17 @@ is served `X-Robots-Tag: noindex, follow` from `.htaccess` and `vercel.json`, be
 prerendered HTML and never runs the script that used to set it. Rendering assets are never blocked, and the
 clinical tools under `/tools/` are indexable pages.
 
+### The blog and its feed
+
+A post's page title is `<name> | Anatomy Nexus` and its `name` is limited to 15 to 49 characters so the title fits the 65 the
+smoke test allows. The search snippet is the post's `summary` (70 to 160 characters, or its leading whole sentences that fit) or an
+explicit `metaDescription`; the compiler derives and validates it (`derive_meta_description` in `tools/build-content.py`), so a post
+cannot be published with a snippet that the smoke test would reject. `feed.xml` is RSS 2.0 with the 50 newest indexable posts
+(title, link, guid, publication date, kind and summary), newest first, absolute HTTPS links only; the packager writes it for a
+production build and the hub's RSS button and `<link rel="alternate">` point at it. The smoke test fetches it and checks that every
+item is a sitemap URL. News briefs are dated, attributed summaries of an official announcement, never a prediction or advice; they are
+not submitted to Google News (a news sitemap would need a publisher application), and old briefs stay on the site as dated records.
+
 ## 9. Performance
 
 Article pages no longer load the 13 MB model: the 3D view is a static preview image (`site/previews/`, rendered
@@ -162,8 +197,13 @@ by `tools/render-previews.mjs` with the brand plate in the corner, also used as 
 vulva, shows the modelled structures around it; pages without a
 3D view share `site/og-cover.png`, the site-wide cover with the logo and positioning line) with a *Load the 3D model* button that swaps in the
 explorer iframe; without scripts the button is a link to the explorer. Pages ship as static HTML with no
-client-side rendering on the critical path, one small stylesheet and no web fonts; images carry width and
-height; the model, JSON and vendor code have long cache lifetimes (`.htaccess`).
+client-side rendering on the critical path and one stylesheet; the one typeface (Inter, self-hosted, `font-display: swap`) is not preloaded (measured:
+no gain when the server compresses, and up to 1.4 s later on a throttled phone when it does not, because the font competes with the render-blocking stylesheet);
+the 3D preview image is the largest thing above the fold on an article page, so it loads eagerly at high priority, not lazily; images carry width and
+height; the home hero is WebP (80 KB, from 176 KB) with the JPEG as fallback; the model, JSON and vendor code have long cache lifetimes (`.htaccess`).
+Measure against a compressing server (the production server compresses text with Brotli or gzip): an uncompressed local server makes the 60 KB
+stylesheet and 100 KB of script look six times as heavy. Lighthouse on five templates, mobile, simulated slow 4G, compressed: performance 98 to 100,
+largest contentful paint 1.7 to 2.3 s, layout shift 0 to 0.03, accessibility and SEO 100 (details in `docs/seo/audit-2026-11-03.md`).
 
 ## 10. Owner checklist (needs the site owner's Google account)
 

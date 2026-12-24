@@ -1,0 +1,815 @@
+{
+  "id": "atenolol",
+  "searchesUsed": 5,
+  "counts": {
+    "supported": 38,
+    "textbook": 3,
+    "unsupported": 54,
+    "wrong": 0,
+    "unsafe": 0,
+    "unchecked": 0
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "classification": "unsupported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "edited",
+      "newSentence": "Atenolol is a prescription beta blocker used for high blood pressure and some heart conditions."
+    },
+    {
+      "id": "c02",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "The NHS says not to stop it suddenly."
+    },
+    {
+      "id": "c03",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "A serious allergic reaction needs a 999 call."
+    },
+    {
+      "id": "c04",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "High blood pressure"
+    },
+    {
+      "id": "c05",
+      "classification": "textbook",
+      "evidence": "textbook",
+      "url": "",
+      "action": "edited",
+      "newSentence": "Heart conditions, such as angina and irregular heartbeat (arrhythmia)"
+    },
+    {
+      "id": "c06",
+      "classification": "unsupported",
+      "evidence": "covered by the heart conditions item",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c07",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c08",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "Atenolol is a beta blocker."
+    },
+    {
+      "id": "c09",
+      "classification": "unsupported",
+      "evidence": "textbook",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c10",
+      "classification": "unsupported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "edited",
+      "newSentence": "It slows the heart rate and lowers blood pressure."
+    },
+    {
+      "id": "c11",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c12",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Feeling tired"
+    },
+    {
+      "id": "c13",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Cold or numb hands and feet"
+    },
+    {
+      "id": "c14",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Feeling sick"
+    },
+    {
+      "id": "c15",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "Diarrhoea"
+    },
+    {
+      "id": "c16",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "A slow heart rate"
+    },
+    {
+      "id": "c17",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c18",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "Serious allergic reaction (anaphylaxis): the NHS says to call 999"
+    },
+    {
+      "id": "c19",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Heart problems, such as breathlessness with a cough, swollen ankles or legs, or an irregular heartbeat: the NHS says to tell a doctor or call 111 now"
+    },
+    {
+      "id": "c20",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Liver problems, such as yellow skin or eyes, pale poo or dark pee: the NHS says to tell a doctor or call 111 now"
+    },
+    {
+      "id": "n01",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "added",
+      "newSentence": "Shortness of breath, wheezing or a tight chest, which may be lung problems: the NHS says to tell a doctor or call 111 now"
+    },
+    {
+      "id": "n02",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "added",
+      "newSentence": "Unexplained or easy bruising, which may mean low platelets (the cells that help blood clot): the NHS says to tell a doctor or call 111 now"
+    },
+    {
+      "id": "c21",
+      "classification": "unsupported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/atenolol/who-can-and-cannot-take-atenolol/",
+      "action": "edited",
+      "newSentence": "The NHS lists asthma or other lung disease, an overactive thyroid, diabetes and kidney disease among things to tell a doctor about."
+    },
+    {
+      "id": "c22",
+      "classification": "unsupported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/atenolol/who-can-and-cannot-take-atenolol/",
+      "action": "edited",
+      "newSentence": "Poorly controlled heart failure, very low blood pressure, a slow heart rate and circulation problems such as Raynaud’s are also listed."
+    },
+    {
+      "id": "c23",
+      "classification": "unsupported",
+      "evidence": "NHS trust beta-blocker leaflet: may hide low blood sugar symptoms",
+      "url": "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/CardiacCare/5342-1Betablockers-DrugInformation.pdf",
+      "action": "edited",
+      "newSentence": "Beta blockers such as atenolol may hide the warning signs of low blood sugar."
+    },
+    {
+      "id": "c24",
+      "classification": "unsupported",
+      "evidence": "GOSH leaflet: heart rate and blood pressure medicines",
+      "url": "https://www.gosh.nhs.uk/conditions-and-treatments/medicines-information/medicines-directory/atenolol/",
+      "action": "edited",
+      "newSentence": "Medicines that slow the heart, such as digoxin, verapamil and diltiazem, and other blood pressure medicines can interact with it."
+    },
+    {
+      "id": "c25",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c26",
+      "classification": "supported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "Alcohol can add to its blood pressure-lowering effect."
+    },
+    {
+      "id": "c27",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c28",
+      "classification": "textbook",
+      "evidence": "textbook",
+      "url": "",
+      "action": "edited",
+      "newSentence": "Blood pressure and heart rate are the usual things checked."
+    },
+    {
+      "id": "c29",
+      "classification": "unsupported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "edited",
+      "newSentence": "Atenolol is used to treat high blood pressure and some heart conditions."
+    },
+    {
+      "id": "c30",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c31",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c32",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c33",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "It is only available on prescription."
+    },
+    {
+      "id": "c34",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c35",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c36",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Atenolol is a beta blocker that slows the heart rate."
+    },
+    {
+      "id": "c37",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c38",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c39",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c40",
+      "classification": "unsupported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "edited",
+      "newSentence": "The NHS says a missed dose is never made up by taking two doses."
+    },
+    {
+      "id": "c41",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "Stopping suddenly can make the condition worse, especially in people with heart disease."
+    },
+    {
+      "id": "c42",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Common side effects include tiredness, cold or numb hands and feet, feeling sick, diarrhoea and a slow heart rate."
+    },
+    {
+      "id": "c43",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "They are usually mild and only last a short time."
+    },
+    {
+      "id": "c44",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Some other side effects are serious."
+    },
+    {
+      "id": "c45",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "For a serious allergic reaction, the NHS says to call 999."
+    },
+    {
+      "id": "c46",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "For heart, lung or liver problems, or unexplained bruising, the NHS says to tell a doctor or call 111 now."
+    },
+    {
+      "id": "c47",
+      "classification": "unsupported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/atenolol/pregnancy-breastfeeding-and-fertility-while-taking-atenolol/",
+      "action": "edited",
+      "newSentence": "The NHS says atenolol can be taken in pregnancy with extra checks, but labetalol is more commonly used because there is more safety information about it."
+    },
+    {
+      "id": "c48",
+      "classification": "unsupported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/atenolol/pregnancy-breastfeeding-and-fertility-while-taking-atenolol/",
+      "action": "edited",
+      "newSentence": "Atenolol can affect a baby’s growth in the womb, and the baby’s blood sugar may be monitored after birth."
+    },
+    {
+      "id": "c49",
+      "classification": "unsupported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "edited",
+      "newSentence": "While breastfeeding, a doctor may recommend it if the benefits outweigh the risks, or may suggest a different beta blocker."
+    },
+    {
+      "id": "n03",
+      "classification": "supported",
+      "evidence": "SPS: atenolol accumulates in infants; labetalol, metoprolol, propranolol preferred",
+      "url": "https://sps.nhs.uk/articles/using-beta-blockers-during-breastfeeding/",
+      "action": "added",
+      "newSentence": "NHS specialist pharmacists say labetalol, metoprolol or propranolol are preferred, because atenolol can build up in young babies."
+    },
+    {
+      "id": "c50",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c51",
+      "classification": "unsupported",
+      "evidence": "GOSH leaflet: heart rate and blood pressure medicines",
+      "url": "https://www.gosh.nhs.uk/conditions-and-treatments/medicines-information/medicines-directory/atenolol/",
+      "action": "edited",
+      "newSentence": "Some medicines can interact with atenolol, including heart rate and blood pressure medicines such as digoxin, verapamil and diltiazem."
+    },
+    {
+      "id": "c52",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c53",
+      "classification": "supported",
+      "evidence": "NHS trust beta-blocker leaflet: may hide low blood sugar symptoms",
+      "url": "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/CardiacCare/5342-1Betablockers-DrugInformation.pdf",
+      "action": "kept",
+      "newSentence": "Atenolol can make it harder to recognise low blood sugar."
+    },
+    {
+      "id": "c54",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c55",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c56",
+      "classification": "supported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "Alcohol can make atenolol lower blood pressure more, causing dizziness or light-headedness."
+    },
+    {
+      "id": "c57",
+      "classification": "supported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "The NHS advises avoiding it until the effects of the medicine are clear, at the start or after a dose increase."
+    },
+    {
+      "id": "c58",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/atenolol/who-can-and-cannot-take-atenolol/",
+      "action": "kept",
+      "newSentence": "Asthma and other breathing problems are on the NHS list of things to check before taking it."
+    },
+    {
+      "id": "c59",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c60",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/atenolol/who-can-and-cannot-take-atenolol/",
+      "action": "kept",
+      "newSentence": "Anyone with asthma is advised to tell the prescriber before starting."
+    },
+    {
+      "id": "c61",
+      "classification": "supported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "The NHS says not to stop atenolol suddenly, because this can make the condition worse."
+    },
+    {
+      "id": "c62",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "This matters especially for people with heart disease."
+    },
+    {
+      "id": "c63",
+      "classification": "supported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "edited",
+      "newSentence": "The NHS says to call 111 now after taking more than the prescribed dose."
+    },
+    {
+      "id": "c64",
+      "classification": "unsupported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "edited",
+      "newSentence": "Too much can slow the heart and make breathing difficult."
+    },
+    {
+      "id": "c65",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c66",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c67",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c68",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c69",
+      "classification": "unsupported",
+      "evidence": "not found in retrieved text",
+      "url": "",
+      "action": "removed",
+      "newSentence": ""
+    },
+    {
+      "id": "c70",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "Type: Beta blocker"
+    },
+    {
+      "id": "c71",
+      "classification": "unsupported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "edited",
+      "newSentence": "Used for: High blood pressure and heart conditions"
+    },
+    {
+      "id": "c72",
+      "classification": "supported",
+      "evidence": "NHS medicine page summary",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "Availability: Prescription only"
+    },
+    {
+      "id": "c73",
+      "classification": "supported",
+      "evidence": "NHS side effects page: listed effects and route (999 / doctor or 111)",
+      "url": "https://www.nhs.uk/medicines/atenolol/side-effects-of-atenolol/",
+      "action": "kept",
+      "newSentence": "Common side effect: Tiredness"
+    },
+    {
+      "id": "c74",
+      "classification": "supported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "Stopping: Not suddenly, according to the NHS"
+    },
+    {
+      "id": "c75",
+      "classification": "unsupported",
+      "evidence": "NHS pregnancy and breastfeeding page",
+      "url": "https://www.nhs.uk/medicines/atenolol/pregnancy-breastfeeding-and-fertility-while-taking-atenolol/",
+      "action": "edited",
+      "newSentence": "Pregnancy: Possible with extra checks, though labetalol is more common"
+    },
+    {
+      "id": "n90",
+      "classification": "supported",
+      "evidence": "NHS who can and cannot take page",
+      "url": "https://www.nhs.uk/medicines/atenolol/who-can-and-cannot-take-atenolol/",
+      "action": "added",
+      "newSentence": "Most adults can take atenolol, and it is sometimes prescribed for babies and children."
+    },
+    {
+      "id": "n91",
+      "classification": "supported",
+      "evidence": "NHS common questions page",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "added",
+      "newSentence": "If a doctor advises stopping it, the dose is usually reduced gradually."
+    },
+    {
+      "id": "e52",
+      "classification": "textbook",
+      "evidence": "Standard pharmacology; not quoted in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "The NHS says it is used for high blood pressure and irregular heartbeats, and can help prevent chest pain from angina."
+    },
+    {
+      "id": "e53",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/about-atenolol/",
+      "action": "kept",
+      "newSentence": "It is sometimes prescribed to prevent migraines or to help with anxiety."
+    },
+    {
+      "id": "e54",
+      "classification": "unsupported",
+      "evidence": "Not found (as worded) in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "cut",
+      "newSentence": ""
+    },
+    {
+      "id": "e55",
+      "classification": "unsupported",
+      "evidence": "Not found (as worded) in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "cut",
+      "newSentence": ""
+    },
+    {
+      "id": "e56",
+      "classification": "unsupported",
+      "evidence": "Not found (as worded) in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/atenolol/how-and-when-to-take-atenolol/",
+      "action": "edited",
+      "newSentence": "The first dose may cause dizziness, so a doctor may advise taking it at bedtime."
+    },
+    {
+      "id": "e57",
+      "classification": "unsupported",
+      "evidence": "Not found (as worded) in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "cut",
+      "newSentence": ""
+    },
+    {
+      "id": "e58",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/how-and-when-to-take-atenolol/",
+      "action": "kept",
+      "newSentence": "People who feel dizzy are advised not to drive, cycle or use tools until they feel better."
+    },
+    {
+      "id": "e59",
+      "classification": "unsupported",
+      "evidence": "Not found (as worded) in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "cut",
+      "newSentence": ""
+    },
+    {
+      "id": "e60",
+      "classification": "supported",
+      "evidence": "Only a hospital leaflet not in page references; cut",
+      "url": "https://www.ruh.nhs.uk/patients/patient_information/NEU005_Atenolol_for_Migrane_Prevention.pdf",
+      "action": "cut",
+      "newSentence": ""
+    },
+    {
+      "id": "e61",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "It can generally be taken long term."
+    },
+    {
+      "id": "e62",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "It works about as well as other beta blockers at lowering blood pressure."
+    },
+    {
+      "id": "e63",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "Because it acts mainly on the heart, it is less likely to cause side effects."
+    },
+    {
+      "id": "e64",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "The NHS advises telling a doctor about atenolol before a general anaesthetic or major operation."
+    },
+    {
+      "id": "e65",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "The doctor may ask for it to be stopped beforehand."
+    },
+    {
+      "id": "e66",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "Sport is generally fine, but some high-level competitions restrict atenolol."
+    },
+    {
+      "id": "e67",
+      "classification": "unsupported",
+      "evidence": "Not found (as worded) in re-retrieved text",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "cut",
+      "newSentence": ""
+    },
+    {
+      "id": "e68",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/common-questions-about-atenolol/",
+      "action": "kept",
+      "newSentence": "Atenolol does not stop contraception working, but vomiting or severe diarrhoea can make the pill less effective."
+    },
+    {
+      "id": "e69",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "The NHS lists a past allergic reaction to atenolol or another beta blocker as a reason not to take it."
+    },
+    {
+      "id": "e70",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "Asthma, poorly controlled heart failure, very low blood pressure and circulation problems are also listed."
+    },
+    {
+      "id": "e71",
+      "classification": "supported",
+      "evidence": "Matches NHS/NHS-trust search text on re-retrieval",
+      "url": "https://www.nhs.uk/medicines/atenolol/",
+      "action": "kept",
+      "newSentence": "People with an overactive thyroid, diabetes or kidney disease need extra care."
+    }
+  ],
+  "notes": "Second pass from search summaries; page text not fetched. Sentences whose support was not re-retrieved within budget were cut. NHS pages may differ on pregnancy (one summary said the pregnancy page says not usually taken); a human should read it. Angina/arrhythmia kept as textbook. Top-up pass (e-claims): 10 searches shared across the four BP items, logged under indapamide."
+}

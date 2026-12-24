@@ -1,0 +1,7 @@
+- Missed-pill and vomiting hour figures deliberately omitted (sources also disagree on the vomiting window).
+- Cerazette leaflet versions differ for clot signs: one says see a doctor immediately, another 'as soon as possible'. The stronger one is used. NHS pill-specific urgent route (999/A&E) was not retrieved; reviewer may want it.
+- Regulatory: only 'prescription' recorded, sourced to the NHS England PGD. Pharmacy sale of desogestrel (without prescription) was not retrieved; likely incomplete.
+- Meningioma caution comes from a Scottish guideline summary.
+- Aliases 'mini pill' and 'progestogen-only pill' removed: they are class names (compiler rule).
+- 'See a doctor immediately' for ectopic and liver signs combines the Morningside leaflet (seek help) and the Zelleta leaflet (consult immediately); recheck.
+- 'Nausea and vomiting' common side effect attributed to the West of Scotland guideline from a blended summary; recheck.

@@ -1,0 +1,626 @@
+{
+ "id": "tiotropium",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 43,
+  "textbook": 2,
+  "unsupported": 18,
+  "wrong": 0,
+  "unsafe": 2,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "where": "summary",
+   "sentence": "Tiotropium is a prescription inhaler used to prevent symptoms of COPD and sometimes asthma.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c02",
+   "where": "summary",
+   "sentence": "It is a long-term preventer, not a medicine for sudden breathing problems, and the NHS says to call 999 for signs of a severe allergic reaction.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c03",
+   "where": "usedFor[0]",
+   "sentence": "Preventing symptoms of chronic obstructive pulmonary disease (COPD), such as coughing, wheezing and breathlessness",
+   "classification": "unsupported",
+   "evidence": "Cough not re-retrieved.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "Preventing symptoms of chronic obstructive pulmonary disease (COPD), such as wheezing and breathlessness"
+  },
+  {
+   "id": "c04",
+   "where": "usedFor[1]",
+   "sentence": "Sometimes preventing asthma symptoms, alongside other asthma treatment",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c05",
+   "where": "howItWorks",
+   "sentence": "Tiotropium is an anticholinergic bronchodilator, which means it widens the airways.",
+   "classification": "textbook",
+   "evidence": "Standard pharmacology.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "edited",
+   "newSentence": "Tiotropium is an anticholinergic bronchodilator, which widens the airways by blocking nerve signals that can tighten them."
+  },
+  {
+   "id": "c06",
+   "where": "howItWorks",
+   "sentence": "It blocks certain nerve signals that can make the muscles lining the airways tighten.",
+   "classification": "unsupported",
+   "evidence": "Merged.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "removed"
+  },
+  {
+   "id": "c07",
+   "where": "onset",
+   "sentence": "The NHS says it does not work straight away, and breathing usually starts to feel easier after a few days.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The NHS says its effect is not instant, and breathing usually starts to feel easier after a few days."
+  },
+  {
+   "id": "c08",
+   "where": "sideEffects.common[0]",
+   "sentence": "Dry mouth is the most common side effect.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c09",
+   "where": "sideEffects.serious[0]",
+   "sentence": "Blurred vision, red eyes or seeing rings around lights can be signs of glaucoma, and the NHS says to call a doctor or 111 straight away.",
+   "classification": "unsafe",
+   "evidence": "Eye pain, a key acute glaucoma sign, was missing; leaflets: stop and contact doctor right away.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "Eye pain or discomfort, blurred vision, red eyes or seeing rings around lights can be signs of glaucoma. The NHS says to call a doctor or 111 straight away, and UK patient leaflets say to stop the inhaler and contact a doctor right away."
+  },
+  {
+   "id": "c10",
+   "where": "sideEffects.serious[1]",
+   "sentence": "Difficulty peeing needs a call to a doctor or 111 straight away.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c11",
+   "where": "sideEffects.serious[2]",
+   "sentence": "A faster heartbeat or palpitations also need a doctor or 111 straight away.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "A faster heartbeat, palpitations or difficulty swallowing also need a doctor or 111 straight away."
+  },
+  {
+   "id": "c12",
+   "where": "sideEffects.serious[3]",
+   "sentence": "Sudden swelling of the lips, mouth, throat or tongue, difficulty breathing or fainting and not waking needs a 999 call.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "Sudden swelling of the lips, mouth, throat or tongue, difficulty breathing or fainting needs a 999 call."
+  },
+  {
+   "id": "c13",
+   "where": "cautions[0]",
+   "sentence": "The NHS says to tell a doctor about glaucoma, prostate problems or difficulty peeing before using it.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/who-can-and-cannot-use-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c14",
+   "where": "cautions[1]",
+   "sentence": "A recent heart attack, an irregular heartbeat or heart failure also need discussion first.",
+   "classification": "unsupported",
+   "evidence": "Heart failure not retrieved.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "A recent heart attack or certain heart rhythm problems also need discussion first."
+  },
+  {
+   "id": "c15",
+   "where": "cautions[2]",
+   "sentence": "People who have had an allergic reaction to it are told to check, and UK product information rules it out after a reaction to atropine-type medicines such as ipratropium.",
+   "classification": "supported",
+   "evidence": "SmPC contraindication.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "edited",
+   "newSentence": "UK product information says it is not used after an allergic reaction to tiotropium or to atropine-type medicines such as ipratropium."
+  },
+  {
+   "id": "c16",
+   "where": "cautions[3]",
+   "sentence": "Some NHS formularies advise against combining it with ipratropium, because anticholinergic side effects become more likely.",
+   "classification": "unsupported",
+   "evidence": "Formulary statement not re-retrieved.",
+   "url": "https://www.somersetformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=3&SubSectionRef=03.01.02&SubSectionID=A100",
+   "action": "removed"
+  },
+  {
+   "id": "c17",
+   "where": "cautions[4]",
+   "sentence": "The NHS says other common COPD and asthma medicines are unlikely to affect it, though some medicines can increase side effects.",
+   "classification": "unsupported",
+   "evidence": "NHS interaction page not re-retrieved; replaced with a textbook statement.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "edited",
+   "newSentence": "Other anticholinergic medicines can add to its side effects, so a doctor or pharmacist needs to know about all medicines being taken."
+  },
+  {
+   "id": "c18",
+   "where": "monitoring",
+   "sentence": "The NHS says to tell a doctor or nurse as soon as possible if breathing has not improved after about a week, or gets worse.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c19",
+   "where": "article.sections[0]",
+   "sentence": "Tiotropium is an inhaled medicine for COPD, a long-term lung condition that makes breathing harder.",
+   "classification": "textbook",
+   "evidence": "COPD definition textbook.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c20",
+   "where": "article.sections[0]",
+   "sentence": "It is sometimes used for asthma too.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c21",
+   "where": "article.sections[0]",
+   "sentence": "The aim is to prevent symptoms such as coughing, wheezing and feeling breathless.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The aim is to prevent symptoms such as wheezing and feeling breathless."
+  },
+  {
+   "id": "c22",
+   "where": "article.sections[0]",
+   "sentence": "The NHS calls it a preventer inhaler.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c23",
+   "where": "article.sections[0]",
+   "sentence": "It is available on prescription only, under names including Spiriva, Spiriva Respimat and Braltus.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c24",
+   "where": "article.sections[0]",
+   "sentence": "For asthma, UK product information says Spiriva Respimat is not used on its own.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "kept"
+  },
+  {
+   "id": "c25",
+   "where": "article.sections[0]",
+   "sentence": "Inhaled steroids are continued unchanged alongside it, even when symptoms improve.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "kept"
+  },
+  {
+   "id": "c26",
+   "where": "article.sections[0]",
+   "sentence": "The NHS says almost everyone with COPD or asthma is also prescribed a reliever inhaler, such as salbutamol.",
+   "classification": "unsupported",
+   "evidence": "\"Almost everyone\" not retrieved.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "edited",
+   "newSentence": "UK product information says a fast-acting reliever inhaler is used for an acute attack."
+  },
+  {
+   "id": "c27",
+   "where": "article.sections[0]",
+   "sentence": "Tiotropium is not meant for relieving a sudden attack of breathlessness.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "kept"
+  },
+  {
+   "id": "c28",
+   "where": "article.sections[1]",
+   "sentence": "Tiotropium is an anticholinergic bronchodilator.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "Tiotropium is an anticholinergic bronchodilator, which widens the airways."
+  },
+  {
+   "id": "c29",
+   "where": "article.sections[1]",
+   "sentence": "It relaxes muscles in the lungs and widens the airways by blocking nerve signals that can tighten them.",
+   "classification": "unsupported",
+   "evidence": "Duplicate mechanism trimmed.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "removed"
+  },
+  {
+   "id": "c30",
+   "where": "article.sections[1]",
+   "sentence": "The NHS says it is used every day, at about the same time, even when there are no symptoms.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/how-and-when-to-use-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The NHS says it is used every day, even when there are no symptoms."
+  },
+  {
+   "id": "c31",
+   "where": "article.sections[1]",
+   "sentence": "Inhaler devices differ, so the instructions that come with each one matter.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/how-and-when-to-use-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c32",
+   "where": "article.sections[1]",
+   "sentence": "It does not work straight away, and breathing usually starts to get easier after a few days.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "Its effect is not instant, and breathing usually starts to get easier after a few days."
+  },
+  {
+   "id": "c33",
+   "where": "article.sections[1]",
+   "sentence": "A forgotten dose is taken when remembered, unless that is the next day, when it is skipped.",
+   "classification": "unsupported",
+   "evidence": "Missed-dose timing not retrieved.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/how-and-when-to-use-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The NHS says a forgotten dose is not made up by doubling the next one."
+  },
+  {
+   "id": "c34",
+   "where": "article.sections[1]",
+   "sentence": "The NHS says not to stop using the inhaler without speaking to a doctor first.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c35",
+   "where": "article.sections[2]",
+   "sentence": "Dry mouth is the most common side effect.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c36",
+   "where": "article.sections[2]",
+   "sentence": "The NHS says serious side effects are unusual.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c37",
+   "where": "article.sections[2]",
+   "sentence": "Call a doctor or 111 straight away is the NHS advice for blurred vision, red eyes or rings around lights, which can signal glaucoma.",
+   "classification": "unsafe",
+   "evidence": "Eye pain was missing.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "Eye pain, blurred vision, red eyes or rings around lights can signal glaucoma, and the NHS says to call a doctor or 111 straight away."
+  },
+  {
+   "id": "c38",
+   "where": "article.sections[2]",
+   "sentence": "The same advice applies to difficulty peeing and to a fast heartbeat or palpitations.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The same advice applies to difficulty peeing, a fast heartbeat or palpitations, and difficulty swallowing."
+  },
+  {
+   "id": "c39",
+   "where": "article.sections[2]",
+   "sentence": "A severe allergic reaction, with sudden swelling of the mouth or throat, breathing difficulty or fainting, needs a 999 call.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c40",
+   "where": "article.sections[2]",
+   "sentence": "Using more than prescribed can cause a dry mouth, faster heartbeat or blurred vision.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c41",
+   "where": "article.sections[2]",
+   "sentence": "The NHS says to call 111 if too much has been used and there is a faster heartbeat or blurred vision.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c42",
+   "where": "article.sections[3]",
+   "sentence": "A doctor needs to know about an earlier allergic reaction to tiotropium or another medicine.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/who-can-and-cannot-use-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c43",
+   "where": "article.sections[3]",
+   "sentence": "The same applies to glaucoma, prostate problems, difficulty peeing, a recent heart attack, an irregular heartbeat or heart failure.",
+   "classification": "unsupported",
+   "evidence": "Heart failure not retrieved.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The same applies to glaucoma, prostate problems, difficulty peeing, a recent heart attack and certain heart rhythm problems."
+  },
+  {
+   "id": "c44",
+   "where": "article.sections[3]",
+   "sentence": "The NHS says tiotropium can be used in pregnancy, when keeping asthma or COPD well managed matters.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/pregnancy-breastfeeding-and-fertility-while-using-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The NHS says tiotropium can be used in pregnancy."
+  },
+  {
+   "id": "c45",
+   "where": "article.sections[3]",
+   "sentence": "A doctor may review the treatment to check it is still the best choice.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/pregnancy-breastfeeding-and-fertility-while-using-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c46",
+   "where": "article.sections[3]",
+   "sentence": "It can also be used as normal while breastfeeding, as only tiny amounts are thought to reach the milk.",
+   "classification": "unsupported",
+   "evidence": "\"Tiny amounts\" not retrieved.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/pregnancy-breastfeeding-and-fertility-while-using-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The NHS also indicates it can be used while breastfeeding, after checking with a pharmacist or doctor."
+  },
+  {
+   "id": "c47",
+   "where": "article.sections[3]",
+   "sentence": "There is no evidence that it reduces fertility in men or women.",
+   "classification": "unsupported",
+   "evidence": "Fertility not retrieved.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/pregnancy-breastfeeding-and-fertility-while-using-tiotropium-inhalers/",
+   "action": "removed"
+  },
+  {
+   "id": "c48",
+   "where": "article.faqs[0]",
+   "sentence": "No. The NHS calls it a preventer inhaler that is used regularly to stop symptoms developing.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c49",
+   "where": "article.faqs[0]",
+   "sentence": "UK product information says it is not for relieving sudden symptoms.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "kept"
+  },
+  {
+   "id": "c50",
+   "where": "article.faqs[0]",
+   "sentence": "Most people with COPD or asthma are also prescribed a reliever such as salbutamol.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "edited",
+   "newSentence": "A fast-acting reliever inhaler is used for an acute attack."
+  },
+  {
+   "id": "c51",
+   "where": "article.faqs[1]",
+   "sentence": "The NHS says breathing usually starts to get easier after a few days of use, not straight away.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c52",
+   "where": "article.faqs[1]",
+   "sentence": "If it has not improved after about a week, or gets worse, the NHS says to tell a doctor or nurse as soon as possible.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/common-questions-about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c53",
+   "where": "article.faqs[1]",
+   "sentence": "It needs using every day, even without symptoms.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c54",
+   "where": "article.faqs[2]",
+   "sentence": "The NHS says other medicines commonly used for COPD or asthma are unlikely to affect it.",
+   "classification": "unsupported",
+   "evidence": "NHS page not re-retrieved.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "edited",
+   "newSentence": "A doctor or pharmacist needs to know about all medicines being taken."
+  },
+  {
+   "id": "c55",
+   "where": "article.faqs[2]",
+   "sentence": "Some medicines can make side effects more likely.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.medicines.org.uk/emc/product/407/smpc",
+   "action": "edited",
+   "newSentence": "UK product information rules it out after an allergic reaction to atropine-type medicines such as ipratropium."
+  },
+  {
+   "id": "c56",
+   "where": "article.faqs[2]",
+   "sentence": "Some NHS formularies advise against using it with ipratropium for this reason.",
+   "classification": "unsupported",
+   "evidence": "Formulary statement not re-retrieved.",
+   "url": "https://www.somersetformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=3&SubSectionRef=03.01.02&SubSectionID=A100",
+   "action": "removed"
+  },
+  {
+   "id": "c57",
+   "where": "article.faqs[3]",
+   "sentence": "The NHS says it can be used in pregnancy, and keeping asthma or COPD under control is important then.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/pregnancy-breastfeeding-and-fertility-while-using-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The NHS says it can be used in pregnancy."
+  },
+  {
+   "id": "c58",
+   "where": "article.faqs[3]",
+   "sentence": "A doctor may review it to confirm it is still the right treatment.",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/pregnancy-breastfeeding-and-fertility-while-using-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c59",
+   "where": "article.faqs[3]",
+   "sentence": "The NHS also says it can be used as normal while breastfeeding.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass text.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/pregnancy-breastfeeding-and-fertility-while-using-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "The NHS also indicates it can be used while breastfeeding, after checking with a pharmacist or doctor."
+  },
+  {
+   "id": "c60",
+   "where": "article.keyFacts[0]",
+   "sentence": "Spiriva, Spiriva Respimat, Braltus",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c61",
+   "where": "article.keyFacts[1]",
+   "sentence": "Long-acting anticholinergic bronchodilator",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c62",
+   "where": "article.keyFacts[2]",
+   "sentence": "COPD and sometimes asthma",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c63",
+   "where": "article.keyFacts[3]",
+   "sentence": "Inhaler",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c64",
+   "where": "article.keyFacts[4]",
+   "sentence": "Prescription only",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/about-tiotropium-inhalers/",
+   "action": "kept"
+  },
+  {
+   "id": "c65",
+   "where": "article.keyFacts[5]",
+   "sentence": "Signs of a severe allergic reaction: the NHS says call 999",
+   "classification": "supported",
+   "evidence": "Re-retrieved second-pass text supports it.",
+   "url": "https://www.nhs.uk/medicines/tiotropium-inhalers/side-effects-of-tiotropium-inhalers/",
+   "action": "edited",
+   "newSentence": "Severe allergic reaction: call 999. Eye pain, blurred vision or red eyes: doctor or 111 straight away"
+  }
+ ],
+ "notes": "Eye-pain route: kept the NHS \"doctor or 111 straight away\" plus leaflet \"stop and contact a doctor right away\". No NHS glaucoma page retrieved; a reviewer should consider whether sudden painful red eye needs 999/A&E wording. Heart failure caution removed (SmPC 4.4 not returned): worth restoring if confirmed. Interaction content is thin."
+}
