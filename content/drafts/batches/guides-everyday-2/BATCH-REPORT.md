@@ -84,3 +84,10 @@ Added to the same fragment (it now holds 10 new slugs: the 8 above plus these tw
 
 * **5-a-day-what-counts-as-a-portion** (21 sentences: 18 supported, 3 unsupported, of which 2 edited and 1 removed; 0 wrong). Added to the same fragment (now 11 new slugs). The checker flagged that the British Heart Foundation link between the 400g target and lower disease risk rests on a search summary, not verbatim text.
 * Searches: about 196 of 200 used in total. The budget is now spent; no further guides were started.
+
+---
+
+# Round 5 (1 more guide, written 2026-12-24)
+
+* **carbon-monoxide-poisoning-signs-and-prevention** (19 sentences: 10 supported, 9 unsupported and edited, 0 wrong). Added to the same fragment (now 12 new slugs). Only 4 second-pass searches were available, so the checker worked from search summaries and cut or re-attributed anything it could not see: the NHS-attributed alarm and servicing advice now credits UKHSA and the HSE, and the "24 hours a day" claim for NHS 111 was dropped. After the checker's edits I removed one duplicate sentence (the NHS 111 route appeared twice). The 46 per cent alarm figure is confirmed as UKHSA's 2020 figure, but its source survey was not. Worth a human re-check against the live NHS carbon monoxide page, which was seen only via summary.
+* Searches: the 200-search budget is now spent (about 200 by my count and the checkers' self-reports). No further guides were started.
