@@ -1,0 +1,1 @@
+NHS pages differ on age (adults and children 2+ vs 18+); wording kept vague. Confirm 'doctor or NHS 111 straight away' route strength for retention, bowel, UTI, leg swelling and heartbeat against the NHS side-effects page; eye pain route not retrieved, so omitted.

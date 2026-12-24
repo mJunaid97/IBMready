@@ -1,0 +1,1 @@
+- Minor difference: https://www.nhs.uk/medicines/lactulose/how-and-when-to-take-lactulose/ says "it can take 2 to 3 days to start working"; `summary`/`onset` say "at least 2 days". Not edited.

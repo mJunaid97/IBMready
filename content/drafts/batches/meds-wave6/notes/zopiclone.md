@@ -1,0 +1,4 @@
+- IMPORTANT gap in `sideEffects.serious`: https://www.nhs.uk/medicines/zopiclone/side-effects-of-zopiclone/ lists as serious (search summary wording) "difficulty breathing, sleepwalking or doing things while not fully awake, an allergic reaction (anaphylaxis), and mental health problems such as hallucinations, delusions, low mood, or thoughts of suicide or self-harm"; "Call your doctor or 111 if you develop memory loss (amnesia), hallucinations, delusions, low mood, or falls". The field omits these. Added to the article only.
+- The search tool said this side-effects page is older than the main NHS zopiclone page.
+- The NHS 111 mental health option is sourced to https://www.cpft.nhs.uk/helpinacrisis/ from a combined search summary.
+- lint `no-route` on article.sections[2] is existing text, copied unchanged.

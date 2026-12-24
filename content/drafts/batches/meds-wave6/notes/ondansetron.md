@@ -1,0 +1,2 @@
+- `regulatory[0].source.title` reads "NHS: Ondansetron" but its URL is an emc SmPC (https://www.medicines.org.uk/emc/product/101020/smpc). Mislabelled; not edited.
+- https://medlineplus.gov/druginfo/meds/a601209.html lists more symptoms needing urgent care than `sideEffects.serious` does (vision loss, irregular heartbeat, agitation, hallucinations, fever, seizures). Added to the article only.

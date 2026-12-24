@@ -1,0 +1,2 @@
+- Missed dose: NHS pages disagree. https://www.nhs.uk/medicines/mirabegron/how-and-when-to-take-mirabegron/ (search summary): skip if the next dose is due within 6 hours. https://www.nhs.uk/medicines/mirabegron/ uses a 12-hour cut-off. Article gives no cut-off.
+- No existing field contradicted.

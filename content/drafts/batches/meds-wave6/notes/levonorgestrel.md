@@ -1,0 +1,1 @@
+Second pass: NHS wording gives 'see a GP or nurse' for sudden lower tummy pain (possible ectopic pregnancy); check whether the NHS ectopic pregnancy page's stronger route should be added. 'Within 3 days' and buying/free-supply statements come from search summaries of NHS pages.
