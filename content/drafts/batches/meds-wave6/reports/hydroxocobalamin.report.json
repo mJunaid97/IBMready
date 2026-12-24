@@ -2,7 +2,7 @@
  "id": "hydroxocobalamin",
  "searchesUsed": 5,
  "counts": {
-  "supported": 51,
+  "supported": 53,
   "textbook": 4,
   "unsupported": 24,
   "wrong": 0,
@@ -77,13 +77,29 @@
   {
    "id": "c09",
    "classification": "supported",
+   "evidence": "NHS common side effects",
+   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
+   "action": "kept",
+   "newSentence": "Feeling or being sick and diarrhoea."
+  },
+  {
+   "id": "c10",
+   "classification": "supported",
+   "evidence": "NHS common side effects",
+   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
+   "action": "kept",
+   "newSentence": "Headache, dizziness and hot flushes."
+  },
+  {
+   "id": "c11",
+   "classification": "supported",
    "evidence": "NHS: call 999",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
    "action": "kept",
    "newSentence": "A serious allergic reaction (anaphylaxis) needs a 999 call."
   },
   {
-   "id": "c10",
+   "id": "c12",
    "classification": "supported",
    "evidence": "NHS: tell your doctor or call 111 immediately",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
@@ -91,7 +107,7 @@
    "newSentence": "An irregular heartbeat, or heartbeats that suddenly become more noticeable, mean telling a doctor or calling NHS 111 straight away."
   },
   {
-   "id": "c11",
+   "id": "c13",
    "classification": "unsupported",
    "evidence": "NHS: any other serious side effect call 111",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
@@ -99,7 +115,7 @@
    "newSentence": "Any other serious side effect also means calling NHS 111."
   },
   {
-   "id": "c12",
+   "id": "c14",
    "classification": "supported",
    "evidence": "NHS",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/who-can-and-cannot-have-hydroxocobalamin/",
@@ -107,7 +123,7 @@
    "newSentence": "It may not be suitable after an allergic reaction to hydroxocobalamin or any other medicine, or for people allergic to cobalt."
   },
   {
-   "id": "c13",
+   "id": "c15",
    "classification": "supported",
    "evidence": "NHS and leaflet",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/who-can-and-cannot-have-hydroxocobalamin/",
@@ -115,7 +131,7 @@
    "newSentence": "A doctor needs to know about low potassium levels or an irregular or fast heartbeat."
   },
   {
-   "id": "c14",
+   "id": "c16",
    "classification": "supported",
    "evidence": "NHS",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/pregnancy-breastfeeding-and-fertility-while-having-hydroxocobalamin/",
@@ -123,7 +139,7 @@
    "newSentence": "The NHS says it can be used in pregnancy, and that treating a lack of vitamin B12 matters for parent and baby."
   },
   {
-   "id": "c15",
+   "id": "c17",
    "classification": "supported",
    "evidence": "NHS",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/pregnancy-breastfeeding-and-fertility-while-having-hydroxocobalamin/",
@@ -131,7 +147,7 @@
    "newSentence": "The NHS says it can be had while breastfeeding, and suggests checking with a pharmacist or doctor first."
   },
   {
-   "id": "c16",
+   "id": "c18",
    "classification": "supported",
    "evidence": "NHS main page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -139,7 +155,7 @@
    "newSentence": "A doctor needs to know about other medicines, including the contraceptive pill."
   },
   {
-   "id": "c17",
+   "id": "c19",
    "classification": "unsupported",
    "evidence": "not retrieved",
    "url": "",
@@ -147,7 +163,7 @@
    "newSentence": ""
   },
   {
-   "id": "c18",
+   "id": "c20",
    "classification": "unsupported",
    "evidence": "\"not while dizzy\" not retrieved",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -155,7 +171,7 @@
    "newSentence": "The NHS says it generally does not affect driving, and anyone unsure can ask a doctor."
   },
   {
-   "id": "c19",
+   "id": "c21",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -163,7 +179,7 @@
    "newSentence": "The cause of the deficiency shapes how long injections continue, and some people need them for life."
   },
   {
-   "id": "c20",
+   "id": "c22",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -171,7 +187,7 @@
    "newSentence": "Hydroxocobalamin is a manufactured form of vitamin B12."
   },
   {
-   "id": "c21",
+   "id": "c23",
    "classification": "unsupported",
    "evidence": "prevention not retrieved",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -179,15 +195,15 @@
    "newSentence": "It is used to treat anaemia caused by not having enough of this vitamin."
   },
   {
-   "id": "c22",
+   "id": "c24",
    "classification": "textbook",
-   "evidence": "definition",
+   "evidence": "definition; removed here to keep textbook share low",
    "url": "",
-   "action": "kept",
-   "newSentence": "Anaemia means the body does not have enough healthy red blood cells."
+   "action": "removed",
+   "newSentence": ""
   },
   {
-   "id": "c23",
+   "id": "c25",
    "classification": "unsupported",
    "evidence": "not retrieved; textbook quota",
    "url": "",
@@ -195,7 +211,7 @@
    "newSentence": ""
   },
   {
-   "id": "c24",
+   "id": "c26",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -203,7 +219,7 @@
    "newSentence": "Some people lack it because of their diet."
   },
   {
-   "id": "c25",
+   "id": "c27",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -211,7 +227,7 @@
    "newSentence": "Others lack it for reasons unrelated to diet, such as pernicious anaemia."
   },
   {
-   "id": "c26",
+   "id": "c28",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -219,7 +235,7 @@
    "newSentence": "People who cannot absorb enough vitamin B12 from food may need injections for the rest of their lives."
   },
   {
-   "id": "c27",
+   "id": "c29",
    "classification": "unsupported",
    "evidence": "place not retrieved",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -227,7 +243,7 @@
    "newSentence": "The medicine is given as an injection."
   },
   {
-   "id": "c28",
+   "id": "c30",
    "classification": "unsupported",
    "evidence": "not retrieved",
    "url": "",
@@ -235,7 +251,7 @@
    "newSentence": ""
   },
   {
-   "id": "c29",
+   "id": "c31",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -243,7 +259,7 @@
    "newSentence": "The NHS says treatment usually starts with more frequent injections."
   },
   {
-   "id": "c30",
+   "id": "c32",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -251,7 +267,7 @@
    "newSentence": "Once the condition improves, injections are given much less often."
   },
   {
-   "id": "c31",
+   "id": "c33",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -259,7 +275,7 @@
    "newSentence": "How long they continue depends on the cause of the deficiency."
   },
   {
-   "id": "c32",
+   "id": "c34",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -267,7 +283,7 @@
    "newSentence": "For a diet-related cause, the NHS says vitamin B12 tablets are another option."
   },
   {
-   "id": "c33",
+   "id": "c35",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -275,7 +291,7 @@
    "newSentence": "The medicine starts to work straight away."
   },
   {
-   "id": "c34",
+   "id": "c36",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -283,7 +299,7 @@
    "newSentence": "Even so, symptoms and blood levels can take days or weeks to improve."
   },
   {
-   "id": "c35",
+   "id": "c37",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -291,25 +307,9 @@
    "newSentence": "If an injection is missed, vitamin B12 levels may fall and health problems may get worse."
   },
   {
-   "id": "c36",
-   "classification": "unsupported",
-   "evidence": "not on NHS text retrieved",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c37",
-   "classification": "supported",
-   "evidence": "retrieved text of cited page",
-   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
-   "action": "kept",
-   "newSentence": "The most common effects are pain, swelling or itching where the injection was given."
-  },
-  {
    "id": "c38",
    "classification": "unsupported",
-   "evidence": "not retrieved",
+   "evidence": "not on NHS text retrieved",
    "url": "",
    "action": "removed",
    "newSentence": ""
@@ -320,15 +320,15 @@
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
    "action": "kept",
-   "newSentence": "Feeling sick, being sick, diarrhoea, headache, dizziness and hot flushes can also happen."
+   "newSentence": "The most common effects are pain, swelling or itching where the injection was given."
   },
   {
    "id": "c40",
-   "classification": "supported",
-   "evidence": "anaphylaxis rare",
-   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
-   "action": "edited",
-   "newSentence": "Serious allergic reactions are rare."
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
   },
   {
    "id": "c41",
@@ -336,10 +336,26 @@
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
    "action": "kept",
-   "newSentence": "The NHS says to call 999 if anaphylaxis is suspected."
+   "newSentence": "Feeling sick, being sick, diarrhoea, headache, dizziness and hot flushes can also happen."
   },
   {
    "id": "c42",
+   "classification": "supported",
+   "evidence": "anaphylaxis rare",
+   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
+   "action": "edited",
+   "newSentence": "Serious allergic reactions are rare."
+  },
+  {
+   "id": "c43",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 if anaphylaxis is suspected."
+  },
+  {
+   "id": "c44",
    "classification": "unsupported",
    "evidence": "skin reaction not retrieved",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
@@ -347,7 +363,7 @@
    "newSentence": "It says to call 111 straight away for other serious side effects, such as an irregular or suddenly noticeable heartbeat."
   },
   {
-   "id": "c43",
+   "id": "c45",
    "classification": "supported",
    "evidence": "MHRA Dec 2023 relayed: immediate or delayed",
    "url": "https://mot.southyorkshire.icb.nhs.uk/barnsley/files/Barnsley%20Communication%202024%2001%20-APC%20Memo%20January.pdf",
@@ -355,7 +371,7 @@
    "newSentence": "A reaction linked to cobalt sensitivity can start straight away or a few days after an injection."
   },
   {
-   "id": "c44",
+   "id": "c46",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/who-can-and-cannot-have-hydroxocobalamin/",
@@ -363,7 +379,7 @@
    "newSentence": "Most adults and children can have hydroxocobalamin, but it is not suitable for everyone."
   },
   {
-   "id": "c45",
+   "id": "c47",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -371,7 +387,7 @@
    "newSentence": "It may not suit people who have had a serious reaction to it before, or who are allergic to cobalt."
   },
   {
-   "id": "c46",
+   "id": "c48",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/who-can-and-cannot-have-hydroxocobalamin/",
@@ -379,7 +395,7 @@
    "newSentence": "The NHS also asks people to tell a doctor about low potassium or an irregular or fast heartbeat."
   },
   {
-   "id": "c47",
+   "id": "c49",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/pregnancy-breastfeeding-and-fertility-while-having-hydroxocobalamin/",
@@ -387,7 +403,7 @@
    "newSentence": "It can be given during pregnancy and breastfeeding, and checking with a pharmacist or doctor is suggested."
   },
   {
-   "id": "c48",
+   "id": "c50",
    "classification": "unsupported",
    "evidence": "supplements not retrieved",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -395,7 +411,7 @@
    "newSentence": "A doctor or nurse also needs to know about other medicines, including oral contraceptives."
   },
   {
-   "id": "c49",
+   "id": "c51",
    "classification": "unsupported",
    "evidence": "not retrieved",
    "url": "",
@@ -403,7 +419,7 @@
    "newSentence": ""
   },
   {
-   "id": "c50",
+   "id": "c52",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -411,28 +427,12 @@
    "newSentence": "The NHS says alcohol can be drunk during treatment because it does not affect how the medicine works."
   },
   {
-   "id": "c51",
+   "id": "c53",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
    "action": "kept",
    "newSentence": "Heavy regular drinking can, however, lead to folate deficiency anaemia, another cause of low red blood cells."
-  },
-  {
-   "id": "c52",
-   "classification": "unsupported",
-   "evidence": "not retrieved",
-   "url": "",
-   "action": "removed",
-   "newSentence": ""
-  },
-  {
-   "id": "c53",
-   "classification": "supported",
-   "evidence": "retrieved text of cited page",
-   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
-   "action": "edited",
-   "newSentence": "It does not usually affect driving, but dizziness is a possible side effect."
   },
   {
    "id": "c54",
@@ -444,6 +444,22 @@
   },
   {
    "id": "c55",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
+   "action": "edited",
+   "newSentence": "It does not usually affect driving, but dizziness is a possible side effect."
+  },
+  {
+   "id": "c56",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c57",
    "classification": "unsupported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -451,7 +467,7 @@
    "newSentence": "The NHS advises talking to a doctor if unsure about driving."
   },
   {
-   "id": "c56",
+   "id": "c58",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -459,7 +475,7 @@
    "newSentence": "Hydroxocobalamin is one form of vitamin B12 and is given as an injection."
   },
   {
-   "id": "c57",
+   "id": "c59",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -467,7 +483,7 @@
    "newSentence": "Tablets contain cyanocobalamin, another form of the vitamin."
   },
   {
-   "id": "c58",
+   "id": "c60",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -475,7 +491,7 @@
    "newSentence": "The NHS says which one is offered depends partly on whether the deficiency is linked to diet."
   },
   {
-   "id": "c59",
+   "id": "c61",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -483,7 +499,7 @@
    "newSentence": "Some people do."
   },
   {
-   "id": "c60",
+   "id": "c62",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -491,7 +507,7 @@
    "newSentence": "The NHS says people who cannot absorb enough vitamin B12 from food, or who have certain conditions, may need them for life."
   },
   {
-   "id": "c61",
+   "id": "c63",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -499,7 +515,7 @@
    "newSentence": "Where diet is the cause, other choices may be possible."
   },
   {
-   "id": "c62",
+   "id": "c64",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -507,7 +523,7 @@
    "newSentence": "A man-made form of vitamin B12"
   },
   {
-   "id": "c63",
+   "id": "c65",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -515,7 +531,7 @@
    "newSentence": "Vitamin B12 deficiency anaemia"
   },
   {
-   "id": "c64",
+   "id": "c66",
    "classification": "unsupported",
    "evidence": "place not retrieved",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -523,7 +539,7 @@
    "newSentence": "Injection"
   },
   {
-   "id": "c65",
+   "id": "c67",
    "classification": "textbook",
    "evidence": "injectable B12 is prescription-only",
    "url": "",
@@ -531,7 +547,7 @@
    "newSentence": "Prescription only"
   },
   {
-   "id": "c66",
+   "id": "c68",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
@@ -539,7 +555,7 @@
    "newSentence": "Call 999 for a suspected serious allergic reaction"
   },
   {
-   "id": "c67",
+   "id": "c69",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/who-can-and-cannot-have-hydroxocobalamin/",
@@ -547,7 +563,7 @@
    "newSentence": "After a serious reaction to it, or with cobalt allergy, it may not suit"
   },
   {
-   "id": "c68",
+   "id": "c70",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -555,7 +571,7 @@
    "newSentence": "Hydroxocobalamin is a man-made form of vitamin B12."
   },
   {
-   "id": "c69",
+   "id": "c71",
    "classification": "unsupported",
    "evidence": "prevention not retrieved",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -563,7 +579,7 @@
    "newSentence": "It is used to treat anaemia caused by a lack of vitamin B12."
   },
   {
-   "id": "c70",
+   "id": "c72",
    "classification": "unsupported",
    "evidence": "place not retrieved",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/",
@@ -571,7 +587,7 @@
    "newSentence": "It is given by injection."
   },
   {
-   "id": "c71",
+   "id": "c73",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -579,7 +595,7 @@
    "newSentence": "Vitamin B12 tablets contain another form, cyanocobalamin, which may be an option when the lack is linked to diet."
   },
   {
-   "id": "c72",
+   "id": "c74",
    "classification": "unsupported",
    "evidence": "not retrieved",
    "url": "",
@@ -587,7 +603,7 @@
    "newSentence": ""
   },
   {
-   "id": "c73",
+   "id": "c75",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -595,7 +611,7 @@
    "newSentence": "Some people who cannot absorb enough of it from food need treatment for life."
   },
   {
-   "id": "c74",
+   "id": "c76",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
@@ -603,7 +619,7 @@
    "newSentence": "Other causes of a lack include pernicious anaemia, which is not linked to diet."
   },
   {
-   "id": "c75",
+   "id": "c77",
    "classification": "textbook",
    "evidence": "standard",
    "url": "",
@@ -611,7 +627,7 @@
    "newSentence": "These medicines raise the level of vitamin B12 in the body."
   },
   {
-   "id": "c76",
+   "id": "c78",
    "classification": "unsupported",
    "evidence": "not retrieved",
    "url": "",
@@ -619,7 +635,7 @@
    "newSentence": ""
   },
   {
-   "id": "c77",
+   "id": "c79",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/common-questions-about-hydroxocobalamin/",
@@ -627,7 +643,7 @@
    "newSentence": "Symptoms and blood levels can take days or weeks to improve."
   },
   {
-   "id": "c78",
+   "id": "c80",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/who-can-and-cannot-have-hydroxocobalamin/",
@@ -635,7 +651,7 @@
    "newSentence": "Hydroxocobalamin may not suit people who are allergic to cobalt or who have had a serious reaction to it."
   },
   {
-   "id": "c79",
+   "id": "c81",
    "classification": "supported",
    "evidence": "retrieved text of cited page",
    "url": "https://www.nhs.uk/medicines/hydroxocobalamin/side-effects-of-hydroxocobalamin/",
