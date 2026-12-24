@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.13.0 — unreleased
+## v1.13.0 — 2026-12-24
 
 16 more medicines and 18 deeper pages: 138 medicines in all.
 
