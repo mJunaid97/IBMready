@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.13.1 — unreleased
+
+Safety corrections.
+
+- Apixaban and warfarin pages, and the two guides that mention it: a blow to the head now means A&E or 999 (Cambridge University Hospitals leaflets). The NHS medicine pages give NHS 111, so clinical review is still wanted.
+- Chlorphenamine: cautions now include recent MAOI use, epilepsy and the other conditions the NHS lists.
+- Cetirizine: removed "once a day", which the NHS does not say for children aged 6 to 11.
+
 ## v1.13.0 — 2026-12-24
 
 16 more medicines and 18 deeper pages: 138 medicines in all.
