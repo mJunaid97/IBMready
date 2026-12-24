@@ -1,0 +1,87 @@
+{
+ "id": "terbinafine",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 66,
+  "textbook": 2,
+  "unsupported": 8,
+  "wrong": 0,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "how-holes",
+   "classification": "unsupported",
+   "evidence": "mechanism not retrieved",
+   "url": "",
+   "action": "replaced with textbook",
+   "newSentence": ""
+  },
+  {
+   "id": "stop-liver",
+   "classification": "unsupported",
+   "evidence": "\"stop and call a doctor\" not retrieved; retrieved route is 111",
+   "url": "ts",
+   "action": "reworded to NHS 111; recheck NHS page",
+   "newSentence": ""
+  },
+  {
+   "id": "fever-rash",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "6months",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "finish",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "derbyshire",
+   "classification": "unsupported",
+   "evidence": "text not retrieved",
+   "url": "",
+   "action": "cut with reference",
+   "newSentence": ""
+  },
+  {
+   "id": "peeling",
+   "classification": "unsupported",
+   "evidence": "only irritation retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "breastfeeding",
+   "classification": "supported",
+   "evidence": "NHS main and pregnancy pages differ",
+   "url": "tp",
+   "action": "both stated",
+   "newSentence": ""
+  },
+  {
+   "id": "brand",
+   "classification": "unsupported",
+   "evidence": "generic placeholder",
+   "url": "",
+   "action": "brands {}",
+   "newSentence": ""
+  }
+ ],
+ "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims)."
+}

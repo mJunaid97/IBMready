@@ -2,9 +2,9 @@
  "id": "adrenaline",
  "searchesUsed": 6,
  "counts": {
-  "supported": 25,
+  "supported": 35,
   "textbook": 0,
-  "unsupported": 55,
+  "unsupported": 45,
   "wrong": 3,
   "unsafe": 0,
   "unchecked": 0
@@ -13,8 +13,8 @@
   {
    "id": "c01",
    "sentence": "Anaphylaxis is a 999 emergency: the NHS says to use an adrenaline auto-injector straight away if one is available, then call 999.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
    "action": "edited",
    "newSentence": "Anaphylaxis is a 999 emergency: the NHS says to use an adrenaline auto-injector if one is available, then call 999."
@@ -40,8 +40,8 @@
   {
    "id": "c04",
    "sentence": "Emergency treatment of anaphylaxis, a serious allergic reaction, followed by a 999 call",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
    "action": "edited",
    "newSentence": "Emergency treatment of anaphylaxis, a serious allergic reaction, along with a 999 call"
@@ -76,8 +76,8 @@
   {
    "id": "c08",
    "sentence": "The auto-injector delivers the medicine into the outer side of the thigh.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
+   "classification": "supported",
+   "evidence": "Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
    "url": "https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-updated-advice-after-european-review",
    "action": "edited",
    "newSentence": "An auto-injector delivers it into the outer side of the thigh."
@@ -131,10 +131,10 @@
    "id": "c14",
    "sentence": "Symptoms of anaphylaxis can come back hours later, so the MHRA says to call 999 after every use, even if things improve",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given); NHS trust leaflets returned with the NHS anaphylaxis page: symptoms can come back hours later; hospital treatment is still needed even if feeling better",
+   "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/01/Your-quick-guide-to-Anaphylaxis-and-severe-allergic-reactions.pdf",
+   "action": "edited",
+   "newSentence": "Call 999 after using a pen, even if things improve, because anaphylaxis needs hospital care and symptoms can come back"
   },
   {
    "id": "c15",
@@ -143,7 +143,7 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: EpiPen SmPC: heart disease, high blood pressure, diabetes, overactive thyroid, older people, pregnancy and small children may be at greater risk of adverse reactions; beta-blockers antagonise cardiac and bronchodilator effects; tricyclics, MAOIs, thyroid hormones, some antihistamines increase effects; tremor, palpitations, fast heart rate, sweating, headache",
    "url": "https://www.medicines.org.uk/emc/product/4289/smpc",
    "action": "edited",
-   "newSentence": "The product information says side effects may be more likely with heart disease, high blood pressure, diabetes, an overactive thyroid, older age, pregnancy or in small children."
+   "newSentence": "Heart disease and older age can raise the risk of side effects, according to the product information."
   },
   {
    "id": "c16",
@@ -167,10 +167,10 @@
    "id": "c18",
    "sentence": "In pregnancy, the product information says it is used only if the benefit justifies the possible risk to the baby.",
    "classification": "wrong",
-   "evidence": "Differs from the retrieved wording; replaced or cut. Source now says: Second pass: EpiPen leaflet: if pregnant, do not hesitate to use in an emergency",
+   "evidence": "Differs from the retrieved wording; replaced or cut. Source now says: Second pass: EpiPen leaflet: if pregnant, do not hesitate to use in an emergency; NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.medicines.org.uk/emc/files/pil.4289.pdf",
    "action": "edited",
-   "newSentence": "The EpiPen patient leaflet says pregnancy is no reason to hesitate over using it in an emergency."
+   "newSentence": "The EpiPen patient leaflet says pregnancy is no reason to hesitate over using it in an emergency, with 999 still called."
   },
   {
    "id": "c19",
@@ -184,8 +184,8 @@
   {
    "id": "c20",
    "sentence": "Between emergencies, the MHRA advises checking expiry dates and replacing pens before they run out.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given)",
+   "classification": "supported",
+   "evidence": "Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given)",
    "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
    "action": "edited",
    "newSentence": "Between emergencies, the MHRA advises checking expiry dates and replacing pens before they expire."
@@ -197,7 +197,7 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
    "action": "edited",
-   "newSentence": "The NHS says to use an adrenaline auto-injector if there is one, and to call 999 for an ambulance."
+   "newSentence": "In anaphylaxis, the NHS says to use an auto-injector if one is available and call 999 for an ambulance."
   },
   {
    "id": "c22",
@@ -215,16 +215,16 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA label warnings guidance 2026: use the auto-injector as soon as signs of anaphylaxis appear, without waiting for severity to be clear",
    "url": "https://assets.publishing.service.gov.uk/media/6a476d15e50f952c9b89e41d/Label_warnings_guidance_July_2026_Final.pdf",
    "action": "edited",
-   "newSentence": "The MHRA says to use the pen as soon as any signs of anaphylaxis appear, without waiting to see how severe it becomes."
+   "newSentence": "The MHRA says to use it as soon as signs of anaphylaxis appear."
   },
   {
    "id": "c24",
    "sentence": "The NHS advises lying down with the legs raised.",
-   "classification": "supported",
-   "evidence": "Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
-   "action": "kept",
-   "newSentence": "The NHS advises lying down with the legs raised."
+   "action": "edited",
+   "newSentence": "While waiting for the 999 ambulance, the NHS advises lying down with the legs raised."
   },
   {
    "id": "c25",
@@ -247,8 +247,8 @@
   {
    "id": "c27",
    "sentence": "The NHS and MHRA advise staying lying down, even after starting to feel better.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given)",
+   "classification": "supported",
+   "evidence": "Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given)",
    "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
    "action": "edited",
    "newSentence": "The MHRA advises staying lying down, even after starting to feel better."
@@ -320,10 +320,10 @@
    "id": "c35",
    "sentence": "The MHRA says to call 999 even when symptoms are improving, because they can return hours later.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given); NHS trust leaflets returned with the NHS anaphylaxis page: symptoms can come back hours later; hospital treatment is still needed even if feeling better",
+   "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/01/Your-quick-guide-to-Anaphylaxis-and-severe-allergic-reactions.pdf",
+   "action": "edited",
+   "newSentence": "After an injection, a 999 call and hospital care are needed because symptoms can return."
   },
   {
    "id": "c36",
@@ -337,8 +337,8 @@
   {
    "id": "c37",
    "sentence": "A second pen matters because one dose is not always enough, and a device can be used wrongly or occasionally fail.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
+   "classification": "supported",
+   "evidence": "Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
    "url": "https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-updated-advice-after-european-review",
    "action": "edited",
    "newSentence": "A second pen matters because one dose is not always enough, and a device can be used wrongly or occasionally misfire."
@@ -346,8 +346,8 @@
   {
    "id": "c38",
    "sentence": "Expiry dates need checking, and pens are replaced before they run out.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
+   "classification": "supported",
+   "evidence": "Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
    "url": "https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-updated-advice-after-european-review",
    "action": "edited",
    "newSentence": "Expiry dates need checking, and pens are replaced before they expire."
@@ -374,10 +374,10 @@
    "id": "c41",
    "sentence": "Manufacturers supply trainer pens with no needle or medicine, which help people practise before an emergency.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire; NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-updated-advice-after-european-review",
    "action": "edited",
-   "newSentence": "Manufacturers supply free trainer devices, which help people practise before an emergency."
+   "newSentence": "Manufacturers supply free trainer devices, which help people practise before a 999 emergency ever happens."
   },
   {
    "id": "c42",
@@ -401,10 +401,10 @@
    "id": "c44",
    "sentence": "In a real emergency, the injection is given and 999 is called.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/conditions/anaphylaxis/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: EpiPen leaflet: if pregnant, do not hesitate to use in an emergency; NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "url": "https://www.medicines.org.uk/emc/files/pil.4289.pdf",
+   "action": "edited",
+   "newSentence": "The EpiPen patient leaflet says pregnancy is no reason to hesitate over using it in an emergency, with 999 still called."
   },
   {
    "id": "c45",
@@ -445,8 +445,8 @@
   {
    "id": "c49",
    "sentence": "Beta-blockers can block some of its effects, while tricyclic antidepressants and MAO inhibitors can strengthen them.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: EpiPen SmPC: heart disease, high blood pressure, diabetes, overactive thyroid, older people, pregnancy and small children may be at greater risk of adverse reactions; beta-blockers antagonise cardiac and bronchodilator effects; tricyclics, MAOIs, thyroid hormones, some antihistamines increase effects; tremor, palpitations, fast heart rate, sweating, headache",
+   "classification": "supported",
+   "evidence": "Second pass: EpiPen SmPC: heart disease, high blood pressure, diabetes, overactive thyroid, older people, pregnancy and small children may be at greater risk of adverse reactions; beta-blockers antagonise cardiac and bronchodilator effects; tricyclics, MAOIs, thyroid hormones, some antihistamines increase effects; tremor, palpitations, fast heart rate, sweating, headache",
    "url": "https://www.medicines.org.uk/emc/product/4289/smpc",
    "action": "edited",
    "newSentence": "Beta-blockers can block some of the effects of adrenaline, while tricyclic antidepressants and MAO inhibitors can strengthen them."
@@ -464,28 +464,28 @@
    "id": "c51",
    "sentence": "Yes, according to official advice.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given)",
-   "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA recall notice: if a pen fails to activate, use the second immediately",
+   "url": "https://assets.publishing.service.gov.uk/media/645a0150c6e897000ca0fac6/20230509-Class_1-2023-004-MHRA_Final.pdf",
    "action": "edited",
-   "newSentence": "While waiting, the advice is to stay lying down, or sit up gently only if breathing is hard."
+   "newSentence": "If a pen fails to fire, MHRA recall advice is to use the second one straight away."
   },
   {
    "id": "c52",
    "sentence": "The MHRA says to call 999 straight after using an auto-injector, even if symptoms are improving, because they can come back hours later.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given); NHS trust leaflets returned with the NHS anaphylaxis page: symptoms can come back hours later; hospital treatment is still needed even if feeling better",
+   "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/01/Your-quick-guide-to-Anaphylaxis-and-severe-allergic-reactions.pdf",
+   "action": "edited",
+   "newSentence": "Call 999 after using a pen, even if things improve, because anaphylaxis needs hospital care and symptoms can come back"
   },
   {
    "id": "c53",
    "sentence": "Anaphylaxis needs hospital treatment, which can include more adrenaline, oxygen and fluids into a vein.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/conditions/anaphylaxis/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given); NHS trust leaflets returned with the NHS anaphylaxis page: symptoms can come back hours later; hospital treatment is still needed even if feeling better",
+   "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/01/Your-quick-guide-to-Anaphylaxis-and-severe-allergic-reactions.pdf",
+   "action": "edited",
+   "newSentence": "Call 999 after using a pen, even if things improve, because anaphylaxis needs hospital care and symptoms can come back"
   },
   {
    "id": "c54",
@@ -500,10 +500,10 @@
    "id": "c55",
    "sentence": "While waiting, it advises staying lying down.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given)",
-   "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "url": "https://www.nhs.uk/conditions/anaphylaxis/",
    "action": "edited",
-   "newSentence": "While waiting, the advice is to stay lying down, or sit up gently only if breathing is hard."
+   "newSentence": "While waiting for the 999 ambulance, the NHS advises lying down with the legs raised."
   },
   {
    "id": "c56",
@@ -512,7 +512,7 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA Drug Safety Update: prescribe two, train on the specific device, free trainer devices, inject into outer thigh, replace before expiry, one dose may not be enough, device may be misused or misfire",
    "url": "https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-updated-advice-after-european-review",
    "action": "edited",
-   "newSentence": "The MHRA says it goes into the upper outer thigh, following the instructions for that brand."
+   "newSentence": "An auto-injector delivers it into the outer side of the thigh."
   },
   {
    "id": "c57",
@@ -536,10 +536,10 @@
    "id": "c59",
    "sentence": "In an emergency, the NHS says to follow those instructions, then call 999 for an ambulance.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
-   "action": "removed",
-   "newSentence": ""
+   "action": "edited",
+   "newSentence": "In anaphylaxis, the NHS says to use an auto-injector if one is available and call 999 for an ambulance."
   },
   {
    "id": "c60",
@@ -572,10 +572,10 @@
    "id": "c63",
    "sentence": "Checking expiry dates regularly and replacing pens in time keeps both ready.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: MHRA: carry two AAIs at all times, check expiry, call 999 and say anaphylaxis, stay lying down even if better, sit up gently only if breathing is hard, use second AAI if not improved (interval given)",
    "url": "https://www.gov.uk/government/news/mhra-issues-new-guidance-on-the-use-of-life-saving-adrenaline-auto-injectors",
-   "action": "removed",
-   "newSentence": ""
+   "action": "edited",
+   "newSentence": "Between emergencies, the MHRA advises checking expiry dates and replacing pens before they expire."
   },
   {
    "id": "c64",
@@ -590,16 +590,16 @@
    "id": "c65",
    "sentence": "No.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: EpiPen leaflet: if pregnant, do not hesitate to use in an emergency",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: EpiPen leaflet: if pregnant, do not hesitate to use in an emergency; NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.medicines.org.uk/emc/files/pil.4289.pdf",
    "action": "edited",
-   "newSentence": "The EpiPen patient leaflet says pregnancy is no reason to hesitate over using it in an emergency."
+   "newSentence": "The EpiPen patient leaflet says pregnancy is no reason to hesitate over using it in an emergency, with 999 still called."
   },
   {
    "id": "c66",
    "sentence": "In anaphylaxis, the NHS says to use an adrenaline auto-injector if one is available and call 999.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
    "action": "edited",
    "newSentence": "In anaphylaxis, the NHS says to use an auto-injector if one is available and call 999 for an ambulance."
@@ -625,8 +625,8 @@
   {
    "id": "c69",
    "sentence": "Use an auto-injector if available, then call 999",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
    "action": "edited",
    "newSentence": "Use an auto-injector if available and call 999"
@@ -706,8 +706,8 @@
   {
    "id": "c78",
    "sentence": "In anaphylaxis, the NHS says to use an auto-injector if one is available, then call 999 for an ambulance.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Anaphylaxis: use an auto-injector if available, call 999, lie down, raise legs; raise shoulders or sit up slowly if breathing is hard; pregnant people lie on left side",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
    "action": "edited",
    "newSentence": "In anaphylaxis, the NHS says to use an auto-injector if one is available and call 999 for an ambulance."

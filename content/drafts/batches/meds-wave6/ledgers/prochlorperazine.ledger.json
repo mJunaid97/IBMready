@@ -227,7 +227,7 @@
  },
  {
   "where": "sideEffects.serious[5]",
-  "sentence": "UK leaflets say a fever with stiff muscles, pale skin or confusion, or a fit (convulsion), needs a doctor immediately",
+  "sentence": "UK leaflets say a fever with stiff muscles, pale skin or confusion, or a fit (convulsion), needs medical help immediately, using 999 in an emergency",
   "basis": "excerpt",
   "urls": [
    "https://www.medicines.org.uk/emc/files/pil.5227.pdf"
@@ -543,7 +543,7 @@
  },
  {
   "where": "article.faqs[2]",
-  "sentence": "A doctor advises on long-term use and how it ends.",
+  "sentence": "The NHS says long-term use is only on a doctor's advice.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/prochlorperazine/common-questions-about-prochlorperazine/"
@@ -644,6 +644,15 @@
  {
   "where": "drug-class.mechanism",
   "sentence": "Sleepiness and a dry mouth are common side effects.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/prochlorperazine/side-effects-of-prochlorperazine/"
+  ],
+  "note": "Second pass: NHS side effects: common sleepiness and dry mouth; \"call your doctor or 111 straight away\" for muscle stiffness or shaking, face or tongue movements, high temperature or infection, sore breasts, yellow eyes or skin (less obvious on black or brown skin), fast or irregular heartbeat; 999 for anaphylaxis signs; do not drive to A&E"
+ },
+ {
+  "where": "drug-class.mechanism",
+  "sentence": "It can cause serious effects, though these are rare.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/prochlorperazine/side-effects-of-prochlorperazine/"

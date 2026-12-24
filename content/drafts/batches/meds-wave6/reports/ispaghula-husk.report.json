@@ -2,9 +2,9 @@
  "id": "ispaghula-husk",
  "searchesUsed": 6,
  "counts": {
-  "supported": 29,
+  "supported": 38,
   "textbook": 0,
-  "unsupported": 41,
+  "unsupported": 32,
   "wrong": 0,
   "unsafe": 1,
   "unchecked": 0
@@ -26,7 +26,7 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
    "action": "edited",
-   "newSentence": "A severe allergic reaction or sudden breathing difficulty needs a 999 call."
+   "newSentence": "Call 999 for suspected anaphylaxis, a severe allergic reaction, or bronchospasm, a sudden narrowing of the airway"
   },
   {
    "id": "c03",
@@ -49,8 +49,8 @@
   {
    "id": "c05",
    "sentence": "The NHS says it usually works within a day, but can take a few days to work fully.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
    "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
    "action": "edited",
    "newSentence": "The NHS says it usually works within about a day, but can take a few days to work fully."
@@ -104,19 +104,19 @@
    "id": "c11",
    "sentence": "It is also not for people with throat problems or difficulty swallowing.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "edited",
+   "newSentence": "It is not used with a bowel blockage or difficulty swallowing."
   },
   {
    "id": "c12",
    "sentence": "A sudden change in bowel habit that has lasted is checked with a doctor first.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "A change in bowel habit lasting more than a couple of weeks is checked with a doctor first."
   },
   {
    "id": "c13",
@@ -134,7 +134,7 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
    "action": "edited",
-   "newSentence": "The NHS says to speak to a doctor if constipation does not improve or gets worse."
+   "newSentence": "If constipation does not improve, the NHS says to speak to a doctor."
   },
   {
    "id": "c15",
@@ -202,8 +202,8 @@
   {
    "id": "c22",
    "sentence": "The granules are mixed into water, stirred well and drunk, ideally after a meal.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
    "action": "edited",
    "newSentence": "The granules are stirred into water and drunk, ideally after a meal."
@@ -238,8 +238,8 @@
   {
    "id": "c26",
    "sentence": "The NHS advises adults to drink plenty of fluid through the day, and says constipation may get worse without enough.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
    "action": "edited",
    "newSentence": "The NHS advises drinking plenty of fluid through the day, and says constipation may get worse without enough."
@@ -247,8 +247,8 @@
   {
    "id": "c27",
    "sentence": "It usually works within a day, but can take a few days to work fully.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
    "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
    "action": "edited",
    "newSentence": "It usually works within about a day, but can take a few days to work fully."
@@ -257,10 +257,10 @@
    "id": "c28",
    "sentence": "After a missed dose, the NHS says to skip it rather than double up.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
    "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
-   "action": "removed",
-   "newSentence": ""
+   "action": "edited",
+   "newSentence": "The NHS says it usually starts to work within about a day."
   },
   {
    "id": "c29",
@@ -293,10 +293,10 @@
    "id": "c32",
    "sentence": "A doctor or pharmacist can advise if they persist.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS says to speak to a doctor if constipation does not improve or gets worse."
   },
   {
    "id": "c33",
@@ -355,8 +355,8 @@
   {
    "id": "c39",
    "sentence": "The NHS says most adults and older children can take it, and young children only if a doctor prescribes it.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
    "action": "edited",
    "newSentence": "The NHS says most adults can take it, and children under 6 only if a doctor prescribes it."
@@ -382,8 +382,8 @@
   {
    "id": "c42",
    "sentence": "A change in bowel habit that has lasted more than a short while needs checking first.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
    "action": "edited",
    "newSentence": "A change in bowel habit that has lasted more than a couple of weeks needs checking first."
@@ -401,10 +401,10 @@
    "id": "c44",
    "sentence": "Insulin doses may need adjusting, and it can affect medicines such as lithium and digoxin.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "It can affect other medicines, including lithium, digoxin, insulin and other diabetes medicines."
   },
   {
    "id": "c45",
@@ -427,8 +427,8 @@
   {
    "id": "c47",
    "sentence": "The NHS says it usually starts to work within a day.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
    "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
    "action": "edited",
    "newSentence": "The NHS says it usually starts to work within about a day."
@@ -446,10 +446,10 @@
    "id": "c49",
    "sentence": "Drinking enough fluid helps it work, and without it constipation may get worse.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/common-questions-about-fybogel/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "It needs plenty of fluid, and without enough constipation may get worse."
   },
   {
    "id": "c50",
@@ -482,10 +482,10 @@
    "id": "c53",
    "sentence": "The product information lists chest pain, vomiting and difficulty swallowing or breathing as warning signs.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools; NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
    "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
-   "action": "removed",
-   "newSentence": ""
+   "action": "edited",
+   "newSentence": "Chest pain, vomiting, or difficulty swallowing or breathing after taking it need medical help straight away, with a 999 call for breathing difficulty."
   },
   {
    "id": "c54",
@@ -494,7 +494,7 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
    "action": "edited",
-   "newSentence": "Trouble breathing after taking it is an emergency that needs a 999 call."
+   "newSentence": "The NHS says to call 999 for suspected anaphylaxis or sudden narrowing of the airway."
   },
   {
    "id": "c55",
@@ -553,8 +553,8 @@
   {
    "id": "c61",
    "sentence": "Usually within a day",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
    "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
    "action": "edited",
    "newSentence": "Usually within about a day"
@@ -598,8 +598,8 @@
   {
    "id": "c66",
    "sentence": "The NHS says it usually works within a day, but can take a few days to work fully.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
    "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
    "action": "edited",
    "newSentence": "The NHS says it usually works within about a day, but can take a few days to work fully."

@@ -2,9 +2,9 @@
  "id": "betahistine",
  "searchesUsed": 5,
  "counts": {
-  "supported": 31,
+  "supported": 36,
   "textbook": 2,
-  "unsupported": 34,
+  "unsupported": 29,
   "wrong": 3,
   "unsafe": 0,
   "unchecked": 0
@@ -22,8 +22,8 @@
   {
    "id": "c02",
    "sentence": "It is usually well tolerated, but swelling of the lips, mouth, throat or tongue, or trouble breathing, needs a 999 call.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: nausea, indigestion, headache; rare anaphylaxis (swollen lip, mouth, throat or tongue, breathing difficulty, tight throat, trouble swallowing) call 999, do not drive to A&E; other serious side effects call 111",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: nausea, indigestion, headache; rare anaphylaxis (swollen lip, mouth, throat or tongue, breathing difficulty, tight throat, trouble swallowing) call 999, do not drive to A&E; other serious side effects call 111",
    "url": "https://www.nhs.uk/medicines/betahistine/side-effects-of-betahistine/",
    "action": "edited",
    "newSentence": "Swelling of the lips, mouth, throat or tongue, or trouble breathing, needs a 999 call."
@@ -130,11 +130,11 @@
   {
    "id": "c14",
    "sentence": "It is not usually used in pregnancy or breastfeeding.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: not usually used in pregnancy (little information); likely passes into breast milk, recommended not to take while breastfeeding if possible",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: not usually used in pregnancy (little information); likely passes into breast milk, recommended not to take while breastfeeding if possible",
    "url": "https://www.nhs.uk/medicines/betahistine/pregnancy-breastfeeding-and-fertility-while-taking-betahistine/",
    "action": "edited",
-   "newSentence": "It is not usually used in pregnancy, and the NHS recommends not taking it while breastfeeding if possible."
+   "newSentence": "It is not usually used in pregnancy."
   },
   {
    "id": "c15",
@@ -149,10 +149,10 @@
    "id": "c16",
    "sentence": "MAO inhibitors may raise the amount of betahistine in the body.",
    "classification": "wrong",
-   "evidence": "Differs from the retrieved wording; replaced or cut.",
-   "url": "https://www.medicines.org.uk/emc/files/pil.7053.pdf",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Differs from the retrieved wording; replaced or cut. Source now says: Second pass: NHS About: vertigo, tinnitus, hearing loss, nausea; thought to reduce fluid build-up in inner ear; prescription only; tablets; too much: pharmacist or NHS 111",
+   "url": "https://www.nhs.uk/medicines/betahistine/about-betahistine/",
+   "action": "edited",
+   "newSentence": "The NHS says betahistine is thought to reduce the build-up of fluid in the inner ear."
   },
   {
    "id": "c17",
@@ -338,10 +338,10 @@
    "id": "c37",
    "sentence": "The leaflet also describes mild stomach complaints, which taking the tablets with food may help.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.medicines.org.uk/emc/files/pil.7053.pdf",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: take with or after food; couple of weeks to improve; months or years; missed dose taken when remembered unless next nearly due, no doubling; too much: pharmacist as soon as possible with the packet",
+   "url": "https://www.nhs.uk/medicines/betahistine/how-and-when-to-take-betahistine/",
+   "action": "edited",
+   "newSentence": "The NHS advises taking betahistine with or after food, which makes stomach upset less likely."
   },
   {
    "id": "c38",
@@ -374,19 +374,19 @@
    "id": "c41",
    "sentence": "It is not usually used while breastfeeding either, and a doctor weighs benefits against risks.",
    "classification": "wrong",
-   "evidence": "Differs from the retrieved wording; replaced or cut.",
-   "url": "https://www.nhs.uk/medicines/betahistine/how-and-when-to-take-betahistine/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Differs from the retrieved wording; replaced or cut. Source now says: Second pass: NHS: not usually used in pregnancy (little information); likely passes into breast milk, recommended not to take while breastfeeding if possible",
+   "url": "https://www.nhs.uk/medicines/betahistine/pregnancy-breastfeeding-and-fertility-while-taking-betahistine/",
+   "action": "edited",
+   "newSentence": "It is not usually used in pregnancy, and the NHS recommends not taking it while breastfeeding if possible."
   },
   {
    "id": "c42",
    "sentence": "With concerns about a breastfed baby, the NHS says to speak to a healthcare professional or call NHS 111.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: check if asthma, past stomach ulcer, low blood pressure, adrenal tumour causing high blood pressure, past serious reaction",
+   "evidence": "Not found as worded in second-pass retrieval.",
    "url": "https://www.nhs.uk/medicines/betahistine/who-can-and-cannot-take-betahistine/",
-   "action": "edited",
-   "newSentence": "The NHS says to check with a doctor after a serious reaction to betahistine, or with a past stomach ulcer, asthma or low blood pressure."
+   "action": "removed",
+   "newSentence": ""
   },
   {
    "id": "c43",
@@ -410,10 +410,10 @@
    "id": "c45",
    "sentence": "The NHS says alcohol can be drunk while taking betahistine.",
    "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval.",
-   "url": "https://www.nhs.uk/medicines/betahistine/common-questions-about-betahistine/",
-   "action": "removed",
-   "newSentence": ""
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: take with or after food; couple of weeks to improve; months or years; missed dose taken when remembered unless next nearly due, no doubling; too much: pharmacist as soon as possible with the packet",
+   "url": "https://www.nhs.uk/medicines/betahistine/how-and-when-to-take-betahistine/",
+   "action": "edited",
+   "newSentence": "The NHS advises taking betahistine with or after food, which makes stomach upset less likely."
   },
   {
    "id": "c46",
@@ -562,8 +562,8 @@
   {
    "id": "c62",
    "sentence": "Betahistine is a histamine analogue, a medicine related to histamine, used for Ménière's disease.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: SmPC: analogue of histamine; antihistamines may in theory affect efficacy; caution with MAO inhibitors including selegiline; NHS About: vertigo, tinnitus, hearing loss, nausea; thought to reduce fluid build-up in inner ear; prescription only; tablets; too much: pharmacist or NHS 111",
+   "classification": "supported",
+   "evidence": "Second pass: SmPC: analogue of histamine; antihistamines may in theory affect efficacy; caution with MAO inhibitors including selegiline; NHS About: vertigo, tinnitus, hearing loss, nausea; thought to reduce fluid build-up in inner ear; prescription only; tablets; too much: pharmacist or NHS 111",
    "url": "https://www.medicines.org.uk/emc/product/7052/smpc",
    "action": "edited",
    "newSentence": "Betahistine is a histamine analogue, a medicine similar to histamine, used for Ménière's disease."
@@ -584,7 +584,7 @@
    "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS About: vertigo, tinnitus, hearing loss, nausea; thought to reduce fluid build-up in inner ear; prescription only; tablets; too much: pharmacist or NHS 111",
    "url": "https://www.nhs.uk/medicines/betahistine/about-betahistine/",
    "action": "edited",
-   "newSentence": "The NHS says betahistine is thought to reduce the build-up of fluid in the inner ear."
+   "newSentence": "The NHS says it is thought to work by reducing fluid build-up in the inner ear."
   },
   {
    "id": "c65",
@@ -598,8 +598,8 @@
   {
    "id": "c66",
    "sentence": "Common side effects are headache, feeling sick and indigestion, which are usually mild.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: nausea, indigestion, headache; rare anaphylaxis (swollen lip, mouth, throat or tongue, breathing difficulty, tight throat, trouble swallowing) call 999, do not drive to A&E; other serious side effects call 111",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: nausea, indigestion, headache; rare anaphylaxis (swollen lip, mouth, throat or tongue, breathing difficulty, tight throat, trouble swallowing) call 999, do not drive to A&E; other serious side effects call 111",
    "url": "https://www.nhs.uk/medicines/betahistine/side-effects-of-betahistine/",
    "action": "edited",
    "newSentence": "Common side effects are headache, feeling sick and indigestion."
@@ -616,8 +616,8 @@
   {
    "id": "c68",
    "sentence": "It is not usually used in pregnancy or breastfeeding.",
-   "classification": "unsupported",
-   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: not usually used in pregnancy (little information); likely passes into breast milk, recommended not to take while breastfeeding if possible",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: not usually used in pregnancy (little information); likely passes into breast milk, recommended not to take while breastfeeding if possible",
    "url": "https://www.nhs.uk/medicines/betahistine/pregnancy-breastfeeding-and-fertility-while-taking-betahistine/",
    "action": "edited",
    "newSentence": "It is not usually used in pregnancy."
