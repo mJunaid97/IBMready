@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.13.0 — unreleased
+
+16 more medicines and 18 deeper pages: 138 medicines in all.
+
+- New: colchicine, febuxostat, tranexamic acid, mefenamic acid, adrenaline, prochlorperazine, betahistine, ispaghula husk, clotrimazole, terbinafine, mebendazole, permethrin, levonorgestrel, hydroxocobalamin, solifenacin, chloramphenicol.
+- Articles added or extended on 18 pages; every medicine except the two scan agents now has one.
+- Zopiclone: serious side effects now include breathing difficulty, hallucinations and suicidal thoughts, with their routes.
+- Two-pass checked against search summaries. Source-verified, not clinically reviewed.
+
 ## v1.12.0 — 2026-12-22
 
 24 more medicines: 122 in all.

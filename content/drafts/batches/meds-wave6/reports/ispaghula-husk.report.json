@@ -664,17 +664,19 @@
     "classification": "supported",
     "url": "https://www.medicines.org.uk/emc/product/1099/smpc",
     "evidence": "emc Fybogel Mebeverine SmPC: if abdominal pain occurs, discontinue and seek medical advice"
-   },
-   {
-    "sentence": "Severe tummy pain with being sick and being unable to poo or pass wind is an emergency: call 999 or go to A&E.",
-    "classification": "textbook",
-    "url": "",
-    "evidence": "Bowel obstruction is a plain emergency; no ispaghula page retrieved gives a 999 route. Kept at full urgency; reviewer to confirm"
    }
   ],
   "replaced": [
    "Severe tummy pain with being sick, or being unable to poo or pass wind, can mean a blocked bowel: the NHS treats these as reasons to call 999 or go to A&E."
   ],
   "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ },
+ "gapCheck": {
+  "replaced": [
+   "Severe tummy pain with being sick and being unable to poo or pass wind is an emergency: call 999 or go to A&E."
+  ],
+  "newSentence": "Chest pain, vomiting, or difficulty swallowing or breathing after taking it need medical help straight away, with a 999 call for breathing difficulty.",
+  "url": "https://www.medicines.org.uk/emc/product/5652/smpc",
+  "note": "gapCheck: no retrieved NHS or emc ispaghula source gives a 999 route for bowel blockage; emc Fybogel SmPC 5652 lists chest pain, vomiting, difficulty swallowing or breathing as blockage symptoms. Replaced with the sourced sentence already used in article.sections[2]."
  }
 }

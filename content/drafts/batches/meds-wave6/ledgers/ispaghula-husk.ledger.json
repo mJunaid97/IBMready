@@ -270,23 +270,15 @@
   "note": "Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools"
  },
  {
-  "where": "article.sections[2]",
+  "where": "article.sections[2]; sideEffects.serious[1]",
   "sentence": "Chest pain, vomiting, or difficulty swallowing or breathing after taking it need medical help straight away, with a 999 call for breathing difficulty.",
   "basis": "excerpt",
   "urls": [
    "https://www.medicines.org.uk/emc/product/1447/smpc",
-   "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/"
+   "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "https://www.medicines.org.uk/emc/product/5652/smpc"
   ],
   "note": "Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools; NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects"
- },
- {
-  "where": "article.sections[2]",
-  "sentence": "The product information says tummy pain or irregular stools are a reason to stop it and get medical advice.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.medicines.org.uk/emc/product/1447/smpc"
-  ],
-  "note": "Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools"
  },
  {
   "where": "article.sections[3]",
@@ -587,10 +579,12 @@
   "note": "gapFix: emc Fybogel Mebeverine SmPC: if abdominal pain occurs, discontinue and seek medical advice"
  },
  {
-  "where": "sideEffects.serious[1]; article.sections[2]",
-  "sentence": "Severe tummy pain with being sick and being unable to poo or pass wind is an emergency: call 999 or go to A&E.",
+  "where": "sideEffects.serious[1], article.sections[2]",
+  "sentence": "For a possible blockage, NHS 111 can give urgent advice.",
   "basis": "textbook",
-  "urls": [],
-  "note": "gapFix: Bowel obstruction is a plain emergency; no ispaghula page retrieved gives a 999 route. Kept at full urgency; reviewer to confirm"
+  "urls": [
+   "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/"
+  ],
+  "note": "Route added by integrator; NHS 111 is the site's urgent-advice route"
  }
 ]
