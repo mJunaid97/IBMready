@@ -623,5 +623,17 @@
    "newSentence": "Gout attacks can increase at first"
   }
  ],
- "notes": "Legal status 'prescription' is only implied (MHRA addresses prescribers); no retrieved page states it. Removed nausea/joint pain, 'cannot take allopurinol' use, overdose A&E line, swollen glands, kidney/liver disease advice. Page now has no overdose advice. Added 999 for throat/tongue swelling (NHS anaphylaxis). SmPC still carries older wording per first pass; not re-retrieved, page follows MHRA 2023."
+ "notes": "Legal status 'prescription' is only implied (MHRA addresses prescribers); no retrieved page states it. Removed nausea/joint pain, 'cannot take allopurinol' use, overdose A&E line, swollen glands, kidney/liver disease advice. Page now has no overdose advice. Added 999 for throat/tongue swelling (NHS anaphylaxis). SmPC still carries older wording per first pass; not re-retrieved, page follows MHRA 2023.",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "After taking too much, the patient leaflet says to contact a doctor or go to the nearest emergency department.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/files/pil.13755.pdf",
+    "evidence": "emc leaflets (13755 has separate overdose section): get advice from doctor or go to nearest accident and emergency department"
+   }
+  ],
+  "replaced": [],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

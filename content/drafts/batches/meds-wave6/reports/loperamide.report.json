@@ -243,5 +243,17 @@
    "newSentence": "Fast or irregular heartbeat after too much: contact 111 straight away"
   }
  ],
- "notes": ""
+ "notes": "",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "The NHS dosing page also says to contact 111 for advice straight away after taking more than one extra dose.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/loperamide/how-and-when-to-take-loperamide/",
+    "evidence": "NHS how-and-when: contact 111 for advice now if you take 2 extra doses or more"
+   }
+  ],
+  "replaced": [],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

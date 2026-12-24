@@ -119,24 +119,6 @@
   "note": "second pass"
  },
  {
-  "where": "sideEffects",
-  "sentence": "Liver problems can cause yellow skin or eyes and dark urine; the NHS says to call NHS 111 for serious side effects such as these.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
-  ],
-  "note": "second pass"
- },
- {
-  "where": "sideEffects",
-  "sentence": "Blood problems, showing as bruising, bleeding or infections, and pancreatitis, with severe upper stomach pain, are also serious; the NHS says to call NHS 111.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
-  ],
-  "note": "second pass"
- },
- {
   "where": "cautions",
   "sentence": "The NHS says terbinafine tablets may not suit people with severe liver or kidney problems, psoriasis, lupus or joint pain.",
   "basis": "excerpt",
@@ -369,25 +351,7 @@
  },
  {
   "where": "article:Side effects",
-  "sentence": "Liver problems can show as yellow skin or eyes and dark urine.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
-  ],
-  "note": "second pass"
- },
- {
-  "where": "article:Side effects",
   "sentence": "Blood problems can show as bruising, bleeding or infections, and pancreatitis causes severe upper stomach pain.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
-  ],
-  "note": "second pass"
- },
- {
-  "where": "article:Side effects",
-  "sentence": "For serious side effects like these, the NHS says to call NHS 111.",
   "basis": "excerpt",
   "urls": [
    "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
@@ -570,15 +534,6 @@
   "note": "second pass"
  },
  {
-  "where": "faq:Why might blood tests be needed?",
-  "sentence": "Yellow skin or eyes and dark urine can be signs of liver problems, and the NHS says to call NHS 111 for serious side effects.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
-  ],
-  "note": "second pass"
- },
- {
   "where": "class:mechanism",
   "sentence": "Allylamine antifungals block a step the fungus needs to make ergosterol, a main part of its cell membrane.",
   "basis": "textbook",
@@ -622,5 +577,68 @@
    "https://www.nhs.uk/medicines/terbinafine/who-can-and-cannot-take-or-use-terbinafine/"
   ],
   "note": "second pass"
+ },
+ {
+  "where": "sideEffects.serious[1]",
+  "sentence": "Yellow skin or eyes, dark urine or pale poo can signal liver problems; the NHS says to stop taking the tablets and call a doctor or 111 straight away.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+  ],
+  "note": "gapFix: NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+ },
+ {
+  "where": "sideEffects.serious[2]",
+  "sentence": "Blood problems, showing as bruising, bleeding or infections, and pancreatitis, with severe upper stomach pain, are also serious; the NHS says to call a doctor or 111 straight away.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+  ],
+  "note": "gapFix: NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+ },
+ {
+  "where": "article side effects",
+  "sentence": "Liver problems can show as yellow skin or eyes, dark urine or pale poo.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+  ],
+  "note": "gapFix: NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+ },
+ {
+  "where": "article side effects",
+  "sentence": "The NHS says to stop taking the tablets and call a doctor or 111 straight away for these signs.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+  ],
+  "note": "gapFix: NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+ },
+ {
+  "where": "article side effects",
+  "sentence": "For serious blood or pancreas symptoms, the NHS says to call a doctor or 111 straight away.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+  ],
+  "note": "gapFix: NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+ },
+ {
+  "where": "article.faqs",
+  "sentence": "Yellow skin or eyes, dark urine or pale poo can be signs of liver problems.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+  ],
+  "note": "gapFix: NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+ },
+ {
+  "where": "article.faqs",
+  "sentence": "The NHS says to stop taking the tablets and call a doctor or 111 straight away.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+  ],
+  "note": "gapFix: NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
  }
 ]

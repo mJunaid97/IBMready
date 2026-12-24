@@ -758,5 +758,23 @@
    "newSentence": "The NHS advises against alcohol with prochlorperazine."
   }
  ],
- "notes": "Blocker resolved: NHS side-effects page gives doctor or 111 straight away. Parkinson disease added. Older-people-with-dementia mortality warning could not be re-retrieved and was cut: worth a follow-up search. Bowel-blockage, blood-clot and prostate cautions cut (NHS who-can page not returned). Added pharmacy regulatory entry."
+ "notes": "Blocker resolved: NHS side-effects page gives doctor or 111 straight away. Parkinson disease added. Older-people-with-dementia mortality warning could not be re-retrieved and was cut: worth a follow-up search. Bowel-blockage, blood-clot and prostate cautions cut (NHS who-can page not returned). Added pharmacy regulatory entry.",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "Prochlorperazine is an antipsychotic medicine.",
+    "classification": "supported",
+    "url": "https://www.gov.uk/government/publications/antipsychotic-medicines-licensed-products-uses-and-side-effects/antipsychotic-medicines",
+    "evidence": "GOV.UK antipsychotic medicines lists prochlorperazine; clear increased risk of stroke, small increased risk of death in elderly people with dementia. Leaflets repeat it. Page is old"
+   },
+   {
+    "sentence": "UK government guidance says antipsychotics carry a clear increased risk of stroke and a small increased risk of death in older people with dementia.",
+    "classification": "supported",
+    "url": "https://www.gov.uk/government/publications/antipsychotic-medicines-licensed-products-uses-and-side-effects/antipsychotic-medicines",
+    "evidence": "GOV.UK antipsychotic medicines lists prochlorperazine; clear increased risk of stroke, small increased risk of death in elderly people with dementia. Leaflets repeat it. Page is old"
+   }
+  ],
+  "replaced": [],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

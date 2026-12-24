@@ -91,5 +91,32 @@
    "newSentence": ""
   }
  ],
- "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims)."
+ "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims).",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "Yellow skin or eyes, dark urine or pale poo can signal liver problems; the NHS says to stop taking it and call a doctor or 111 straight away.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/mebendazole/side-effects-of-mebendazole/",
+    "evidence": "NHS mebendazole side effects: yellow eyes or skin: stop taking it and call a doctor or 111 straight away; darker pee and pale poo are liver signs"
+   },
+   {
+    "sentence": "The NHS says to stop taking it and call a doctor or 111 straight away for these signs.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/mebendazole/side-effects-of-mebendazole/",
+    "evidence": "NHS mebendazole side effects: yellow eyes or skin: stop taking it and call a doctor or 111 straight away; darker pee and pale poo are liver signs"
+   },
+   {
+    "sentence": "For other serious side effects, the NHS says to call NHS 111.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/mebendazole/side-effects-of-mebendazole/",
+    "evidence": "NHS mebendazole side effects: yellow eyes or skin: stop taking it and call a doctor or 111 straight away; darker pee and pale poo are liver signs"
+   }
+  ],
+  "replaced": [
+   "Liver problems can cause yellow skin or eyes, dark urine and pale poo; the NHS says to call NHS 111 for serious side effects such as these.",
+   "For serious side effects like these, the NHS says to call NHS 111."
+  ],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

@@ -211,5 +211,17 @@
    "newSentence": "With opioids, risk of slowed breathing, coma and death"
   }
  ],
- "notes": "NHS diazepam page says call 111 after more than the prescribed dose; MHRA sheet says 999; the more urgent kept."
+ "notes": "NHS diazepam page says call 111 after more than the prescribed dose; MHRA sheet says 999; the more urgent kept.",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "NHS pages on similar medicines, such as lorazepam, say to call 999 for difficulty breathing.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/lorazepam/",
+    "evidence": "NHS lorazepam search text: call 999 for difficulty breathing. Diazepam's own NHS page returned no explicit 999 line"
+   }
+  ],
+  "replaced": [],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

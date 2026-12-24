@@ -677,5 +677,47 @@
    "newSentence": ""
   }
  ],
- "notes": "GAP: interaction sentences (blood thinners, aspirin, SSRIs, steroids, blood pressure medicines, other NSAIDs) were not re-retrieved within 6 searches and were removed; page has alcohol only. Needs one follow-up search (NHS NSAIDs / PIL 12503) before publishing. Stomach bleed route is the NHS ibuprofen/naproxen 'doctor or 111 straight away' (no mefenamic NHS page, no 999 wording retrieved). No NHS heavy-periods page retrieved; period pain URL is now /symptoms/period-pain/."
+ "notes": "GAP: interaction sentences (blood thinners, aspirin, SSRIs, steroids, blood pressure medicines, other NSAIDs) were not re-retrieved within 6 searches and were removed; page has alcohol only. Needs one follow-up search (NHS NSAIDs / PIL 12503) before publishing. Stomach bleed route is the NHS ibuprofen/naproxen 'doctor or 111 straight away' (no mefenamic NHS page, no 999 wording retrieved). No NHS heavy-periods page retrieved; period pain URL is now /symptoms/period-pain/.",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "The product information says anti-inflammatory painkillers can increase the effect of blood thinners such as warfarin, so clotting needs careful monitoring.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/12891/smpc",
+    "evidence": "emc SmPC search summary (blends mefenamic SmPCs 12890/12891): warfarin enhanced, warfarin/heparin unsafe unless supervised, corticosteroid/SSRI/antiplatelet bleeding, lithium, methotrexate, diuretic/ACE effects"
+   },
+   {
+    "sentence": "It says taking them with warfarin or heparin is considered unsafe without direct medical supervision.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/12891/smpc",
+    "evidence": "emc SmPC search summary (blends mefenamic SmPCs 12890/12891): warfarin enhanced, warfarin/heparin unsafe unless supervised, corticosteroid/SSRI/antiplatelet bleeding, lithium, methotrexate, diuretic/ACE effects"
+   },
+   {
+    "sentence": "It also warns of a higher risk of stomach bleeding with corticosteroids, SSRI antidepressants and antiplatelet medicines such as aspirin.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/12891/smpc",
+    "evidence": "emc SmPC search summary (blends mefenamic SmPCs 12890/12891): warfarin enhanced, warfarin/heparin unsafe unless supervised, corticosteroid/SSRI/antiplatelet bleeding, lithium, methotrexate, diuretic/ACE effects"
+   },
+   {
+    "sentence": "Lithium and methotrexate levels in the blood can rise.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/12891/smpc",
+    "evidence": "emc SmPC search summary (blends mefenamic SmPCs 12890/12891): warfarin enhanced, warfarin/heparin unsafe unless supervised, corticosteroid/SSRI/antiplatelet bleeding, lithium, methotrexate, diuretic/ACE effects"
+   },
+   {
+    "sentence": "Water tablets and some blood pressure medicines, such as ACE inhibitors, may work less well, with a risk of kidney problems.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/12891/smpc",
+    "evidence": "emc SmPC search summary (blends mefenamic SmPCs 12890/12891): warfarin enhanced, warfarin/heparin unsafe unless supervised, corticosteroid/SSRI/antiplatelet bleeding, lithium, methotrexate, diuretic/ACE effects"
+   },
+   {
+    "sentence": "A doctor or pharmacist needs to know about all other medicines being taken.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/12891/smpc",
+    "evidence": "emc SmPC search summary (blends mefenamic SmPCs 12890/12891): warfarin enhanced, warfarin/heparin unsafe unless supervised, corticosteroid/SSRI/antiplatelet bleeding, lithium, methotrexate, diuretic/ACE effects"
+   }
+  ],
+  "replaced": [],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

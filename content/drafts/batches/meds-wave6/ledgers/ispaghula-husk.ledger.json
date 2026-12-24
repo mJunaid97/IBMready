@@ -117,15 +117,6 @@
   "note": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects"
  },
  {
-  "where": "sideEffects.serious[1]",
-  "sentence": "Severe tummy pain with being sick, or being unable to poo or pass wind, can mean a blocked bowel: the NHS treats these as reasons to call 999 or go to A&E.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/conditions/femoral-hernia/"
-  ],
-  "note": "Second pass: NHS: very bad tummy pain, being sick, unable to poo or pass wind: call 999 or go to A&E (NHS page on a related bowel blockage emergency)"
- },
- {
   "where": "sideEffects.serious[2]",
   "sentence": "For any other serious side effect, the NHS says to call NHS 111",
   "basis": "excerpt",
@@ -287,15 +278,6 @@
    "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/"
   ],
   "note": "Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools; NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects"
- },
- {
-  "where": "article.sections[2]",
-  "sentence": "Severe tummy pain with being sick, or being unable to poo or pass wind, can mean a blocked bowel: the NHS treats these as reasons to call 999 or go to A&E.",
-  "basis": "excerpt",
-  "urls": [
-   "https://www.nhs.uk/conditions/femoral-hernia/"
-  ],
-  "note": "Second pass: NHS: very bad tummy pain, being sick, unable to poo or pass wind: call 999 or go to A&E (NHS page on a related bowel blockage emergency)"
  },
  {
   "where": "article.sections[2]",
@@ -585,5 +567,30 @@
    "https://www.medicines.org.uk/emc/product/1447/smpc"
   ],
   "note": "Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools"
+ },
+ {
+  "where": "sideEffects.serious[1]; article.sections[2]",
+  "sentence": "Tummy pain with feeling or being sick can be signs of a blocked bowel, the NHS says.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/"
+  ],
+  "note": "gapFix: NHS: tummy pain and feeling or being sick could be signs of a blockage in your bowel"
+ },
+ {
+  "where": "sideEffects.serious[1]; article.sections[2]",
+  "sentence": "The product information says to stop taking it and get medical advice if tummy pain develops.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/product/1099/smpc"
+  ],
+  "note": "gapFix: emc Fybogel Mebeverine SmPC: if abdominal pain occurs, discontinue and seek medical advice"
+ },
+ {
+  "where": "sideEffects.serious[1]; article.sections[2]",
+  "sentence": "Severe tummy pain with being sick and being unable to poo or pass wind is an emergency: call 999 or go to A&E.",
+  "basis": "textbook",
+  "urls": [],
+  "note": "gapFix: Bowel obstruction is a plain emergency; no ispaghula page retrieved gives a 999 route. Kept at full urgency; reviewer to confirm"
  }
 ]

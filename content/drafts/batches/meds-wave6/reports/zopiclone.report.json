@@ -283,5 +283,23 @@
    "newSentence": "Not suddenly without speaking to a doctor"
   }
  ],
- "notes": "Overdose text (111, symptoms, A&E) cut: the too-much section was not retrieved within budget; restore after one more search of the NHS how-to page. Budget exceeded by 1 (crisis-route searches). NHS 111 mental health option re-sourced to NHS England North West. Existing sideEffects entries kept."
+ "notes": "Overdose text (111, symptoms, A&E) cut: the too-much section was not retrieved within budget; restore after one more search of the NHS how-to page. Budget exceeded by 1 (crisis-route searches). NHS 111 mental health option re-sourced to NHS England North West. Existing sideEffects entries kept.",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "The NHS says to contact 111 straight away after taking more than the prescribed dose, even without feeling unwell.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/zopiclone/how-and-when-to-take-zopiclone/",
+    "evidence": "NHS how-and-when: contact 111 straight away for more than prescribed, even if you feel fine; do not drive to A&E, get a lift or call 999"
+   },
+   {
+    "sentence": "If told to go to A&E, it says not to drive there: someone else drives, or an ambulance is called on 999.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/zopiclone/how-and-when-to-take-zopiclone/",
+    "evidence": "NHS how-and-when: contact 111 straight away for more than prescribed, even if you feel fine; do not drive to A&E, get a lift or call 999"
+   }
+  ],
+  "replaced": [],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

@@ -61,13 +61,6 @@
   "note": "second-pass retrieval"
  },
  {
-  "where": "sideEffects.common[0]",
-  "sentence": "Dry mouth and constipation.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "well known antimuscarinic effects; headache/nausea not retrieved"
- },
- {
   "where": "sideEffects.common[2]",
   "sentence": "Blurred vision.",
   "basis": "excerpt",
@@ -75,27 +68,6 @@
    "https://www.nhs.uk/medicines/solifenacin/side-effects-of-solifenacin/"
   ],
   "note": "second-pass retrieval"
- },
- {
-  "where": "sideEffects.serious[0]",
-  "sentence": "Swelling of the lips, mouth, throat or tongue, or difficulty breathing, needs a 999 call.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "anaphylaxis emergency advice"
- },
- {
-  "where": "sideEffects.serious[1]",
-  "sentence": "Becoming suddenly very confused, drowsy or dizzy also needs a 999 call.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "kept at first-pass urgency; NHS side-effects text for this not returned on recheck"
- },
- {
-  "where": "sideEffects.serious[2]",
-  "sentence": "Difficulty starting to pee or emptying the bladder means calling a doctor or NHS 111 straight away, and being unable to pee at all is urgent.",
-  "basis": "textbook",
-  "urls": [],
-  "note": "urinary retention; page text not returned on recheck"
  },
  {
   "where": "cautions[0]",
@@ -485,5 +457,41 @@
    "https://www.nhs.uk/conditions/glaucoma/"
   ],
   "note": "NHS glaucoma"
+ },
+ {
+  "where": "sideEffects.serious",
+  "sentence": "Swelling of the lips, mouth, throat or tongue, or difficulty breathing, needs a 999 call.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/solifenacin/side-effects-of-solifenacin/"
+  ],
+  "note": "gapFix: NHS solifenacin side effects/main page: 999 for anaphylaxis, angioedema, sudden confusion, drowsiness or dizziness; doctor or 111 straight away for difficulty peeing"
+ },
+ {
+  "where": "sideEffects.serious",
+  "sentence": "Becoming suddenly very confused, drowsy or dizzy also needs a 999 call.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/solifenacin/side-effects-of-solifenacin/"
+  ],
+  "note": "gapFix: NHS solifenacin side effects/main page: 999 for anaphylaxis, angioedema, sudden confusion, drowsiness or dizziness; doctor or 111 straight away for difficulty peeing"
+ },
+ {
+  "where": "sideEffects.serious",
+  "sentence": "The NHS says to call a doctor or 111 straight away for difficulty starting to pee or emptying the bladder, or being unable to pee.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/solifenacin/side-effects-of-solifenacin/"
+  ],
+  "note": "gapFix: NHS solifenacin side effects/main page: 999 for anaphylaxis, angioedema, sudden confusion, drowsiness or dizziness; doctor or 111 straight away for difficulty peeing"
+ },
+ {
+  "where": "sideEffects.common[0]",
+  "sentence": "Dry mouth and constipation.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.nhs.uk/medicines/solifenacin/side-effects-of-solifenacin/"
+  ],
+  "note": "gapFix: NHS side effects: dry mouth, constipation are common"
  }
 ]

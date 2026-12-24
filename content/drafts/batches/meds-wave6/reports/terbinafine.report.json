@@ -83,5 +83,59 @@
    "newSentence": ""
   }
  ],
- "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims)."
+ "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims).",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "Yellow skin or eyes, dark urine or pale poo can signal liver problems; the NHS says to stop taking the tablets and call a doctor or 111 straight away.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/",
+    "evidence": "NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+   },
+   {
+    "sentence": "Blood problems, showing as bruising, bleeding or infections, and pancreatitis, with severe upper stomach pain, are also serious; the NHS says to call a doctor or 111 straight away.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/",
+    "evidence": "NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+   },
+   {
+    "sentence": "Liver problems can show as yellow skin or eyes, dark urine or pale poo.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/",
+    "evidence": "NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+   },
+   {
+    "sentence": "The NHS says to stop taking the tablets and call a doctor or 111 straight away for these signs.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/",
+    "evidence": "NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+   },
+   {
+    "sentence": "For serious blood or pancreas symptoms, the NHS says to call a doctor or 111 straight away.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/",
+    "evidence": "NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+   },
+   {
+    "sentence": "Yellow skin or eyes, dark urine or pale poo can be signs of liver problems.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/",
+    "evidence": "NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+   },
+   {
+    "sentence": "The NHS says to stop taking the tablets and call a doctor or 111 straight away.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/",
+    "evidence": "NHS terbinafine side effects: yellow skin/eyes, pale poo, dark pee: stop taking and call a doctor or 111 immediately; blood and pancreas symptoms also urgent"
+   }
+  ],
+  "replaced": [
+   "Liver problems can cause yellow skin or eyes and dark urine; the NHS says to call NHS 111 for serious side effects such as these.",
+   "Blood problems, showing as bruising, bleeding or infections, and pancreatitis, with severe upper stomach pain, are also serious; the NHS says to call a doctor or 111 straight away.",
+   "Liver problems can show as yellow skin or eyes and dark urine.",
+   "For serious side effects like these, the NHS says to call NHS 111.",
+   "Yellow skin or eyes and dark urine can be signs of liver problems, and the NHS says to call NHS 111 for serious side effects."
+  ],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }

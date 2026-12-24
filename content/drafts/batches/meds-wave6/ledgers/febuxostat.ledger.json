@@ -551,5 +551,14 @@
    "https://medlineplus.gov/druginfo/meds/a609020.html"
   ],
   "note": "Second-pass retrieval"
+ },
+ {
+  "where": "sideEffects.serious; article.sections[2]",
+  "sentence": "After taking too much, the patient leaflet says to contact a doctor or go to the nearest emergency department.",
+  "basis": "excerpt",
+  "urls": [
+   "https://www.medicines.org.uk/emc/files/pil.13755.pdf"
+  ],
+  "note": "gapFix: emc leaflets (13755 has separate overdose section): get advice from doctor or go to nearest accident and emergency department"
  }
 ]

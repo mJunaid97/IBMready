@@ -650,5 +650,31 @@
    "newSentence": "It is not used with a bowel blockage or difficulty swallowing."
   }
  ],
- "notes": "Blockage emergency route cites the NHS femoral hernia page (bowel blockage signs, 999 or A&E); no dedicated NHS bowel obstruction page was returned. NHS side-effects page: 999 allergy, 111 other serious."
+ "notes": "Blockage emergency route cites the NHS femoral hernia page (bowel blockage signs, 999 or A&E); no dedicated NHS bowel obstruction page was returned. NHS side-effects page: 999 allergy, 111 other serious.",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "Tummy pain with feeling or being sick can be signs of a blocked bowel, the NHS says.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+    "evidence": "NHS: tummy pain and feeling or being sick could be signs of a blockage in your bowel"
+   },
+   {
+    "sentence": "The product information says to stop taking it and get medical advice if tummy pain develops.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/1099/smpc",
+    "evidence": "emc Fybogel Mebeverine SmPC: if abdominal pain occurs, discontinue and seek medical advice"
+   },
+   {
+    "sentence": "Severe tummy pain with being sick and being unable to poo or pass wind is an emergency: call 999 or go to A&E.",
+    "classification": "textbook",
+    "url": "",
+    "evidence": "Bowel obstruction is a plain emergency; no ispaghula page retrieved gives a 999 route. Kept at full urgency; reviewer to confirm"
+   }
+  ],
+  "replaced": [
+   "Severe tummy pain with being sick, or being unable to poo or pass wind, can mean a blocked bowel: the NHS treats these as reasons to call 999 or go to A&E."
+  ],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ }
 }
