@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.14.1 — 2026-12-26
+
+Amounts that v1.14.0 missed.
+
+- Interaction notes on the amlodipine, atorvastatin, rosuvastatin and paracetamol pages keep their warnings but no longer give numbers.
+- Half-life rows no longer give dosing intervals.
+
 ## v1.14.0 — 2026-12-26
 
 No amounts on medicine pages.
