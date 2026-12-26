@@ -1,0 +1,95 @@
+{
+ "id": "clotrimazole",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 54,
+  "textbook": 1,
+  "unsupported": 7,
+  "wrong": 0,
+  "unsafe": 1,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "sum",
+   "classification": "supported",
+   "evidence": "NHS side effects + anaphylaxis page",
+   "url": "cs",
+   "action": "kept",
+   "newSentence": ""
+  },
+  {
+   "id": "how-kill",
+   "classification": "unsupported",
+   "evidence": "mechanism not retrieved",
+   "url": "",
+   "action": "replaced with textbook azole sentence",
+   "newSentence": ""
+  },
+  {
+   "id": "se-pess",
+   "classification": "unsupported",
+   "evidence": "pessary side effects not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "se-111",
+   "classification": "unsupported",
+   "evidence": "111 route for clotrimazole not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "quetiapine",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "5days",
+   "classification": "unsafe",
+   "evidence": "duration figure (brief)",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "alcohol",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "rx-oralpack",
+   "classification": "unsupported",
+   "evidence": "prescription strengths and fluconazole combination pack not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "monitor-7d",
+   "classification": "unsupported",
+   "evidence": "7-day review for skin not retrieved",
+   "url": "",
+   "action": "reworded: advice if not improving",
+   "newSentence": ""
+  },
+  {
+   "id": "ages",
+   "classification": "supported",
+   "evidence": "NHS who-can: under 16, 60 and over",
+   "url": "cw",
+   "action": "attributed",
+   "newSentence": ""
+  }
+ ],
+ "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims)."
+}

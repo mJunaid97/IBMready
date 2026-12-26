@@ -1,0 +1,87 @@
+{
+ "id": "permethrin",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 59,
+  "textbook": 2,
+  "unsupported": 6,
+  "wrong": 0,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "999",
+   "classification": "supported",
+   "evidence": "NHS anaphylaxis page",
+   "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "action": "reworded, borrowed refs replaced",
+   "newSentence": ""
+  },
+  {
+   "id": "age2m",
+   "classification": "supported",
+   "evidence": "SmPC only, not NHS",
+   "url": "",
+   "action": "age removed",
+   "newSentence": ""
+  },
+  {
+   "id": "under2-gp",
+   "classification": "unsupported",
+   "evidence": "NHS under-2 GP advice not retrieved",
+   "url": "",
+   "action": "replaced by SmPC medical supervision",
+   "newSentence": ""
+  },
+  {
+   "id": "dry-skin",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "chrysanthemum",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "norfolk-washing",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut with reference",
+   "newSentence": ""
+  },
+  {
+   "id": "neck-palms",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "pregnancy",
+   "classification": "supported",
+   "evidence": "UK leaflet; local NHS guidance differs",
+   "url": "pl",
+   "action": "both stated",
+   "newSentence": ""
+  },
+  {
+   "id": "brand",
+   "classification": "unsupported",
+   "evidence": "generic placeholder",
+   "url": "",
+   "action": "US Nix, Elimite from MedlinePlus",
+   "newSentence": ""
+  }
+ ],
+ "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims)."
+}

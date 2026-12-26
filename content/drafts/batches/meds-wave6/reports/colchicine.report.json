@@ -1,0 +1,717 @@
+{
+ "id": "colchicine",
+ "searchesUsed": 6,
+ "counts": {
+  "supported": 64,
+  "textbook": 0,
+  "unsupported": 11,
+  "wrong": 0,
+  "unsafe": 3,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "supported",
+   "sentence": "Colchicine is a medicine used to treat and prevent gout attacks.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/",
+   "action": "kept",
+   "newSentence": "Colchicine is a medicine used to treat and prevent gout attacks."
+  },
+  {
+   "id": "c02",
+   "classification": "supported",
+   "sentence": "There is only a small difference between a correct dose of colchicine and an overdose.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "There is only a small difference between a correct dose of colchicine and an overdose."
+  },
+  {
+   "id": "c03",
+   "classification": "supported",
+   "sentence": "The NHS says to call 999 or go to A&E now after taking more than the prescribed amount.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 or go to A&E now after taking more than the prescribed amount."
+  },
+  {
+   "id": "c04",
+   "classification": "unsupported",
+   "sentence": "MedlinePlus says colchicine works by stopping the natural processes that cause swelling and other symptoms of gout.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://medlineplus.gov/druginfo/meds/a682711.html",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c05",
+   "classification": "unsupported",
+   "sentence": "The NHS says people with kidney or liver problems usually take a lower dose and may have regular blood and urine tests.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c06",
+   "classification": "supported",
+   "sentence": "Treating gout attacks.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/",
+   "action": "kept",
+   "newSentence": "Treating gout attacks."
+  },
+  {
+   "id": "c07",
+   "classification": "supported",
+   "sentence": "Preventing gout attacks.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://medlineplus.gov/druginfo/meds/a609020.html",
+   "action": "kept",
+   "newSentence": "Preventing gout attacks."
+  },
+  {
+   "id": "c08",
+   "classification": "unsupported",
+   "sentence": "Familial Mediterranean fever, an inherited condition that causes bouts of fever.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c09",
+   "classification": "supported",
+   "sentence": "Pain from pericarditis (inflammation around the heart), which is an unlicensed use.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://gmmmg.nhs.uk/wp-content/uploads/2021/08/Colchicine-for-pericarditis-info-sheet-for-GPs-V6-approved.pdf",
+   "action": "kept",
+   "newSentence": "Pain from pericarditis (inflammation around the heart), which is an unlicensed use."
+  },
+  {
+   "id": "c10",
+   "classification": "supported",
+   "sentence": "There is only a small difference between a correct dose of colchicine and an overdose.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "There is only a small difference between a correct dose of colchicine and an overdose."
+  },
+  {
+   "id": "c11",
+   "classification": "supported",
+   "sentence": "The prescribing information says toxicity is more of a risk with kidney, liver, heart or gut disease, and in the very young or old.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/product/6415/smpc",
+   "action": "kept",
+   "newSentence": "The prescribing information says toxicity is more of a risk with kidney, liver, heart or gut disease, and in the very young or old."
+  },
+  {
+   "id": "c12",
+   "classification": "supported",
+   "sentence": "The NHS says erythromycin, clarithromycin, statins and ciclosporin may not mix well with colchicine.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c13",
+   "classification": "supported",
+   "sentence": "It also lists verapamil and diltiazem, which are heart medicines.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/taking-colchicine-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c14",
+   "classification": "supported",
+   "sentence": "A pharmacist or doctor can check any new medicine or supplement before it is taken with colchicine.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/taking-colchicine-with-other-medicines-and-herbal-supplements/",
+   "action": "kept",
+   "newSentence": "A pharmacist or doctor can check any new medicine or supplement before it is taken with colchicine."
+  },
+  {
+   "id": "c15",
+   "classification": "unsupported",
+   "sentence": "The prescribing information says deaths have been reported when colchicine was taken with medicines that slow its removal from the body.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://www.medicines.org.uk/emc/product/6415/smpc",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c16",
+   "classification": "supported",
+   "sentence": "The NHS says to avoid grapefruit and grapefruit juice, which can raise the amount of colchicine in the blood.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to avoid grapefruit and grapefruit juice, which can raise the amount of colchicine in the blood."
+  },
+  {
+   "id": "c17",
+   "classification": "supported",
+   "sentence": "The NHS says colchicine can be used in pregnancy if needed, after a doctor has discussed risks and benefits.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says colchicine can be used in pregnancy if needed, after a doctor has discussed risks and benefits."
+  },
+  {
+   "id": "c18",
+   "classification": "supported",
+   "sentence": "Some manufacturer leaflets say it is not taken in pregnancy or breastfeeding, or with severe kidney or liver problems.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/files/pil.14362.pdf",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c19",
+   "classification": "supported",
+   "sentence": "The NHS says to check with a doctor or pharmacist before breastfeeding while taking it.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to check with a doctor or pharmacist before breastfeeding while taking it."
+  },
+  {
+   "id": "c20",
+   "classification": "supported",
+   "sentence": "Feeling sick.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "kept",
+   "newSentence": "Feeling sick."
+  },
+  {
+   "id": "c21",
+   "classification": "supported",
+   "sentence": "Stomach pain.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "kept",
+   "newSentence": "Stomach pain."
+  },
+  {
+   "id": "c22",
+   "classification": "supported",
+   "sentence": "Diarrhoea.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "kept",
+   "newSentence": "Diarrhoea."
+  },
+  {
+   "id": "c23",
+   "classification": "supported",
+   "sentence": "The NHS says taking more than the prescribed amount could be fatal, and to call 999 or go to A&E now, even without symptoms.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says taking more than the prescribed amount could be fatal, and to call 999 or go to A&E now, even without symptoms."
+  },
+  {
+   "id": "c24",
+   "classification": "supported",
+   "sentence": "The NHS says to call 999 or go to A&E for a high temperature, sore throat, swollen mouth, bleeding that does not stop, unusual bruising or skin problems.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c25",
+   "classification": "supported",
+   "sentence": "The NHS says to call 999 for swelling of the lips, mouth, throat or tongue, or trouble breathing.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 for swelling of the lips, mouth, throat or tongue, or trouble breathing."
+  },
+  {
+   "id": "c26",
+   "classification": "supported",
+   "sentence": "Nerve problems (pain, tingling, loss of feeling or weakness), muscle pain or weakness, or dark red or brown urine: the NHS says to call 111 about other serious side effects.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c27",
+   "classification": "supported",
+   "sentence": "The NHS describes colchicine as a medicine to treat gout.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS describes colchicine as a medicine to treat gout."
+  },
+  {
+   "id": "c28",
+   "classification": "supported",
+   "sentence": "It is used both to relieve the pain of an attack and to stop attacks from happening.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://medlineplus.gov/druginfo/meds/a682711.html",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c29",
+   "classification": "unsupported",
+   "sentence": "It is also used for familial Mediterranean fever, an inherited condition, in adults and some children.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://medlineplus.gov/druginfo/meds/a682711.html",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c30",
+   "classification": "supported",
+   "sentence": "Some doctors prescribe it for pain from pericarditis, which is inflammation around the heart.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://gmmmg.nhs.uk/wp-content/uploads/2021/08/Colchicine-for-pericarditis-info-sheet-for-GPs-V6-approved.pdf",
+   "action": "kept",
+   "newSentence": "Some doctors prescribe it for pain from pericarditis, which is inflammation around the heart."
+  },
+  {
+   "id": "c31",
+   "classification": "supported",
+   "sentence": "That use is unlicensed, meaning the medicine's licence does not cover it.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://gmmmg.nhs.uk/wp-content/uploads/2021/08/Colchicine-for-pericarditis-info-sheet-for-GPs-V6-approved.pdf",
+   "action": "kept",
+   "newSentence": "That use is unlicensed, meaning the medicine's licence does not cover it."
+  },
+  {
+   "id": "c32",
+   "classification": "unsupported",
+   "sentence": "MedlinePlus explains that it works by stopping the natural processes that cause swelling and other symptoms of gout.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://medlineplus.gov/druginfo/meds/a682711.html",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "sentence": "There is only a small difference between a correct dose of colchicine and an overdose.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "There is only a small difference between a correct dose of colchicine and an overdose."
+  },
+  {
+   "id": "c34",
+   "classification": "unsupported",
+   "sentence": "A patient leaflet warns that overdose, including from ignoring interactions with other medicines, can cause fatal and irreversible poisoning.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://www.medicines.org.uk/emc/files/pil.14362.pdf",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c35",
+   "classification": "supported",
+   "sentence": "The NHS says taking more than the prescribed amount could be fatal, and to call 999 or go to A&E now, even without symptoms.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says taking more than the prescribed amount could be fatal, and to call 999 or go to A&E now, even without symptoms."
+  },
+  {
+   "id": "c36",
+   "classification": "supported",
+   "sentence": "Anyone going to A&E is advised to get someone else to drive, or to call 999 for an ambulance.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c37",
+   "classification": "unsupported",
+   "sentence": "MedlinePlus lists stomach pain, vomiting, diarrhoea, unusual bruising or bleeding, slowed breathing and a slow or irregular heartbeat as overdose signs.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://medlineplus.gov/druginfo/meds/a682711.html",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c38",
+   "classification": "unsafe",
+   "sentence": "The patient leaflet says feeling sick, vomiting, stomach pain or diarrhoea can be early signs of too much, and to stop the medicine and contact a doctor.",
+   "evidence": "Route weaker or narrower than NHS wording retrieved",
+   "url": "https://www.medicines.org.uk/emc/files/pil.14362.pdf",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c39",
+   "classification": "supported",
+   "sentence": "The risk is higher for people with kidney, liver, heart or gut disease, and for the very young or very old.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/product/6415/smpc",
+   "action": "kept",
+   "newSentence": "The risk is higher for people with kidney, liver, heart or gut disease, and for the very young or very old."
+  },
+  {
+   "id": "c40",
+   "classification": "supported",
+   "sentence": "The NHS says erythromycin, clarithromycin, statins and ciclosporin may not mix well with colchicine.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c41",
+   "classification": "supported",
+   "sentence": "It also lists verapamil and diltiazem, which are heart medicines.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/taking-colchicine-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c42",
+   "classification": "supported",
+   "sentence": "Some of these medicines slow the body's removal of colchicine, so more of it builds up.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/product/6415/smpc",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c43",
+   "classification": "unsupported",
+   "sentence": "The prescribing information says serious poisoning, including deaths, has been reported this way.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://www.medicines.org.uk/emc/product/6415/smpc",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c44",
+   "classification": "supported",
+   "sentence": "Clarithromycin, an antibiotic, is a particular concern.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "kept",
+   "newSentence": "Clarithromycin, an antibiotic, is a particular concern."
+  },
+  {
+   "id": "c45",
+   "classification": "supported",
+   "sentence": "One clarithromycin product document says the two are not to be taken together.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c46",
+   "classification": "supported",
+   "sentence": "It reports colchicine poisoning, especially in older people and those with kidney problems, including some deaths.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c47",
+   "classification": "supported",
+   "sentence": "The NHS says to avoid grapefruit and grapefruit juice, which can raise the amount of colchicine in the blood.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to avoid grapefruit and grapefruit juice, which can raise the amount of colchicine in the blood."
+  },
+  {
+   "id": "c48",
+   "classification": "supported",
+   "sentence": "A pharmacist or doctor needs to know about every medicine, herbal remedy and supplement before it is combined with colchicine.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/taking-colchicine-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c49",
+   "classification": "supported",
+   "sentence": "The NHS says the most common side effects are feeling sick, stomach pain and diarrhoea.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c50",
+   "classification": "unsafe",
+   "sentence": "Because these can also be early signs of too much medicine, the patient leaflet says to stop and contact a doctor if they appear.",
+   "evidence": "Route weaker or narrower than NHS wording retrieved",
+   "url": "https://www.medicines.org.uk/emc/files/pil.14362.pdf",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c51",
+   "classification": "supported",
+   "sentence": "The NHS says to call 999 or go to A&E for a high temperature, sore throat, swollen mouth, bleeding that does not stop, unusual bruising or skin problems.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c52",
+   "classification": "supported",
+   "sentence": "The NHS says to call 999 for swelling of the lips, mouth, throat or tongue, or trouble breathing.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 for swelling of the lips, mouth, throat or tongue, or trouble breathing."
+  },
+  {
+   "id": "c53",
+   "classification": "supported",
+   "sentence": "Nerve effects can include pain, tingling, loss of feeling or weakness.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c54",
+   "classification": "supported",
+   "sentence": "Muscle and kidney effects can include muscle pain, weakness and dark red or brown urine.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c55",
+   "classification": "supported",
+   "sentence": "The NHS says to call 111 about other serious side effects.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 111 about other serious side effects."
+  },
+  {
+   "id": "c56",
+   "classification": "unsupported",
+   "sentence": "People with kidney or liver problems usually take less and may have regular blood and urine tests.",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c57",
+   "classification": "supported",
+   "sentence": "Some leaflets rule colchicine out altogether when those problems are severe, or with serious blood disorders.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/files/pil.14362.pdf",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c58",
+   "classification": "supported",
+   "sentence": "The NHS says it can be used in pregnancy if needed, after discussing the risks and benefits.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c59",
+   "classification": "supported",
+   "sentence": "Some manufacturer leaflets are stricter and say it is not taken in pregnancy or breastfeeding.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/files/pil.14362.pdf",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c60",
+   "classification": "supported",
+   "sentence": "Vomiting or severe diarrhoea that goes on can stop contraceptive pills from working.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c61",
+   "classification": "supported",
+   "sentence": "The NHS says colchicine does not usually affect driving, but to wait if sleepy or dizzy.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says colchicine does not usually affect driving, but to wait if sleepy or dizzy."
+  },
+  {
+   "id": "c62",
+   "classification": "supported",
+   "sentence": "The NHS says to call 999 or go to A&E now after taking more than the prescribed amount, even without symptoms.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 or go to A&E now after taking more than the prescribed amount, even without symptoms."
+  },
+  {
+   "id": "c63",
+   "classification": "supported",
+   "sentence": "It could be fatal.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "It could be fatal."
+  },
+  {
+   "id": "c64",
+   "classification": "supported",
+   "sentence": "Anyone going to A&E is advised to get someone else to drive, or to call 999 for an ambulance.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c65",
+   "classification": "supported",
+   "sentence": "One clarithromycin product document says the two are not to be taken together, because colchicine can build up and cause poisoning.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c66",
+   "classification": "supported",
+   "sentence": "Anyone prescribed an antibiotic while on colchicine can tell the prescriber and pharmacist about it first.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/taking-colchicine-with-other-medicines-and-herbal-supplements/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c67",
+   "classification": "supported",
+   "sentence": "Erythromycin is also listed by the NHS.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/taking-colchicine-with-other-medicines-and-herbal-supplements/",
+   "action": "kept",
+   "newSentence": "Erythromycin is also listed by the NHS."
+  },
+  {
+   "id": "c68",
+   "classification": "supported",
+   "sentence": "The NHS says to avoid grapefruit and grapefruit juice, which can raise the amount of colchicine in the blood.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "kept",
+   "newSentence": "The NHS says to avoid grapefruit and grapefruit juice, which can raise the amount of colchicine in the blood."
+  },
+  {
+   "id": "c69",
+   "classification": "supported",
+   "sentence": "The NHS says people can otherwise eat and drink as normal while taking colchicine.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c70",
+   "classification": "supported",
+   "sentence": "Diarrhoea is a common side effect, but the patient leaflet also treats it as a possible early sign of too much medicine.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c71",
+   "classification": "unsafe",
+   "sentence": "It says to stop the medicine and contact a doctor.",
+   "evidence": "Route weaker or narrower than NHS wording retrieved",
+   "url": "https://www.medicines.org.uk/emc/files/pil.14362.pdf",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c72",
+   "classification": "supported",
+   "sentence": "After taking more than prescribed, the NHS route is 999 or A&E.",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c73",
+   "classification": "unsupported",
+   "sentence": "Gout attacks, gout prevention and familial Mediterranean fever",
+   "evidence": "Not found in second-pass retrieval",
+   "url": "https://www.nhs.uk/medicines/colchicine/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c74",
+   "classification": "supported",
+   "sentence": "Small gap between a correct dose and an overdose",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "Small gap between a correct dose and an overdose"
+  },
+  {
+   "id": "c75",
+   "classification": "supported",
+   "sentence": "NHS: call 999 or go to A&E now",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/how-and-when-to-take-colchicine/",
+   "action": "kept",
+   "newSentence": "NHS: call 999 or go to A&E now"
+  },
+  {
+   "id": "c76",
+   "classification": "supported",
+   "sentence": "Clarithromycin, erythromycin, ciclosporin, statins, verapamil, diltiazem",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  },
+  {
+   "id": "c77",
+   "classification": "supported",
+   "sentence": "Avoid grapefruit and grapefruit juice",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/common-questions-about-colchicine/",
+   "action": "kept",
+   "newSentence": "Avoid grapefruit and grapefruit juice"
+  },
+  {
+   "id": "c78",
+   "classification": "supported",
+   "sentence": "Feeling sick, stomach pain, diarrhoea",
+   "evidence": "Matches second-pass retrieval (or reworded to it)",
+   "url": "https://www.nhs.uk/medicines/colchicine/side-effects-of-colchicine/",
+   "action": "edited",
+   "newSentence": ""
+  }
+ ],
+ "notes": "Removed (not re-retrieved): familial Mediterranean fever, MedlinePlus mechanism and overdose signs, PIL fatal/irreversible wording, 'deaths' from interacting medicines. howItWorks is now textbook. NHS side-effects summary groups nausea/stomach pain/diarrhoea (also common effects) under 999/A&E; page follows the more urgent wording; a person should read the live NHS page. 'Stop and contact a doctor' for early signs was softer than NHS. Another NHS page says 111 for overdose; 999/A&E kept."
+}

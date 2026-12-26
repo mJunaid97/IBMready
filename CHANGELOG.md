@@ -1,5 +1,38 @@
 # Changelog
 
+## v1.14.1 — 2026-12-26
+
+Amounts that v1.14.0 missed.
+
+- Interaction notes on the amlodipine, atorvastatin, rosuvastatin and paracetamol pages keep their warnings but no longer give numbers.
+- Half-life rows no longer give dosing intervals.
+
+## v1.14.0 — 2026-12-26
+
+No amounts on medicine pages.
+
+- Strengths and dose intervals removed from 38 medicine pages. Form fields keep the form names only.
+- Paracetamol: the daily maximum and overdose figures are gone; the page says never to take more than the pack or prescriber says, and keeps the emergency advice.
+- Aspirin: in a suspected heart attack, call 999, then chew it unless allergic or told not to.
+- Methotrexate's once-a-week warning, lab cut-offs and monitoring intervals are unchanged.
+
+## v1.13.1 — 2026-12-24
+
+Safety corrections.
+
+- Apixaban and warfarin pages, and the two guides that mention it: a blow to the head now means A&E or 999 (Cambridge University Hospitals leaflets). The NHS medicine pages give NHS 111, so clinical review is still wanted.
+- Chlorphenamine: cautions now include recent MAOI use, epilepsy and the other conditions the NHS lists.
+- Cetirizine: removed "once a day", which the NHS does not say for children aged 6 to 11.
+
+## v1.13.0 — 2026-12-24
+
+16 more medicines and 18 deeper pages: 138 medicines in all.
+
+- New: colchicine, febuxostat, tranexamic acid, mefenamic acid, adrenaline, prochlorperazine, betahistine, ispaghula husk, clotrimazole, terbinafine, mebendazole, permethrin, levonorgestrel, hydroxocobalamin, solifenacin, chloramphenicol.
+- Articles added or extended on 18 pages; every medicine except the two scan agents now has one.
+- Zopiclone: serious side effects now include breathing difficulty, hallucinations and suicidal thoughts, with their routes.
+- Two-pass checked against search summaries. Source-verified, not clinically reviewed.
+
 ## v1.12.0 — 2026-12-22
 
 24 more medicines: 122 in all.

@@ -1,0 +1,1 @@
+- Gap, not a contradiction: https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/who-can-and-cannot-take-buscopan/ also lists "glaucoma, a very enlarged bowel, or an overactive thyroid" (search summary wording) as reasons to check first; `cautions` does not mention overactive thyroid. Field not edited.

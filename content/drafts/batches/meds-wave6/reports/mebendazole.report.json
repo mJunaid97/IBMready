@@ -1,0 +1,126 @@
+{
+ "id": "mebendazole",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 64,
+  "textbook": 3,
+  "unsupported": 7,
+  "wrong": 0,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "how-sugar",
+   "classification": "textbook",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "unattributed textbook",
+   "newSentence": ""
+  },
+  {
+   "id": "whip-round-hook",
+   "classification": "unsupported",
+   "evidence": "names not retrieved",
+   "url": "",
+   "action": "generalised",
+   "newSentence": ""
+  },
+  {
+   "id": "stop-liver",
+   "classification": "unsupported",
+   "evidence": "\"stop, call 111 straight away\" and itchy skin not retrieved; retrieved 111",
+   "url": "ms",
+   "action": "reworded; recheck NHS page",
+   "newSentence": ""
+  },
+  {
+   "id": "welsh-preg",
+   "classification": "supported",
+   "evidence": "Welsh leaflet; NHS says may be used if benefits outweigh risks",
+   "url": "wm",
+   "action": "both stated",
+   "newSentence": ""
+  },
+  {
+   "id": "hygiene-list",
+   "classification": "unsupported",
+   "evidence": "list not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "household",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "albendazole",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "cut",
+   "newSentence": ""
+  },
+  {
+   "id": "vermox",
+   "classification": "unsupported",
+   "evidence": "brand not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "forms",
+   "classification": "textbook",
+   "evidence": "chewable/liquid not retrieved",
+   "url": "",
+   "action": "kept",
+   "newSentence": ""
+  },
+  {
+   "id": "pharmacy-status",
+   "classification": "unsupported",
+   "evidence": "pharmacy sale not explicitly retrieved",
+   "url": "mw",
+   "action": "article sentence cut; regulatory status kept, flag",
+   "newSentence": ""
+  }
+ ],
+ "notes": "Counts: supported/textbook = final ledger sentences; others = first-pass claims changed or cut (grouped in claims).",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "Yellow skin or eyes, dark urine or pale poo can signal liver problems; the NHS says to stop taking it and call a doctor or 111 straight away.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/mebendazole/side-effects-of-mebendazole/",
+    "evidence": "NHS mebendazole side effects: yellow eyes or skin: stop taking it and call a doctor or 111 straight away; darker pee and pale poo are liver signs"
+   },
+   {
+    "sentence": "The NHS says to stop taking it and call a doctor or 111 straight away for these signs.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/mebendazole/side-effects-of-mebendazole/",
+    "evidence": "NHS mebendazole side effects: yellow eyes or skin: stop taking it and call a doctor or 111 straight away; darker pee and pale poo are liver signs"
+   },
+   {
+    "sentence": "For other serious side effects, the NHS says to call NHS 111.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/mebendazole/side-effects-of-mebendazole/",
+    "evidence": "NHS mebendazole side effects: yellow eyes or skin: stop taking it and call a doctor or 111 straight away; darker pee and pale poo are liver signs"
+   }
+  ],
+  "replaced": [
+   "Liver problems can cause yellow skin or eyes, dark urine and pale poo; the NHS says to call NHS 111 for serious side effects such as these.",
+   "For serious side effects like these, the NHS says to call NHS 111."
+  ],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ },
+ "gapCheck": {
+  "result": "all gapFix sentences kept",
+  "note": "Independent re-search of the publisher pages or product information; no change needed."
+ }
+}

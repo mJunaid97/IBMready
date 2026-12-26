@@ -1,0 +1,1 @@
+New class amphenicols: another task may add it. NHS conjunctivitis baby age differs between sources, so no age given. Pregnancy and contraindication text is from emc product information; NHS pregnancy page not retrieved.

@@ -1,0 +1,575 @@
+{
+ "id": "chloramphenicol",
+ "searchesUsed": 5,
+ "counts": {
+  "supported": 50,
+  "textbook": 5,
+  "unsupported": 14,
+  "wrong": 1,
+  "unsafe": 0,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Chloramphenicol is an antibiotic used as eye drops or eye ointment to treat eye infections such as conjunctivitis."
+  },
+  {
+   "id": "c02",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+   "action": "kept",
+   "newSentence": "Eye pain, light sensitivity or changes in vision need an urgent GP appointment or NHS 111."
+  },
+  {
+   "id": "c03",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Eye infections such as bacterial conjunctivitis."
+  },
+  {
+   "id": "c04",
+   "classification": "textbook",
+   "evidence": "standard",
+   "url": "",
+   "action": "edited",
+   "newSentence": "Chloramphenicol is an antibiotic, so it acts against bacteria and not against viruses."
+  },
+  {
+   "id": "c05",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Drops or ointment put the medicine directly into the eye."
+  },
+  {
+   "id": "c06",
+   "classification": "unsupported",
+   "evidence": "NHS: no improvement after 2 days",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS says to speak to a pharmacist or doctor if the eye has not started to improve after a couple of days."
+  },
+  {
+   "id": "c07",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Short-lived stinging or burning in the eye."
+  },
+  {
+   "id": "c08",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Blurred vision for a short time after use."
+  },
+  {
+   "id": "c09",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Swelling of the lips, mouth, throat or tongue, difficulty breathing, sudden confusion or fainting, or a swollen, blistering or peeling rash needs a 999 call."
+  },
+  {
+   "id": "c10",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Unusual bruising, more infections than usual or marked tiredness can be signs of a rare blood disorder, so the NHS says to call a doctor or 111 now."
+  },
+  {
+   "id": "c11",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.medicines.org.uk/emc/product/427/smpc",
+   "action": "edited",
+   "newSentence": "Product information says it is not for people who are allergic to it, have had bone marrow problems with it, or have a personal or family history of blood disorders such as aplastic anaemia."
+  },
+  {
+   "id": "c12",
+   "classification": "unsupported",
+   "evidence": "Scottish pharmacy protocol exclusion; other eye products not retrieved",
+   "url": "https://www.communitypharmacy.scot.nhs.uk/documents/nhs_boards/lanarkshire/NHS_LAN_MAS_CHLORAMPHENICOL_EYE_DROPS_PGD_UPDATE_NOV15.pdf",
+   "action": "edited",
+   "newSentence": "Recent eye surgery or laser treatment is a reason for a doctor to be involved rather than pharmacy supply."
+  },
+  {
+   "id": "c13",
+   "classification": "supported",
+   "evidence": "NHS permits; some SmPCs advise against",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/pregnancy-breastfeeding-and-fertility-while-taking-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS says the eye treatments can be used in pregnancy, and while breastfeeding a healthy baby, though other medicines might be better then. Some product information is stricter and advises against use unless a doctor considers it essential."
+  },
+  {
+   "id": "c14",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "The NHS says not to wear contact lenses while using it."
+  },
+  {
+   "id": "c15",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/who-can-and-cannot-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Children under 2 use it only if it has been prescribed for them."
+  },
+  {
+   "id": "c16",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Anyone whose sight is blurred is advised not to drive until it clears."
+  },
+  {
+   "id": "c17",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS says to speak to a pharmacist or doctor if the eye does not improve or gets worse."
+  },
+  {
+   "id": "c18",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Chloramphenicol is an antibiotic that treats eye infections, including conjunctivitis."
+  },
+  {
+   "id": "c19",
+   "classification": "textbook",
+   "evidence": "definition; removed here to keep textbook share low",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c20",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "The drops and ointment can be bought from a pharmacy or prescribed."
+  },
+  {
+   "id": "c21",
+   "classification": "textbook",
+   "evidence": "standard",
+   "url": "",
+   "action": "kept",
+   "newSentence": "Most infective conjunctivitis clears without antibiotics."
+  },
+  {
+   "id": "c22",
+   "classification": "textbook",
+   "evidence": "standard; removed here to keep textbook share low",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c23",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c24",
+   "classification": "unsupported",
+   "evidence": "BNF view quoted; spectrum not retrieved",
+   "url": "https://www.communitypharmacy.scot.nhs.uk/documents/nhs_boards/fife/PGDs/PGD_190_2013_Chloramphenicol_eye_ointment.pdf",
+   "action": "edited",
+   "newSentence": "The medicine is described as generally well tolerated."
+  },
+  {
+   "id": "c25",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c26",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS says to finish the course, even if the eye seems better, and not to carry on longer unless a prescriber advises it."
+  },
+  {
+   "id": "c27",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS advice is to speak to a pharmacist or doctor if the eye has not started to improve after a couple of days, or gets worse at any point."
+  },
+  {
+   "id": "c28",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "The NHS says not to wear contact lenses while using the drops or ointment."
+  },
+  {
+   "id": "c29",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Lenses also need a wait after the last dose before they go back in."
+  },
+  {
+   "id": "c30",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Stinging is common for a short time."
+  },
+  {
+   "id": "c31",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS says not to drive or use machinery until vision is clear."
+  },
+  {
+   "id": "c32",
+   "classification": "unsupported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Side effects are mostly mild."
+  },
+  {
+   "id": "c33",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "They include stinging, burning and blurred vision that pass shortly after use."
+  },
+  {
+   "id": "c34",
+   "classification": "unsupported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS advises against rubbing the eye."
+  },
+  {
+   "id": "c35",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Aplastic anaemia, where the body stops making enough blood cells, is a serious risk mainly linked with chloramphenicol given by injection."
+  },
+  {
+   "id": "c36",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "The NHS says it is very unlikely with eye drops or ointment."
+  },
+  {
+   "id": "c37",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Unusual bruising, frequent infections or marked weakness are reasons to call a doctor or 111 now."
+  },
+  {
+   "id": "c38",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "A serious allergic reaction needs a 999 call."
+  },
+  {
+   "id": "c39",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.medicines.org.uk/emc/product/427/smpc",
+   "action": "kept",
+   "newSentence": "The drops are not for people with a history of blood disorders, including in close family members, or who had bone marrow problems with chloramphenicol before."
+  },
+  {
+   "id": "c40",
+   "classification": "unsupported",
+   "evidence": "other eye products not retrieved",
+   "url": "https://www.medicines.org.uk/emc/product/427/smpc",
+   "action": "edited",
+   "newSentence": "They are also not for anyone allergic to chloramphenicol, and recent eye surgery or laser treatment is a reason to see a doctor."
+  },
+  {
+   "id": "c41",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c42",
+   "classification": "wrong",
+   "evidence": "NHS says can be used; first pass omitted this",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/pregnancy-breastfeeding-and-fertility-while-taking-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS says the eye treatments can be used in pregnancy, and while breastfeeding a healthy baby, though other medicines might be better then. Some product information is stricter and advises against use unless a doctor considers it essential."
+  },
+  {
+   "id": "c43",
+   "classification": "unsupported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/who-can-and-cannot-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Children under 2 use it only if it has been prescribed for them."
+  },
+  {
+   "id": "c44",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+   "action": "kept",
+   "newSentence": "The NHS says to ask for an urgent GP appointment or get help from NHS 111 for eye pain or sensitivity to light."
+  },
+  {
+   "id": "c45",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+   "action": "kept",
+   "newSentence": "The same applies to changes in vision, such as wavy lines or flashes, or very red eyes."
+  },
+  {
+   "id": "c46",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+   "action": "kept",
+   "newSentence": "It also applies to a young baby with red, sticky eyes."
+  },
+  {
+   "id": "c47",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+   "action": "edited",
+   "newSentence": "These can be signs of a more serious eye problem. Ointment product information also says a doctor is needed for a cloudy eye, an unusual pupil or something stuck in the eye."
+  },
+  {
+   "id": "c48",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Yes, chloramphenicol drops and ointment can be bought from a pharmacy, as well as being prescribed."
+  },
+  {
+   "id": "c49",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.communitypharmacy.scot.nhs.uk/documents/nhs_boards/lanarkshire/NHS_LAN_MAS_CHLORAMPHENICOL_EYE_DROPS_PGD_UPDATE_NOV15.pdf",
+   "action": "kept",
+   "newSentence": "A pharmacist can check whether it suits the person and the symptoms, and can say when a GP needs to see the eye."
+  },
+  {
+   "id": "c50",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "The NHS says not to wear contact lenses while using chloramphenicol."
+  },
+  {
+   "id": "c51",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "Lenses need a wait after the last dose before going back in."
+  },
+  {
+   "id": "c52",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "A pharmacist can give the exact wait."
+  },
+  {
+   "id": "c53",
+   "classification": "unsupported",
+   "evidence": "NHS: no improvement after 2 days",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "edited",
+   "newSentence": "The NHS says to speak to a pharmacist or doctor if the eye has not started to improve after a couple of days."
+  },
+  {
+   "id": "c54",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "If there is no improvement, or the eye gets worse, it says to speak to a pharmacist or doctor."
+  },
+  {
+   "id": "c55",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+   "action": "kept",
+   "newSentence": "Pain, light sensitivity or vision changes need an urgent GP appointment or NHS 111."
+  },
+  {
+   "id": "c56",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Antibiotic eye drops and eye ointment"
+  },
+  {
+   "id": "c57",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Eye infections such as conjunctivitis"
+  },
+  {
+   "id": "c58",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Pharmacy or prescription"
+  },
+  {
+   "id": "c59",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/how-and-when-to-use-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "Not worn during treatment"
+  },
+  {
+   "id": "c60",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+   "action": "kept",
+   "newSentence": "Eye pain or vision changes: urgent GP appointment or NHS 111"
+  },
+  {
+   "id": "c61",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "This group includes the antibiotic chloramphenicol."
+  },
+  {
+   "id": "c62",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "In the UK, chloramphenicol eye drops and ointment are used to treat eye infections such as conjunctivitis."
+  },
+  {
+   "id": "c63",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/about-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "They can be bought from a pharmacy or prescribed."
+  },
+  {
+   "id": "c64",
+   "classification": "unsupported",
+   "evidence": "not retrieved",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c65",
+   "classification": "textbook",
+   "evidence": "standard",
+   "url": "",
+   "action": "edited",
+   "newSentence": "Chloramphenicol is an antibiotic, so it acts against bacteria and not against viruses."
+  },
+  {
+   "id": "c66",
+   "classification": "unsupported",
+   "evidence": "duplicate textbook point",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c67",
+   "classification": "unsupported",
+   "evidence": "duplicate textbook point",
+   "url": "",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c68",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "A rare but serious blood disorder, aplastic anaemia, is linked mainly with chloramphenicol given by injection."
+  },
+  {
+   "id": "c69",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "The NHS says it is very unlikely with eye drops or ointment."
+  },
+  {
+   "id": "c70",
+   "classification": "supported",
+   "evidence": "retrieved text of cited page",
+   "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/",
+   "action": "kept",
+   "newSentence": "A serious allergic reaction needs a 999 call."
+  }
+ ],
+ "notes": "NHS (can be used in pregnancy) and some product information (avoid) differ; both stated. Textbook slightly above 1 in 20."
+}

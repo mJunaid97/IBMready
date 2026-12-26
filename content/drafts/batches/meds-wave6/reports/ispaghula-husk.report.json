@@ -1,0 +1,682 @@
+{
+ "id": "ispaghula-husk",
+ "searchesUsed": 6,
+ "counts": {
+  "supported": 38,
+  "textbook": 0,
+  "unsupported": 32,
+  "wrong": 0,
+  "unsafe": 1,
+  "unchecked": 0
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "sentence": "Ispaghula husk is a bulk-forming laxative used to treat constipation, sold as granules to mix with water.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Ispaghula husk is a bulk-forming laxative used to treat constipation, sold as granules to mix with water."
+  },
+  {
+   "id": "c02",
+   "sentence": "It needs plenty of fluid, and signs of a severe allergic reaction or airway narrowing need a 999 call.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "edited",
+   "newSentence": "Call 999 for suspected anaphylaxis, a severe allergic reaction, or bronchospasm, a sudden narrowing of the airway"
+  },
+  {
+   "id": "c03",
+   "sentence": "Constipation (problems pooing)",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Constipation (problems pooing)"
+  },
+  {
+   "id": "c04",
+   "sentence": "Ispaghula husk bulks up poo with fluid, making it softer and bigger so it is easier to pass.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "Ispaghula husk increases the fibre and water in poo, making it softer and bigger so it is easier to pass."
+  },
+  {
+   "id": "c05",
+   "sentence": "The NHS says it usually works within a day, but can take a few days to work fully.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "The NHS says it usually works within about a day, but can take a few days to work fully."
+  },
+  {
+   "id": "c06",
+   "sentence": "Wind",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "Wind"
+  },
+  {
+   "id": "c07",
+   "sentence": "Bloating",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "Bloating"
+  },
+  {
+   "id": "c08",
+   "sentence": "Call 999 for suspected anaphylaxis, a severe allergic reaction, or bronchospasm, a sudden narrowing of the airway",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "Call 999 for suspected anaphylaxis, a severe allergic reaction, or bronchospasm, a sudden narrowing of the airway"
+  },
+  {
+   "id": "c09",
+   "sentence": "For any other serious side effect, the NHS says to call NHS 111",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "For any other serious side effect, the NHS says to call NHS 111"
+  },
+  {
+   "id": "c10",
+   "sentence": "The NHS says it is not for people with a bowel blockage, hard stool stuck in the bowel, unexplained bleeding from the bottom, or a weak bowel wall.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "edited",
+   "newSentence": "It is not used with a bowel blockage, hard stool stuck in the bowel, a bowel that has lost muscle tone, or difficulty swallowing or throat problems."
+  },
+  {
+   "id": "c11",
+   "sentence": "It is also not for people with throat problems or difficulty swallowing.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "edited",
+   "newSentence": "It is not used with a bowel blockage or difficulty swallowing."
+  },
+  {
+   "id": "c12",
+   "sentence": "A sudden change in bowel habit that has lasted is checked with a doctor first.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "A change in bowel habit lasting more than a couple of weeks is checked with a doctor first."
+  },
+  {
+   "id": "c13",
+   "sentence": "It can affect other medicines, including lithium and digoxin, and insulin doses may need adjusting.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "It can affect other medicines, including lithium, digoxin, insulin and other diabetes medicines."
+  },
+  {
+   "id": "c14",
+   "sentence": "The NHS says to speak to a doctor if constipation carries on.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "If constipation does not improve, the NHS says to speak to a doctor."
+  },
+  {
+   "id": "c15",
+   "sentence": "Ispaghula husk is a laxative used to treat constipation.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Ispaghula husk is a laxative used to treat constipation."
+  },
+  {
+   "id": "c16",
+   "sentence": "Fybogel is one well-known brand.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Fybogel is one well-known brand."
+  },
+  {
+   "id": "c17",
+   "sentence": "It is a bulk-forming laxative: it takes up fluid and makes poo softer and bigger, so it is easier to pass.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "It is a bulk-forming laxative: it increases the fibre and water in poo, making it softer and bigger, so it is easier to pass."
+  },
+  {
+   "id": "c18",
+   "sentence": "It is available on prescription and to buy from pharmacies and shops.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "It is available on prescription and to buy from pharmacies and shops."
+  },
+  {
+   "id": "c19",
+   "sentence": "Other types of laxative work differently.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval.",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/common-questions-about-fybogel/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c20",
+   "sentence": "Osmotic laxatives such as lactulose draw water into the bowel, and stimulant laxatives such as senna act faster.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval.",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/common-questions-about-fybogel/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c21",
+   "sentence": "The NHS says they are equally good at treating constipation, and the best choice depends on how hard the poo is or how difficult it is to push out.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval.",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/common-questions-about-fybogel/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c22",
+   "sentence": "The granules are mixed into water, stirred well and drunk, ideally after a meal.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The granules are stirred into water and drunk, ideally after a meal."
+  },
+  {
+   "id": "c23",
+   "sentence": "The NHS advises against taking it just before sleep, because the bowel may struggle to move it along.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS advises against taking it just before bed, and advises keeping a gap between ispaghula and other medicines."
+  },
+  {
+   "id": "c24",
+   "sentence": "It also advises keeping a gap between ispaghula and other medicines.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS advises against taking it just before bed, and advises keeping a gap between ispaghula and other medicines."
+  },
+  {
+   "id": "c25",
+   "sentence": "Fluid matters.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "kept",
+   "newSentence": "Fluid matters."
+  },
+  {
+   "id": "c26",
+   "sentence": "The NHS advises adults to drink plenty of fluid through the day, and says constipation may get worse without enough.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS advises drinking plenty of fluid through the day, and says constipation may get worse without enough."
+  },
+  {
+   "id": "c27",
+   "sentence": "It usually works within a day, but can take a few days to work fully.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "It usually works within about a day, but can take a few days to work fully."
+  },
+  {
+   "id": "c28",
+   "sentence": "After a missed dose, the NHS says to skip it rather than double up.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "The NHS says it usually starts to work within about a day."
+  },
+  {
+   "id": "c29",
+   "sentence": "The NHS says to see a doctor if constipation carries on despite treatment.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS says to see a doctor if constipation does not improve or gets worse."
+  },
+  {
+   "id": "c30",
+   "sentence": "The most common side effects are wind and bloating.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "The most common side effects are wind and bloating."
+  },
+  {
+   "id": "c31",
+   "sentence": "They often follow the sudden extra fibre and usually settle after a few days.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "They often follow the sudden extra fibre and usually settle after a few days."
+  },
+  {
+   "id": "c32",
+   "sentence": "A doctor or pharmacist can advise if they persist.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS says to speak to a doctor if constipation does not improve or gets worse."
+  },
+  {
+   "id": "c33",
+   "sentence": "Itchy eyes, nose or skin can be signs of a mild allergic reaction; the NHS says to stop Fybogel and ask a pharmacist or doctor.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "edited",
+   "newSentence": "Itchy eyes, nose or skin can be signs of a mild allergic reaction, and not breathing in the powder helps to avoid this."
+  },
+  {
+   "id": "c34",
+   "sentence": "The NHS says to call 999 for suspected anaphylaxis or bronchospasm.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 for suspected anaphylaxis or bronchospasm."
+  },
+  {
+   "id": "c35",
+   "sentence": "Warning signs include swelling of the lips, mouth, throat or tongue, struggling to breathe, a tight throat or trouble swallowing, and fainting.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval.",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c36",
+   "sentence": "For other serious side effects, it says to call NHS 111.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "For other serious side effects, it says to call NHS 111."
+  },
+  {
+   "id": "c37",
+   "sentence": "MedlinePlus, a US source, says to call a doctor right away for difficulty swallowing or breathing, stomach pain, or nausea and vomiting.",
+   "classification": "unsafe",
+   "evidence": "Urgency route missing or weaker than the retrieved NHS wording; replaced with the NHS/999 route. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools; NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "edited",
+   "newSentence": "Chest pain, vomiting, or difficulty swallowing or breathing after taking it need medical help straight away, with a 999 call for breathing difficulty."
+  },
+  {
+   "id": "c38",
+   "sentence": "Taken with too little fluid, it can cause choking or a blockage, which the product information links to chest pain and vomiting.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "edited",
+   "newSentence": "Taken with too little fluid, it can cause choking or a blockage."
+  },
+  {
+   "id": "c39",
+   "sentence": "The NHS says most adults and older children can take it, and young children only if a doctor prescribes it.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS says most adults can take it, and children under 6 only if a doctor prescribes it."
+  },
+  {
+   "id": "c40",
+   "sentence": "It is not for people who have had a reaction to it or another laxative.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval.",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c41",
+   "sentence": "The same applies to a bowel blockage, impacted stool, unexplained bleeding from the bottom, a weak bowel wall, or swallowing or throat problems.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "edited",
+   "newSentence": "It is not used with a bowel blockage, impacted stool, loss of muscle tone in the bowel, or swallowing or throat problems."
+  },
+  {
+   "id": "c42",
+   "sentence": "A change in bowel habit that has lasted more than a short while needs checking first.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "A change in bowel habit that has lasted more than a couple of weeks needs checking first."
+  },
+  {
+   "id": "c43",
+   "sentence": "Some flavoured products contain aspartame, so people with phenylketonuria, a rare inherited condition, are told to check.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "Some flavoured products contain aspartame, which matters in phenylketonuria, a rare inherited condition."
+  },
+  {
+   "id": "c44",
+   "sentence": "Insulin doses may need adjusting, and it can affect medicines such as lithium and digoxin.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "It can affect other medicines, including lithium, digoxin, insulin and other diabetes medicines."
+  },
+  {
+   "id": "c45",
+   "sentence": "In pregnancy, the NHS says it can be taken but it is best to speak to a pharmacist or doctor first.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS says it can be taken in pregnancy and while breastfeeding."
+  },
+  {
+   "id": "c46",
+   "sentence": "It can be taken while breastfeeding.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS says it can be taken in pregnancy and while breastfeeding."
+  },
+  {
+   "id": "c47",
+   "sentence": "The NHS says it usually starts to work within a day.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "The NHS says it usually starts to work within about a day."
+  },
+  {
+   "id": "c48",
+   "sentence": "It can take a few days to work fully.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "It can take a few days to work fully."
+  },
+  {
+   "id": "c49",
+   "sentence": "Drinking enough fluid helps it work, and without it constipation may get worse.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "It needs plenty of fluid, and without enough constipation may get worse."
+  },
+  {
+   "id": "c50",
+   "sentence": "If constipation carries on, the NHS says to speak to a doctor.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "edited",
+   "newSentence": "If constipation does not improve, the NHS says to speak to a doctor."
+  },
+  {
+   "id": "c51",
+   "sentence": "Ispaghula takes up fluid to make poo softer and bigger.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "Ispaghula works by holding water to make poo softer and bigger."
+  },
+  {
+   "id": "c52",
+   "sentence": "Without enough fluid it can cause choking or block the gut.",
+   "classification": "supported",
+   "evidence": "Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "kept",
+   "newSentence": "Without enough fluid it can cause choking or block the gut."
+  },
+  {
+   "id": "c53",
+   "sentence": "The product information lists chest pain, vomiting and difficulty swallowing or breathing as warning signs.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools; NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "edited",
+   "newSentence": "Chest pain, vomiting, or difficulty swallowing or breathing after taking it need medical help straight away, with a 999 call for breathing difficulty."
+  },
+  {
+   "id": "c54",
+   "sentence": "Trouble breathing after taking it is an emergency: the NHS says to call 999 for suspected airway narrowing or anaphylaxis.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "edited",
+   "newSentence": "The NHS says to call 999 for suspected anaphylaxis or sudden narrowing of the airway."
+  },
+  {
+   "id": "c55",
+   "sentence": "It can affect how other medicines work, so the NHS advises leaving a gap between them.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better; NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "kept",
+   "newSentence": "It can affect how other medicines work, so the NHS advises leaving a gap between them."
+  },
+  {
+   "id": "c56",
+   "sentence": "Lithium, a mood medicine, and digoxin, a heart medicine, are named examples.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "kept",
+   "newSentence": "Lithium, a mood medicine, and digoxin, a heart medicine, are named examples."
+  },
+  {
+   "id": "c57",
+   "sentence": "People using insulin may need their insulin dose adjusted, according to the NHS.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: most adults including pregnancy and breastfeeding; under 6 only on prescription; check: bowel obstruction, swallowing or throat problems, change in bowel habit over 2 weeks, phenylketonuria, lithium, digoxin, insulin or diabetes medicines",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+   "action": "kept",
+   "newSentence": "People using insulin may need their insulin dose adjusted, according to the NHS."
+  },
+  {
+   "id": "c58",
+   "sentence": "Bulk-forming laxative",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Bulk-forming laxative"
+  },
+  {
+   "id": "c59",
+   "sentence": "Constipation",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Constipation"
+  },
+  {
+   "id": "c60",
+   "sentence": "Granules mixed with water",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "kept",
+   "newSentence": "Granules mixed with water"
+  },
+  {
+   "id": "c61",
+   "sentence": "Usually within a day",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "Usually within about a day"
+  },
+  {
+   "id": "c62",
+   "sentence": "Wind and bloating",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "Wind and bloating"
+  },
+  {
+   "id": "c63",
+   "sentence": "Pharmacy, shop or prescription",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Pharmacy, shop or prescription"
+  },
+  {
+   "id": "c64",
+   "sentence": "Bulk-forming laxatives such as ispaghula husk treat constipation by making poo softer and bigger.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "kept",
+   "newSentence": "Bulk-forming laxatives such as ispaghula husk treat constipation by making poo softer and bigger."
+  },
+  {
+   "id": "c65",
+   "sentence": "Ispaghula takes up fluid and adds bulk to poo, which makes it easier to pass.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval. Source now says: Second pass: NHS Fybogel: bulk-forming laxative, fibre and water make poo softer and bigger; on prescription or from pharmacies and shops",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "Ispaghula increases the fibre and water in poo, which makes it easier to pass."
+  },
+  {
+   "id": "c66",
+   "sentence": "The NHS says it usually works within a day, but can take a few days to work fully.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS ispaghula: laxative for constipation; 12 to 24 hours to start, 2 to 3 days to work fully",
+   "url": "https://www.nhs.uk/medicines/ispaghula-husk/",
+   "action": "edited",
+   "newSentence": "The NHS says it usually works within about a day, but can take a few days to work fully."
+  },
+  {
+   "id": "c67",
+   "sentence": "Wind and bloating are the most common side effects, and usually settle after a few days.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "Wind and bloating are the most common side effects, and usually settle after a few days."
+  },
+  {
+   "id": "c68",
+   "sentence": "The NHS says to call 999 for suspected anaphylaxis or sudden narrowing of the airway.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: wind and bloating usually settle after a few days; mild allergy itchy eyes, nose, skin, avoid breathing powder; 999 for anaphylaxis or bronchospasm; 111 for other serious side effects",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/side-effects-of-fybogel/",
+   "action": "kept",
+   "newSentence": "The NHS says to call 999 for suspected anaphylaxis or sudden narrowing of the airway."
+  },
+  {
+   "id": "c69",
+   "sentence": "Other laxatives, such as osmotic and stimulant types, work in different ways.",
+   "classification": "unsupported",
+   "evidence": "Not found as worded in second-pass retrieval.",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/common-questions-about-fybogel/",
+   "action": "removed",
+   "newSentence": ""
+  },
+  {
+   "id": "c70",
+   "sentence": "Plenty of fluid is needed.",
+   "classification": "supported",
+   "evidence": "Second pass: NHS: stir into water and drink, after a meal, apart from other medicines, not just before bed, plenty of fluid, see doctor if no better",
+   "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/how-and-when-to-take-fybogel/",
+   "action": "kept",
+   "newSentence": "Plenty of fluid is needed."
+  },
+  {
+   "id": "c71",
+   "sentence": "It is not used with a bowel blockage or difficulty swallowing.",
+   "classification": "supported",
+   "evidence": "Second pass: Fybogel SmPC: contraindicated in intestinal obstruction, faecal impaction, colonic atony, swallowing or throat problems; too little fluid can cause choking or blockage with chest pain, vomiting, difficulty swallowing or breathing; stop and seek medical advice if abdominal pain or irregular stools",
+   "url": "https://www.medicines.org.uk/emc/product/1447/smpc",
+   "action": "kept",
+   "newSentence": "It is not used with a bowel blockage or difficulty swallowing."
+  }
+ ],
+ "notes": "Blockage emergency route cites the NHS femoral hernia page (bowel blockage signs, 999 or A&E); no dedicated NHS bowel obstruction page was returned. NHS side-effects page: 999 allergy, 111 other serious.",
+ "gapFix": {
+  "changes": [
+   {
+    "sentence": "Tummy pain with feeling or being sick can be signs of a blocked bowel, the NHS says.",
+    "classification": "supported",
+    "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/",
+    "evidence": "NHS: tummy pain and feeling or being sick could be signs of a blockage in your bowel"
+   },
+   {
+    "sentence": "The product information says to stop taking it and get medical advice if tummy pain develops.",
+    "classification": "supported",
+    "url": "https://www.medicines.org.uk/emc/product/1099/smpc",
+    "evidence": "emc Fybogel Mebeverine SmPC: if abdominal pain occurs, discontinue and seek medical advice"
+   }
+  ],
+  "replaced": [
+   "Severe tummy pain with being sick, or being unable to poo or pass wind, can mean a blocked bowel: the NHS treats these as reasons to call 999 or go to A&E."
+  ],
+  "note": "Checked against WebSearch text retrieved in the gap-fix pass (not an independent third pass)."
+ },
+ "gapCheck": {
+  "replaced": [
+   "Severe tummy pain with being sick and being unable to poo or pass wind is an emergency: call 999 or go to A&E."
+  ],
+  "newSentence": "Chest pain, vomiting, or difficulty swallowing or breathing after taking it need medical help straight away, with a 999 call for breathing difficulty.",
+  "url": "https://www.medicines.org.uk/emc/product/5652/smpc",
+  "note": "gapCheck: no retrieved NHS or emc ispaghula source gives a 999 route for bowel blockage; emc Fybogel SmPC 5652 lists chest pain, vomiting, difficulty swallowing or breathing as blockage symptoms. Replaced with the sourced sentence already used in article.sections[2]."
+ }
+}
