@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.14.0 — 2026-12-26
+
+No amounts on medicine pages.
+
+- Strengths and dose intervals removed from 38 medicine pages. Form fields keep the form names only.
+- Paracetamol: the daily maximum and overdose figures are gone; the page says never to take more than the pack or prescriber says, and keeps the emergency advice.
+- Aspirin: in a suspected heart attack, call 999, then chew it unless allergic or told not to.
+- Methotrexate's once-a-week warning, lab cut-offs and monitoring intervals are unchanged.
+
 ## v1.13.1 — 2026-12-24
 
 Safety corrections.
